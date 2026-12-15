@@ -139,7 +139,7 @@ window.STORE_DATA = {
       highlight: 'Hộp quà sang trọng · Dưỡng ghế da chống UV',
       image: 'assets/images/car-care.webp',
       variants: ['Set Khử mùi + Dưỡng da', 'Set Nước hoa kẹp gió + Khăn lau'],
-      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
+      shopeeUrl: 'https://s.shopee.vn/1BOhiut1X8',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Bộ 3 món vệ sinh & làm thơm khoang lái: xịt dưỡng taplo/ghế da không bóng nhờn, khăn microfiber 500GSM lau màn hình không trầy và kẹp nước hoa hợp kim.'
     }
@@ -169,7 +169,7 @@ window.STORE_DATA = {
       heart: 'Trà trắng thượng hạng, Hoa nhài',
       base: 'Xạ hương trắng, Gỗ đàn hương nhẹ',
       desc: 'Lựa chọn số 1 cho gia đình có trẻ nhỏ hoặc người dễ say xe — dịu nhẹ, thoáng mũi ngay khi bật điều hòa.',
-      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
+      shopeeUrl: 'https://s.shopee.vn/115HWbtes7',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -182,7 +182,7 @@ window.STORE_DATA = {
       heart: 'Hương thảo, Bạch đàn',
       base: 'Gỗ lũa, Rêu sồi',
       desc: 'Trung hòa nhanh mùi nhựa và mùi da mới trên xe vừa rời đại lý, mang lại không khí trong lành suốt chặng đường phố.',
-      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
+      shopeeUrl: 'https://s.shopee.vn/W90vgvYt4',
       tiktokUrl: 'https://www.tiktok.com/shop'
     }
   ],
@@ -196,7 +196,7 @@ window.STORE_DATA = {
       price: 1890000,
       save: 'Tiết kiệm 360k',
       featured: false,
-      shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
+      shopeeUrl: 'https://s.shopee.vn/BWAX4wpYy',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -218,7 +218,7 @@ window.STORE_DATA = {
       price: 4090000,
       save: 'Tiết kiệm 650k',
       featured: false,
-      shopeeUrl: 'https://s.shopee.vn/gSR7wSAMd',
+      shopeeUrl: 'https://s.shopee.vn/1CkKlxStx',
       tiktokUrl: 'https://www.tiktok.com/shop'
     }
   ],

@@ -11,6 +11,6 @@ window.STORE_CONFIG = {
   hotlineDisplay: '0900.000.000',
   facebookUrl: 'https://facebook.com/',
   tiktokProfileUrl: 'https://www.tiktok.com/',
-  shopeeStoreUrl: 'https://s.shopee.vn/gSR7wSAMd',
+  shopeeStoreUrl: 'https://s.shopee.vn/1CkKlxStx',
   announcement: 'Tổng hợp phụ kiện chuẩn form VF 3 · VF 5 · VF 6 · VF 7 · VF 8 · VF 9 & Nước hoa ô tô — Săn deal Shopee & TikTok Shop'
 };

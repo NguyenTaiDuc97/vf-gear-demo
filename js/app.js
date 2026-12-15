@@ -137,7 +137,7 @@
       return `
         <article class="product-card">
           <div class="product-card__media" data-qv="${p.id}">
-            <img src="${p.image}" alt="${p.name}" width="800" height="800" loading="lazy" decoding="async" />
+            <img src="${p.image}" alt="${p.name}" width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${p.fallbackImage || 'assets/images/hero-cabin.webp'}'" />
             <span class="badge badge--left">${p.badge}</span>
             <span class="badge badge--right">-${discount}%</span>
           </div>
@@ -215,7 +215,7 @@
 
     document.getElementById('quickViewBody').innerHTML = `
       <div class="qv-grid">
-        <img src="${p.image}" alt="${p.name}" width="800" height="800" style="border-radius:14px;border:1px solid var(--border);aspect-ratio:1/1;object-fit:cover;" />
+        <img src="${p.image}" alt="${p.name}" width="800" height="800" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${p.fallbackImage || 'assets/images/hero-cabin.webp'}'" style="border-radius:14px;border:1px solid var(--border);aspect-ratio:1/1;object-fit:cover;" />
         <div style="display:flex;flex-direction:column;gap:12px;">
           <span style="font-size:12px;font-weight:700;color:#8c6d32;">${p.category} · ★ ${p.rating} (${p.reviews} đánh giá)</span>
           <h3 style="margin:0;font-size:19px;line-height:1.35;">${p.name}</h3>

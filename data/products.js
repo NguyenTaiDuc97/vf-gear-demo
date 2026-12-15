@@ -1,9 +1,7 @@
 // =========================================================================
-// DANH SÁCH SẢN PHẨM, COMBO, NỐT HƯƠNG & BÀI VIẾT SEO
-// Cách gắn link lấy hoa hồng:
-// 1. Dán link rút gọn Shopee Tiếp thị liên kết vào `shopeeUrl`
-// 2. Dán link sản phẩm TikTok Shop Affiliate vào `tiktokUrl`
-// (Để trống '' nếu sản phẩm chỉ bán trên 1 sàn — nút sẽ tự động ẩn)
+// DANH SÁCH 26 SẢN PHẨM, COMBO, NỐT HƯƠNG & BÀI VIẾT SEO
+// Toàn bộ link `shopeeUrl` đã gắn link Shopee Affiliate thật (s.shopee.vn)
+// Khi có link TikTok Shop Affiliate (vt.tiktok.com), dán vào `tiktokUrl`
 // =========================================================================
 
 window.STORE_DATA = {
@@ -24,8 +22,9 @@ window.STORE_DATA = {
     'Hot TikTok Shop',
     'Nước hoa',
     'Nội thất & Thảm',
+    'Chống nóng',
     'Sạc xe điện',
-    'Công nghệ',
+    'Công nghệ & An toàn',
     'Chăm sóc xe'
   ],
 
@@ -33,7 +32,7 @@ window.STORE_DATA = {
     {
       id: 1,
       sku: 'VFG-PERF-01',
-      name: 'Nước hoa ô tô khuếch tán tinh dầu hợp kim CNC — Hương Gỗ & Trà Trắng',
+      name: 'Nước hoa ô tô tinh dầu cao cấp Hetras — Hương Gỗ & Trà Trắng (Không gây say xe)',
       category: 'Nước hoa',
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
       price: 389000,
@@ -42,17 +41,18 @@ window.STORE_DATA = {
       rating: 4.9,
       reviews: 318,
       badge: 'Bán chạy #1',
-      highlight: 'Tinh dầu tự nhiên không cồn · Chịu nhiệt 70°C',
+      highlight: 'Tinh dầu tự nhiên không cồn · Lưu hương 45–60 ngày',
       image: 'assets/images/car-perfume.webp',
+      fallbackImage: 'assets/images/car-perfume.webp',
       variants: ['Hương Gỗ Tuyết Tùng', 'Trà Trắng Thanh Mát', 'Biển Xanh Khử Mùi'],
       shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Thiết kế nhôm CNC nguyên khối an toàn dưới nắng nóng, tinh dầu chiết xuất thực vật không cồn, khuếch tán dịu nhẹ 45–60 ngày — đặc biệt phù hợp khoang xe điện kín.'
+      tiktokUrl: '',
+      desc: 'Thiết kế tinh tế an toàn dưới nắng nóng, tinh dầu chiết xuất thực vật không cồn, khuếch tán dịu nhẹ 45–60 ngày — đặc biệt phù hợp khoang xe điện kín.'
     },
     {
       id: 2,
       sku: 'VFG-MAT-02',
-      name: 'Thảm sàn đúc khuôn TPE 3D tràn viền chuẩn form VinFast (Không mùi)',
+      name: 'Thảm lót sàn nhựa TPE 3D đúc khuôn VinFast VF 3 / VF 5 HUVI chính hãng (Không mùi)',
       category: 'Nội thất & Thảm',
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
       price: 1290000,
@@ -63,15 +63,16 @@ window.STORE_DATA = {
       badge: 'Chuẩn form 3D',
       highlight: 'Scan Laser 3D theo sàn zin · Chống nước 100%',
       image: 'assets/images/tpe-mats.webp',
+      fallbackImage: 'assets/images/tpe-mats.webp',
       variants: ['Form VF 3', 'Form VF 5 / Herio', 'Form VF 6', 'Form VF 7', 'Form VF 8 / 9'],
       shopeeUrl: 'https://s.shopee.vn/qlrKFRX1e',
-      tiktokUrl: 'https://www.tiktok.com/shop',
+      tiktokUrl: '',
       desc: 'Nhựa nguyên sinh TPE không mùi nhựa độc hại khi đậu ngoài trời nắng, thành vách cao giữ nước mưa và cát bụi, xịt rửa khô nhanh trong 2 phút.'
     },
     {
       id: 3,
       sku: 'VFG-CHG-03',
-      name: 'Bộ sạc di động xe điện VinFast 7kW Type-2 (Điều chỉnh dòng 8A–32A)',
+      name: 'Bộ sạc di động GreenCharge Pro 7kW / 3.5kW Type-2 cho ô tô điện VinFast',
       category: 'Sạc xe điện',
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
       price: 3450000,
@@ -80,17 +81,18 @@ window.STORE_DATA = {
       rating: 4.8,
       reviews: 124,
       badge: 'Bảo hành 24T',
-      highlight: 'Chống nước IP65 · Tự ngắt khi đầy / quá nhiệt',
+      highlight: 'Chống nước IP65 · Điều chỉnh dòng 8A–32A tự ngắt',
       image: 'assets/images/ev-charger.webp',
+      fallbackImage: 'assets/images/ev-charger.webp',
       variants: ['Bản 3.5kW (Cắm ổ gia đình)', 'Bản 7kW (Sạc nhanh tại nhà)'],
       shopeeUrl: 'https://s.shopee.vn/gSR7wSAMd',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Màn hình OLED theo dõi điện áp, dòng sạc và nhiệt độ trực tiếp. Hỗ trợ hẹn giờ sạc đêm tiết kiệm điện, đi kèm túi đựng cáp chống sốc để cốp xe.'
+      tiktokUrl: '',
+      desc: 'Màn hình hiển thị điện áp, dòng sạc và nhiệt độ trực tiếp. Hỗ trợ hẹn giờ sạc đêm tiết kiệm điện, đi kèm túi đựng cáp chống sốc để cốp xe.'
     },
     {
       id: 4,
       sku: 'VFG-KIT-04',
-      name: 'Combo nội thất gọn gàng: Khay bệ tỳ tay + Giá đỡ nam châm + Ốp chìa khóa',
+      name: 'Hộp tỳ tay / Bệ tỳ tay trung tâm cao cấp cho xe VinFast VF 3 (Lắp zin không khoan)',
       category: 'Nội thất & Thảm',
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7'],
       price: 520000,
@@ -98,56 +100,59 @@ window.STORE_DATA = {
       sold: '1,5k',
       rating: 4.9,
       reviews: 412,
-      badge: 'Hot VF 3 / VF 5',
-      highlight: 'Lắp đặt 30 giây · Không khoan cắt taplo',
+      badge: 'Hot VF 3',
+      highlight: 'Tăng hộc chứa đồ · Tựa tay êm ái khi lái phố',
       image: 'assets/images/interior-kit.webp',
-      variants: ['Bộ cho VF 3', 'Bộ cho VF 5', 'Bộ cho VF 6 / VF 7'],
+      fallbackImage: 'assets/images/interior-kit.webp',
+      variants: ['Bản tiêu chuẩn VF 3', 'Bản kèm cổng sạc USB', 'Bản bọc da Nappa'],
       shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Giải quyết triệt để điểm thiếu hộc đồ trên VF 3 & VF 5: khay chia ngăn có lót cao su chống trượt, ốp chìa khóa silicon chống sốc và giá kẹp điện thoại MagSafe.'
+      tiktokUrl: '',
+      desc: 'Giải quyết triệt để điểm thiếu hộc đồ và bệ tỳ tay trên VF 3: lắp đặt 30 giây không khoan đục, có khay để cốc và ngăn đựng thẻ/điện thoại gọn gàng.'
     },
     {
       id: 5,
       sku: 'VFG-CAM-05',
-      name: 'Camera hành trình 4K siêu gọn ẩn sau gương chiếu hậu (Sony Starvis)',
-      category: 'Công nghệ',
+      name: 'Camera hành trình 70mai 4K A810S HDR cảm biến Sony STARVIS 2 (Ghi hình đêm siêu nét)',
+      category: 'Công nghệ & An toàn',
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
-      price: 1690000,
-      oldPrice: 2190000,
+      price: 2890000,
+      oldPrice: 3490000,
       sold: '610',
-      rating: 4.8,
+      rating: 4.9,
       reviews: 186,
-      badge: 'Ghi hình đêm 4K',
+      badge: '4K Starvis 2',
       highlight: 'Cắm cổng zin không cắt dây · Xem WiFi trên App',
       image: 'assets/images/dashcam-4k.webp',
-      variants: ['Cam trước 4K', 'Cam trước 4K + Sau FullHD'],
+      fallbackImage: 'assets/images/dashcam-4k.webp',
+      variants: ['Cam trước 4K A810S', 'Combo trước 4K + sau HDR'],
       shopeeUrl: 'https://s.shopee.vn/LpajKTR2b',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Cảm biến Sony Starvis 2 ghi rõ biển số ban đêm và trời mưa, thân máy nhỏ gọn giấu sau gương không che tầm nhìn, giữ nguyên bảo hành điện xe VinFast.'
+      tiktokUrl: '',
+      desc: 'Cảm biến Sony STARVIS 2 ghi rõ biển số ban đêm và trời mưa, thân máy gọn giấu sau gương không che tầm nhìn, giữ nguyên bảo hành điện xe VinFast.'
     },
     {
       id: 6,
       sku: 'VFG-CARE-06',
-      name: 'Hộp quà chăm sóc nội thất & Nước hoa kẹp cửa gió nhôm phay cao cấp',
-      category: 'Chăm sóc xe',
+      name: 'Nước hoa kẹp cửa gió ô tô AREON chính hãng khử mùi hương thiên nhiên',
+      category: 'Nước hoa',
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
-      price: 459000,
-      oldPrice: 590000,
+      price: 245000,
+      oldPrice: 320000,
       sold: '740',
       rating: 4.9,
       reviews: 204,
-      badge: 'Quà tặng xe mới',
-      highlight: 'Hộp quà sang trọng · Dưỡng ghế da chống UV',
+      badge: 'Chính hãng EU',
+      highlight: 'Không hóa chất độc hại · Kẹp gọn cửa gió điều hòa',
       image: 'assets/images/car-care.webp',
-      variants: ['Set Khử mùi + Dưỡng da', 'Set Nước hoa kẹp gió + Khăn lau'],
+      fallbackImage: 'assets/images/car-care.webp',
+      variants: ['Hương Gold sang trọng', 'Hương Black Crystal', 'Hương Vanilla dịu nhẹ'],
       shopeeUrl: 'https://s.shopee.vn/1BOhiut1X8',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Bộ 3 món vệ sinh & làm thơm khoang lái: xịt dưỡng taplo/ghế da không bóng nhờn, khăn microfiber 500GSM lau màn hình không trầy và kẹp nước hoa hợp kim.'
+      tiktokUrl: '',
+      desc: 'Thương hiệu nước hoa ô tô hàng đầu châu Âu (Bulgaria), chiết xuất tinh dầu tự nhiên an toàn cho trẻ nhỏ, điều chỉnh mức tỏa hương linh hoạt.'
     },
     {
       id: 7,
       sku: 'VFG-TT-07',
-      name: 'Máy khuếch tán nước hoa ô tô phun sương siêu âm (Tự bật/tắt theo xe)',
+      name: 'Máy khuếch tán tinh dầu ô tô AI phun sương thông minh (Tự bật/tắt theo chuyển động xe)',
       category: 'Nước hoa',
       tiktokHot: true,
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
@@ -159,16 +164,17 @@ window.STORE_DATA = {
       badge: 'Hot TikTok Shop',
       highlight: 'Cảm biến rung tự bật/tắt · Đèn LED viền sang trọng',
       image: 'assets/images/smart-diffuser.webp',
+      fallbackImage: 'assets/images/smart-diffuser.webp',
       variants: ['Máy + Tinh dầu Shangri-La', 'Máy + Tinh dầu Hilton', 'Máy + Tinh dầu Trà Trắng'],
-      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Sản phẩm siêu hot trên TikTok Shop: tự động phun sương siêu mịn khi xe di chuyển và tự ngắt sau 3 phút đỗ xe, vừa khử mùi nhanh vừa làm đèn trang trí hộc cốc cực đẹp.'
+      shopeeUrl: 'https://s.shopee.vn/9V3piagzgs',
+      tiktokUrl: '',
+      desc: 'Tự động phun sương siêu mịn khi xe di chuyển và tự ngắt sau 3 phút đỗ xe, vừa khử mùi nhanh vừa làm đèn trang trí hộc cốc cực sang cho khoang xe điện.'
     },
     {
       id: 8,
       sku: 'VFG-TT-08',
-      name: 'Bộ rèm che nắng nam châm chuẩn form VinFast (Lắp hút 1 giây)',
-      category: 'Nội thất & Thảm',
+      name: 'Bộ rèm che nắng nam châm loại 1 chuẩn form VinFast VF 3 / VF 5 / VF 6 / VF 7 / VF 8 / VF 9',
+      category: 'Chống nóng',
       tiktokHot: true,
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
       price: 390000,
@@ -177,37 +183,39 @@ window.STORE_DATA = {
       rating: 4.9,
       reviews: 492,
       badge: 'Hot TikTok Shop',
-      highlight: 'Chống tia UV 85% · Hạ kính không rơi rèm',
+      highlight: 'Chống tia UV 85% · Lắp hút nam châm trong 1 giây',
       image: 'assets/images/magnetic-sunshade.webp',
+      fallbackImage: 'assets/images/magnetic-sunshade.webp',
       variants: ['Bộ 4 cánh VF 3 / VF 5', 'Bộ 4 cánh VF 6 / VF 7', 'Bộ 6 tấm VF 8 / VF 9'],
-      shopeeUrl: 'https://s.shopee.vn/qlrKFRX1e',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Khung thép nhớ đàn hồi tích hợp nam châm hít thẳng vào viền cửa zin, giảm nhiệt rõ rệt cho khoang xe điện mùa hè và tạo sự riêng tư mà vẫn quan sát gương hậu rõ nét.'
+      shopeeUrl: 'https://s.shopee.vn/70MUjuZctI',
+      tiktokUrl: '',
+      desc: 'Khung thép nhớ đàn hồi tích hợp nam châm hít thẳng vào viền cửa zin, giảm nhiệt rõ rệt cho khoang xe điện mùa hè và tạo sự riêng tư mà vẫn quan sát gương rõ nét.'
     },
     {
       id: 9,
       sku: 'VFG-TT-09',
-      name: 'Máy hút bụi ô tô không dây mini 2 chiều (Hút mạnh 16.000Pa + Thổi bụi)',
+      name: 'Máy hút bụi ô tô cầm tay không dây Baseus A5 130W lực hút mạnh 16.000Pa (Pin 7500mAh)',
       category: 'Chăm sóc xe',
       tiktokHot: true,
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
-      price: 429000,
-      oldPrice: 620000,
+      price: 890000,
+      oldPrice: 1250000,
       sold: '4,1k',
-      rating: 4.8,
+      rating: 4.9,
       reviews: 730,
       badge: 'Hot TikTok Shop',
-      highlight: 'Sạc Type-C tiện lợi · Để gọn hộc cửa xe',
+      highlight: 'Lực hút 16.000Pa · Sạc Type-C để gọn hộc cửa xe',
       image: 'assets/images/car-vacuum.webp',
-      variants: ['Bản tiêu chuẩn + 3 đầu hút', 'Bản Pro không chổi than 16.000Pa'],
-      shopeeUrl: 'https://s.shopee.vn/1BOhiut1X8',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Top bán chạy trên TikTok Shop cho chủ xe thích sạch sẽ: hút sạch vụn bánh, cát trên thảm TPE, thổi bụi khe cửa gió điều hòa chỉ trong 1 phút, lọc HEPA rửa lại được.'
+      fallbackImage: 'assets/images/car-vacuum.webp',
+      variants: ['Baseus A5 16.000Pa + Bộ đầu hút', 'Bản kèm lõi lọc HEPA dự phòng'],
+      shopeeUrl: 'https://s.shopee.vn/9KkPWHhd1r',
+      tiktokUrl: '',
+      desc: 'Hút sạch cát bụi trên thảm TPE, khe ghế da và thổi bụi cửa gió điều hòa chỉ trong 1 phút. Động cơ không chổi than siêu bền, lọc HEPA tháo rửa tái sử dụng.'
     },
     {
       id: 10,
       sku: 'VFG-TT-10',
-      name: 'Bọc vô lăng D-Cut da Nappa đục lỗ phối Carbon thể thao chuẩn VinFast',
+      name: 'Bọc vô lăng D-Cut thể thao vân Carbon phối da lộn chuẩn VinFast VF 3 – VF 9',
       category: 'Nội thất & Thảm',
       tiktokHot: true,
       cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
@@ -219,10 +227,331 @@ window.STORE_DATA = {
       badge: 'Hot TikTok Shop',
       highlight: 'Chống trơn mồ hôi tay · Đầm chắc chuẩn form D-Cut',
       image: 'assets/images/steering-cover.webp',
+      fallbackImage: 'assets/images/steering-cover.webp',
       variants: ['Form D-Cut VF 3 / VF 5', 'Form D-Cut VF 6 / VF 7', 'Form D-Cut VF 8 / VF 9'],
-      shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
-      tiktokUrl: 'https://www.tiktok.com/shop',
-      desc: 'Thiết kế ôm khít vô lăng D-Cut đặc trưng của xe VinFast, bề mặt da Nappa đục lỗ thoáng khí kết hợp vân Carbon chống bong tróc và tăng cảm giác cầm lái chắc tay.'
+      shopeeUrl: 'https://s.shopee.vn/7AfuwDYzYL',
+      tiktokUrl: '',
+      desc: 'Thiết kế ôm khít vô lăng D-Cut đặc trưng của xe VinFast, bề mặt da phối vân Carbon chống bong tróc, cầm lái êm tay và tăng thẩm mỹ khoang lái.'
+    },
+    {
+      id: 11,
+      sku: 'VFG-COV-11',
+      name: 'Bạt phủ xe VinFast VF 3 cao cấp 3 lớp tráng bạc cách nhiệt, chống nước, chống trộm gương',
+      category: 'Chống nóng',
+      cars: ['VF 3'],
+      price: 420000,
+      oldPrice: 580000,
+      sold: '940',
+      rating: 4.9,
+      reviews: 218,
+      badge: 'Chuẩn form VF 3',
+      highlight: '3 lớp tráng nhôm phản quang · Có khóa kéo cửa lái',
+      image: 'assets/images/car-cover.webp',
+      fallbackImage: 'assets/images/car-cover.webp',
+      variants: ['Form VF 3 tiêu chuẩn', 'Form VF 3 có dải phản quang đêm'],
+      shopeeUrl: 'https://s.shopee.vn/6fjeLIatZG',
+      tiktokUrl: '',
+      desc: 'Bảo vệ lớp sơn và pin xe VF 3 khi đỗ ngoài trời nắng gắt hoặc mưa bão. Lớp trong lót bông mềm chống trầy sơn, dây buộc 4 bánh chắc chắn không bay khi gió lớn.'
+    },
+    {
+      id: 12,
+      sku: 'VFG-COV-12',
+      name: 'Bạt phủ ô tô VinFast VF 5 / Herio Green 3 lớp tráng bạc cách nhiệt chống thấm nước',
+      category: 'Chống nóng',
+      cars: ['VF 5'],
+      price: 465000,
+      oldPrice: 640000,
+      sold: '680',
+      rating: 4.9,
+      reviews: 162,
+      badge: 'Chuẩn form VF 5',
+      highlight: 'May đo riêng form VF 5 · Giảm nhiệt khoang xe 15°C',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-ma229flnw7r846',
+      fallbackImage: 'assets/images/car-cover.webp',
+      variants: ['Form VF 5 / Herio Green 3 lớp'],
+      shopeeUrl: 'https://s.shopee.vn/6q34XbaGEJ',
+      tiktokUrl: '',
+      desc: 'Chất liệu vải tráng bạc 3 lớp dày dặn, chống nắng UV, chống phân chim và nhựa cây hiệu quả, kèm túi xếp gọn bỏ vừa hộc cốp sau xe VF 5.'
+    },
+    {
+      id: 13,
+      sku: 'VFG-UMB-13',
+      name: 'Dù / Ô che nắng kính lái ô tô chống tia UV cao cấp (Tặng kèm bao da gấp gọn)',
+      category: 'Chống nóng',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 159000,
+      oldPrice: 240000,
+      sold: '5,2k',
+      rating: 4.8,
+      reviews: 890,
+      badge: 'Bán chạy mùa nắng',
+      highlight: 'Bung mở trong 3 giây · Bảo vệ màn hình & taplo',
+      image: 'https://down-vn.img.susercontent.com/file/sg-11134201-8258g-mqemm2dhisy547',
+      fallbackImage: 'assets/images/magnetic-sunshade.webp',
+      variants: ['Size M (VF 3 / VF 5)', 'Size L (VF 6 / VF 7 / VF 8 / VF 9)'],
+      shopeeUrl: 'https://s.shopee.vn/6L6nwgcAFE',
+      tiktokUrl: '',
+      desc: 'Cơ chế bung mở như chiếc ô gọn nhẹ, phủ lớp Titan bạc phản xạ nhiệt bảo vệ màn hình trung tâm và nhựa taplo xe điện khỏi bị giòn, bạc màu khi đậu ngoài trời.'
+    },
+    {
+      id: 14,
+      sku: 'VFG-WAX-14',
+      name: 'Sáp thơm nước hoa ô tô Areon Ken chính hãng nhập khẩu Bulgaria (Khử mùi cực tốt)',
+      category: 'Nước hoa',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 175000,
+      oldPrice: 230000,
+      sold: '6,8k',
+      rating: 4.9,
+      reviews: 1240,
+      badge: 'Quốc dân',
+      highlight: 'Dạng sáp không lo đổ tràn · Đặt vừa hộc để ly',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134004-7r98o-ln8wyvucumgja4',
+      fallbackImage: 'assets/images/car-perfume.webp',
+      variants: ['Hương Cà Phê tỉnh táo', 'Hương Vanilla dịu nhẹ', 'Hương Táo Quế / Black Crystal'],
+      shopeeUrl: 'https://s.shopee.vn/9AQzJyiGMq',
+      tiktokUrl: '',
+      desc: 'Hộp sáp thơm ô tô bán chạy nhất mọi thời đại của Areon Bulgaria: an toàn tuyệt đối không sợ chảy nước, tỏa hương êm dịu 2–3 tháng, đặc biệt có mùi Cà Phê chống buồn ngủ.'
+    },
+    {
+      id: 15,
+      sku: 'VFG-PIL-15',
+      name: 'Bộ gối tựa đầu & gối tựa lưng ô tô cao su non nguyên khối siêu đàn hồi',
+      category: 'Nội thất & Thảm',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 295000,
+      oldPrice: 420000,
+      sold: '3,1k',
+      rating: 4.9,
+      reviews: 540,
+      badge: 'Êm ái đường dài',
+      highlight: 'Lõi Memory Foam ôm cổ · Vỏ lưới thoáng khí dễ giặt',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lsbi6gva1whw3b',
+      fallbackImage: 'assets/images/banner-studio.webp',
+      variants: ['1 Gối tựa đầu', 'Combo 1 Tựa đầu + 1 Tựa lưng', 'Full Set 2 ghế trước'],
+      shopeeUrl: 'https://s.shopee.vn/907Z7fithp',
+      tiktokUrl: '',
+      desc: 'Thiết kế công thái học nâng đỡ đốt sống cổ và thắt lưng, giảm đau mỏi rõ rệt khi lái xe đường dài hoặc kẹt xe giờ cao điểm. Phối màu đen/kem hợp nội thất VinFast.'
+    },
+    {
+      id: 16,
+      sku: 'VFG-SNX-16',
+      name: 'Combo làm sạch & dưỡng ghế da nội thất ô tô Sonax chính hãng Đức',
+      category: 'Chăm sóc xe',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 445000,
+      oldPrice: 560000,
+      sold: '1,1k',
+      rating: 4.9,
+      reviews: 275,
+      badge: 'Hàng Đức chính hãng',
+      highlight: 'Chống nứt nẻ ghế da · Không gây bóng nhờn khó chịu',
+      image: 'https://down-vn.img.susercontent.com/file/sg-11134201-22110-m45yidwynvjv9e',
+      fallbackImage: 'assets/images/car-care.webp',
+      variants: ['Combo Làm sạch + Dưỡng da Sonax'],
+      shopeeUrl: 'https://s.shopee.vn/8po8vMjX2o',
+      tiktokUrl: '',
+      desc: 'Bộ sản phẩm chăm sóc nội thất chuẩn Detailing từ Sonax Đức: đánh bay vết bẩn cà phê, mồ hôi trên ghế da và dưỡng mềm bề mặt da chống lão hóa dưới nắng.'
+    },
+    {
+      id: 17,
+      sku: 'VFG-TRK-17',
+      name: 'Thảm lót cốp nhựa TPE 5D MAXXCAR chuẩn form VinFast VF 3 / VF 5 / VF 6 / VF 7 / VF 8',
+      category: 'Nội thất & Thảm',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8'],
+      price: 490000,
+      oldPrice: 650000,
+      sold: '920',
+      rating: 4.9,
+      reviews: 198,
+      badge: 'Chống thấm cốp',
+      highlight: 'Nhựa TPE nguyên sinh không mùi · Viền cao chống tràn nước',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m4y9alczx06u57',
+      fallbackImage: 'assets/images/tpe-mats.webp',
+      variants: ['Lót cốp VF 3', 'Lót cốp VF 5', 'Lót cốp VF 6 / VF 7', 'Lót cốp VF 8'],
+      shopeeUrl: 'https://s.shopee.vn/qlrOhqdhx',
+      tiktokUrl: '',
+      desc: 'Giữ khoang cốp luôn sạch khô khi chở hải sản, đồ đi chợ hoặc vali ướt mưa. Đúc khuôn 5D sắc nét ôm khít từng góc cốp xe VinFast.'
+    },
+    {
+      id: 18,
+      sku: 'VFG-SIL-18',
+      name: 'Bộ ốp bậc cửa / Nẹp bước chân trong ngoài chống trầy VinFast VF 3 vân Titan cao cấp',
+      category: 'Nội thất & Thảm',
+      cars: ['VF 3'],
+      price: 265000,
+      oldPrice: 360000,
+      sold: '1,4k',
+      rating: 4.9,
+      reviews: 310,
+      badge: 'Bảo vệ sơn bậc',
+      highlight: 'Inox vân Titan đen xước · Sẵn keo 3M tự dán tại nhà',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2jaklpk8kaa08',
+      fallbackImage: 'assets/images/interior-kit.webp',
+      variants: ['Bộ bậc trong VF 3', 'Bộ bậc ngoài VF 3', 'Full bộ trong + ngoài Titan'],
+      shopeeUrl: 'https://s.shopee.vn/115Hb0q0N0',
+      tiktokUrl: '',
+      desc: 'Chống trầy xước hoàn toàn phần sơn và nhựa bậc cửa mỗi khi bước lên xuống xe, nhất là gia đình có trẻ nhỏ hoặc đi giày cao gót.'
+    },
+    {
+      id: 19,
+      sku: 'VFG-SCR-19',
+      name: 'Dán cường lực Nano dẻo bảo vệ màn hình giải trí VinFast VF 3 – VF 9 / Herio / Limo Green',
+      category: 'Công nghệ & An toàn',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
+      price: 119000,
+      oldPrice: 180000,
+      sold: '2,6k',
+      rating: 4.9,
+      reviews: 465,
+      badge: 'Cần dán sớm',
+      highlight: 'Cảm ứng mượt 100% · Chống xước dăm & giảm bám vân tay',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mgrsgqsrhjik61',
+      fallbackImage: 'assets/images/banner-studio.webp',
+      variants: ['Màn VF 3 (10 inch)', 'Màn VF 5 / Herio', 'Màn VF 6 / VF 7', 'Màn VF 8 / VF 9 (15.6 inch)'],
+      shopeeUrl: 'https://s.shopee.vn/1BOhnJpN23',
+      tiktokUrl: '',
+      desc: 'Xe điện VinFast thao tác hầu hết chức năng trên màn hình cảm ứng — dán lớp Nano dẻo ngay khi mới nhận xe giúp màn luôn mới, không vỡ vụn và dễ tự dán trong 2 phút.'
+    },
+    {
+      id: 20,
+      sku: 'VFG-TAP-20',
+      name: 'Thảm taplo chống nắng 3 lớp chuẩn form VinFast VF 3 / VF 5 / VF 6 / VF 7 / VF 8 / VF 9 / e34',
+      category: 'Chống nóng',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
+      price: 195000,
+      oldPrice: 280000,
+      sold: '1,9k',
+      rating: 4.8,
+      reviews: 342,
+      badge: 'Chống chói kính lái',
+      highlight: 'Đế hạt silicone chống trượt · Nhiều chất liệu Nhung / Da Carbon',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mmcrfr0qv8qp8b',
+      fallbackImage: 'assets/images/tpe-mats.webp',
+      variants: ['Da vân Carbon', 'Nhung lông cừu mịn', 'Da lộn Alcantara'],
+      shopeeUrl: 'https://s.shopee.vn/1CkPAtoOq',
+      tiktokUrl: '',
+      desc: 'Giảm phản xạ ánh nắng lên kính lái gây lóa mắt khi đi ban ngày, đồng thời bảo vệ mặt taplo không bị nứt bạc màu và hỗ trợ điều hòa làm mát nhanh hơn.'
+    },
+    {
+      id: 21,
+      sku: 'VFG-SLT-21',
+      name: 'Bộ miếng lót hộc cánh cửa & hộc để nước cao su chống trượt VinFast VF 3',
+      category: 'Nội thất & Thảm',
+      cars: ['VF 3'],
+      price: 89000,
+      oldPrice: 135000,
+      sold: '2,1k',
+      rating: 4.9,
+      reviews: 390,
+      badge: 'Món nhỏ cực tiện',
+      highlight: 'Chống kêu lạch cạch chìa khóa · Nhấc ra rửa siêu dễ',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mv4vu9kqax3a9d',
+      fallbackImage: 'assets/images/interior-kit.webp',
+      variants: ['Full bộ cao su đen VF 3', 'Full bộ viền đỏ thể thao VF 3'],
+      shopeeUrl: 'https://s.shopee.vn/BWAbTtB3t',
+      tiktokUrl: '',
+      desc: 'Lót vừa khít các hộc để đồ cánh cửa và khay đựng ly trên VF 3, loại bỏ tiếng rung lạch cạch khi xe chạy và ngăn bụi bẩn bám trực tiếp vào nhựa hộc xe.'
+    },
+    {
+      id: 22,
+      sku: 'VFG-TPM-22',
+      name: 'Cảm biến áp suất lốp van ngoài 70mai Lite 2 T05 (Sạc năng lượng mặt trời)',
+      category: 'Công nghệ & An toàn',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 1090000,
+      oldPrice: 1390000,
+      sold: '1,3k',
+      rating: 4.9,
+      reviews: 288,
+      badge: 'An toàn lốp xe',
+      highlight: 'Tự vặn lắp 5 phút · Cảnh báo rò rỉ & nhiệt độ lốp tức thì',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnf7nomd0oaq4b',
+      fallbackImage: 'assets/images/dashcam-4k.webp',
+      variants: ['Bộ 70mai Lite 2 T05 Van ngoài'],
+      shopeeUrl: 'https://s.shopee.vn/30qLykKZQh',
+      tiktokUrl: '',
+      desc: 'Cực kỳ cần thiết cho VF 3 & VF 5 bản chưa có TPMS hiển thị áp suất từng bánh: tự sạc pin mặt trời trên taplo, kết nối app điện thoại và cảnh báo sớm khi cán đinh.'
+    },
+    {
+      id: 23,
+      sku: 'VFG-PMP-23',
+      name: 'Máy bơm lốp ô tô điện tử mini Xiaomi 70mai TP10 tự ngắt chuẩn áp suất',
+      category: 'Công nghệ & An toàn',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 690000,
+      oldPrice: 890000,
+      sold: '2,4k',
+      rating: 4.9,
+      reviews: 512,
+      badge: 'Nên có trong cốp',
+      highlight: 'Cài đặt áp suất tự ngắt · Cứu hộ khi xe không có lốp dự phòng',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtt8b32rjfgm5f',
+      fallbackImage: 'assets/images/ev-charger.webp',
+      variants: ['70mai TP10 Chính hãng', 'Bản kèm đầu bơm bóng / xe máy'],
+      shopeeUrl: 'https://s.shopee.vn/3VmcZfIfPo',
+      tiktokUrl: '',
+      desc: 'Xe điện VinFast không trang bị lốp dự phòng nên 1 chiếc bơm điện tử mini 70mai TP10 trong cốp là vật bất ly thân khi đi cao tốc hoặc đi tỉnh ban đêm.'
+    },
+    {
+      id: 24,
+      sku: 'VFG-JMP-24',
+      name: 'Bộ kích bình ắc quy 12V ô tô Baseus Super Energy Air 1000A (Pin 10.000mAh)',
+      category: 'Sạc xe điện',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 1150000,
+      oldPrice: 1490000,
+      sold: '1,6k',
+      rating: 4.9,
+      reviews: 348,
+      badge: 'Cứu hộ bình 12V',
+      highlight: 'Phòng hết bình 12V xe điện · Kiêm sạc dự phòng & đèn pin SOS',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnawn960uolg58',
+      fallbackImage: 'assets/images/ev-charger.webp',
+      variants: ['Baseus Super Energy Air 1000A'],
+      shopeeUrl: 'https://s.shopee.vn/3LTCNMJIkn',
+      tiktokUrl: '',
+      desc: 'Chủ xe điện VinFast rất nên thủ sẵn 1 bộ kích bình 12V trong cốp: tự kích khởi động hệ thống trong 30 giây nếu bình phụ 12V yếu mà không cần gọi cứu hộ.'
+    },
+    {
+      id: 25,
+      sku: 'VFG-MNT-25',
+      name: 'Giá đỡ điện thoại ô tô Baseus kẹp cửa gió nam châm hút siêu mạnh (Kèm kẹp dây cáp)',
+      category: 'Công nghệ & An toàn',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34', 'Dùng chung'],
+      price: 169000,
+      oldPrice: 245000,
+      sold: '3,9k',
+      rating: 4.9,
+      reviews: 685,
+      badge: 'Hút cực chắc',
+      highlight: 'Thao tác 1 tay gọn lẹ · Xoay 360° không rung lắc',
+      image: 'https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ltlud3f85iul22',
+      fallbackImage: 'assets/images/interior-kit.webp',
+      variants: ['Baseus Nam châm kẹp cửa gió'],
+      shopeeUrl: 'https://s.shopee.vn/3qPSyHHOju',
+      tiktokUrl: '',
+      desc: 'Nam châm NdFeB lực hút mạnh giữ chắc điện thoại qua gờ giảm tốc, tích hợp 2 khe kẹp dây sạc ngay thân giá đỡ giúp taplo luôn gọn gàng.'
+    },
+    {
+      id: 26,
+      sku: 'VFG-BAG-26',
+      name: 'Túi đựng cáp sạc ô tô điện VinFast chống nước, chống sốc gọn cốp',
+      category: 'Sạc xe điện',
+      cars: ['VF 3', 'VF 5', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF e34'],
+      price: 185000,
+      oldPrice: 260000,
+      sold: '810',
+      rating: 4.9,
+      reviews: 174,
+      badge: 'Gọn cốp xe điện',
+      highlight: 'Vải Oxford chống nước · Quai xách chịu lực đựng vừa bộ sạc 7kW',
+      image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnl6l1r9hvr5af',
+      fallbackImage: 'assets/images/car-cover.webp',
+      variants: ['Túi tròn tiêu chuẩn', 'Túi chữ nhật chống sốc cỡ lớn'],
+      shopeeUrl: 'https://s.shopee.vn/3g62lyI24t',
+      tiktokUrl: '',
+      desc: 'Giữ bộ sạc di động 2.2kW / 3.5kW / 7kW không bị rối dây, không trầy xước súng sạc và chống ẩm tuyệt đối khi để thường trực trong cốp xe VinFast.'
     }
   ],
 
@@ -238,7 +567,7 @@ window.STORE_DATA = {
       base: 'Da thuộc trầm ấm, Hổ phách',
       desc: 'Tạo cảm giác khoang lái hạng sang chuẩn xe Đức, khử mùi ẩm mùa mưa cực tốt mà không bị nồng gắt.',
       shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     },
     {
       id: 'whitetea',
@@ -251,7 +580,7 @@ window.STORE_DATA = {
       base: 'Xạ hương trắng, Gỗ đàn hương nhẹ',
       desc: 'Lựa chọn số 1 cho gia đình có trẻ nhỏ hoặc người dễ say xe — dịu nhẹ, thoáng mũi ngay khi bật điều hòa.',
       shopeeUrl: 'https://s.shopee.vn/115HWbtes7',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     },
     {
       id: 'ocean',
@@ -264,7 +593,7 @@ window.STORE_DATA = {
       base: 'Gỗ lũa, Rêu sồi',
       desc: 'Trung hòa nhanh mùi nhựa và mùi da mới trên xe vừa rời đại lý, mang lại không khí trong lành suốt chặng đường phố.',
       shopeeUrl: 'https://s.shopee.vn/W90vgvYt4',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     }
   ],
 
@@ -273,34 +602,34 @@ window.STORE_DATA = {
       id: 'vf3',
       title: 'Gói City Pack — VF 3',
       subtitle: '4 món thiết yếu nhất ngay ngày nhận xe',
-      items: ['Thảm sàn TPE 3D chuẩn form VF 3', 'Khay đồ trung tâm + Ốp chìa khóa', 'Nước hoa khử mùi nhựa xe mới', 'Kính cường lực màn hình 10 inch'],
+      items: ['Thảm sàn TPE 3D chuẩn form VF 3', 'Hộp bệ tỳ tay + Ốp chìa khóa TPU', 'Nước hoa khử mùi nhựa xe mới', 'Dán cường lực Nano màn hình 10 inch'],
       price: 1890000,
       save: 'Tiết kiệm 360k',
       featured: false,
       shopeeUrl: 'https://s.shopee.vn/BWAX4wpYy',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     },
     {
       id: 'vf56',
       title: 'Gói Family Pack — VF 5 / VF 6',
       subtitle: 'Bán chạy nhất cho xe gia đình & đi phố',
-      items: ['Full bộ thảm sàn + lót cốp TPE 3D', 'Camera hành trình 4K ghi hình đêm', 'Nước hoa CNC hương Trà Trắng chống say xe', 'Giá đỡ điện thoại nam châm taplo'],
+      items: ['Full bộ thảm sàn + lót cốp TPE 3D', 'Camera hành trình 4K 70mai A810S', 'Nước hoa Hetras hương Trà Trắng chống say xe', 'Rèm che nắng nam châm chuẩn form'],
       price: 3150000,
       save: 'Tiết kiệm 520k',
       featured: true,
       shopeeUrl: 'https://s.shopee.vn/qlrKFRX1e',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     },
     {
       id: 'vf789',
       title: 'Gói Executive Pack — VF 7 / VF 8 / VF 9',
       subtitle: 'Nâng tầm khoang lái & chủ động sạc tại nhà',
-      items: ['Bộ sạc di động 7kW Type-2 có màn OLED', 'Nước hoa CNC hương Gỗ Tuyết Tùng', 'Hộp quà dưỡng da nội thất chống UV', 'Rèm che nắng kính trần cách nhiệt'],
+      items: ['Bộ sạc di động 7kW GreenCharge + Túi đựng', 'Bộ kích bình 12V Baseus + Bơm lốp 70mai', 'Máy khuếch tán tinh dầu AI tự bật/tắt', 'Combo dưỡng da nội thất Sonax Đức'],
       price: 4090000,
       save: 'Tiết kiệm 650k',
       featured: false,
       shopeeUrl: 'https://s.shopee.vn/1CkKlxStx',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     }
   ],
 
@@ -315,14 +644,14 @@ window.STORE_DATA = {
         <p>VinFast VF 3 là mẫu mini SUV cực kỳ thực dụng để đi phố, nhưng để khoang xe sạch, tiện và bền lâu thì có 5 món chủ xe nên trang bị ngay tuần đầu:</p>
         <ol>
           <li><strong>Thảm sàn đúc TPE 3D:</strong> Sàn nỉ zin rất dễ bám bùn đất và ẩm mùi vào mùa mưa. Thảm TPE đúc theo form sàn VF 3 không mùi nhựa và chỉ mất 2 phút xịt rửa.</li>
-          <li><strong>Khay chứa đồ trung tâm &amp; Bệ tỳ tay:</strong> Tăng chỗ để điện thoại, thẻ gửi xe, chai nước gọn gàng mà không cần khoan đục.</li>
+          <li><strong>Hộp bệ tỳ tay trung tâm:</strong> Tăng chỗ để điện thoại, thẻ gửi xe, chai nước gọn gàng mà không cần khoan đục.</li>
           <li><strong>Nước hoa tinh dầu thiên nhiên:</strong> Xe mới thường có mùi nhựa và keo nội thất; nên chọn nhóm hương <em>Trà Trắng</em> hoặc <em>Biển Xanh</em> dịu nhẹ, tránh sáp hóa học gây đau đầu.</li>
-          <li><strong>Camera hành trình cắm tẩu/USB zin:</strong> Bảo vệ quyền lợi khi lưu thông trong phố đông, giữ nguyên hệ thống điện zin của xe.</li>
-          <li><strong>Ốp chìa khóa + Dán cường lực màn hình:</strong> Chi phí rất rẻ nhưng chống xước dăm màn hình giải trí cực hiệu quả.</li>
+          <li><strong>Camera hành trình + Bơm lốp điện tử 70mai:</strong> Bảo vệ quyền lợi khi lưu thông trong phố đông và chủ động bơm lốp khi đi xa.</li>
+          <li><strong>Dán cường lực màn hình + Ốp bậc cửa Titan:</strong> Chi phí rất rẻ nhưng chống xước dăm màn hình giải trí và sơn bậc cửa cực hiệu quả.</li>
         </ol>
       `,
       shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     },
     {
       id: 'car-perfume-guide',
@@ -333,13 +662,13 @@ window.STORE_DATA = {
       content: `
         <p>Khác với xe xăng, khoang xe điện VinFast vận hành cực kỳ yên tĩnh và độ kín gió cao. Nếu dùng nước hoa nồng cồn hoặc hương liệu tổng hợp giá rẻ, mùi sẽ bị bí và dễ gây nhức đầu cho người ngồi sau.</p>
         <ul>
-          <li><strong>Ưu tiên tinh dầu không cồn:</strong> Bền mùi 45–60 ngày, an toàn khi đỗ xe dưới nắng nóng 40°C tại Việt Nam.</li>
-          <li><strong>Chọn vỏ hợp kim CNC hoặc thủy tinh dày:</strong> Hạn chế biến dạng hoặc chảy nhựa trên taplo.</li>
+          <li><strong>Ưu tiên tinh dầu không cồn hoặc sáp thơm chuẩn EU:</strong> Bền mùi 45–60 ngày, an toàn khi đỗ xe dưới nắng nóng 40°C tại Việt Nam.</li>
+          <li><strong>Máy khuếch tán AI phun sương tự động:</strong> Bật khi xe chạy, tự tắt khi đỗ xe nên không bị lãng phí tinh dầu và không bị nồng khi mới mở cửa xe.</li>
           <li><strong>Chọn mùi theo đối tượng đi xe:</strong> Đi gia đình có trẻ nhỏ chọn <em>Trà Trắng / Cam Chanh</em>; đi gặp đối tác chọn <em>Gỗ Tuyết Tùng / Da Thuộc</em>.</li>
         </ul>
       `,
       shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     },
     {
       id: 'ev-charger-guide',
@@ -352,11 +681,11 @@ window.STORE_DATA = {
         <ul>
           <li><strong>Bộ sạc di động 3.5kW:</strong> Cắm trực tiếp ổ cắm dân dụng 220V (nên dùng dây tối thiểu 2.5mm² có tiếp địa). Phù hợp cho VF 3 và nhu cầu đi phố dưới 100 km/ngày.</li>
           <li><strong>Bộ sạc 7kW Type-2 điều chỉnh dòng 8A–32A:</strong> Rút ngắn một nửa thời gian sạc cho VF 5, VF 6, VF 7, VF 8, VF 9; nên lắp CB riêng 40A và dây dẫn 6.0mm² để an toàn tuyệt đối.</li>
-          <li><strong>Tiêu chuẩn bắt buộc:</strong> Chọn loại có cảm biến nhiệt độ đầu phích cắm, tự ngắt khi quá dòng và chuẩn chống nước tối thiểu IP65.</li>
+          <li><strong>Phụ kiện nên mua kèm:</strong> Túi đựng cáp sạc chống nước để cốp gọn gàng và bộ kích bình 12V Baseus dự phòng cho những chuyến đi xa.</li>
         </ul>
       `,
       shopeeUrl: 'https://s.shopee.vn/gSR7wSAMd',
-      tiktokUrl: 'https://www.tiktok.com/shop'
+      tiktokUrl: ''
     }
   ]
 };

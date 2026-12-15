@@ -44,7 +44,7 @@ window.STORE_DATA = {
       highlight: 'Tinh dầu tự nhiên không cồn · Chịu nhiệt 70°C',
       image: 'assets/images/car-perfume.webp',
       variants: ['Hương Gỗ Tuyết Tùng', 'Trà Trắng Thanh Mát', 'Biển Xanh Khử Mùi'],
-      shopeeUrl: 'https://shopee.vn/search?keyword=nuoc%20hoa%20o%20to%20cao%20cap',
+      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Thiết kế nhôm CNC nguyên khối an toàn dưới nắng nóng, tinh dầu chiết xuất thực vật không cồn, khuếch tán dịu nhẹ 45–60 ngày — đặc biệt phù hợp khoang xe điện kín.'
     },
@@ -63,7 +63,7 @@ window.STORE_DATA = {
       highlight: 'Scan Laser 3D theo sàn zin · Chống nước 100%',
       image: 'assets/images/tpe-mats.webp',
       variants: ['Form VF 3', 'Form VF 5 / Herio', 'Form VF 6', 'Form VF 7', 'Form VF 8 / 9'],
-      shopeeUrl: 'https://shopee.vn/search?keyword=tham%20san%20tpe%20vinfast',
+      shopeeUrl: 'https://s.shopee.vn/qlrKFRX1e',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Nhựa nguyên sinh TPE không mùi nhựa độc hại khi đậu ngoài trời nắng, thành vách cao giữ nước mưa và cát bụi, xịt rửa khô nhanh trong 2 phút.'
     },
@@ -82,7 +82,7 @@ window.STORE_DATA = {
       highlight: 'Chống nước IP65 · Tự ngắt khi đầy / quá nhiệt',
       image: 'assets/images/ev-charger.webp',
       variants: ['Bản 3.5kW (Cắm ổ gia đình)', 'Bản 7kW (Sạc nhanh tại nhà)'],
-      shopeeUrl: 'https://shopee.vn/search?keyword=sac%20di%20dong%20vinfast%207kw',
+      shopeeUrl: 'https://s.shopee.vn/gSR7wSAMd',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Màn hình OLED theo dõi điện áp, dòng sạc và nhiệt độ trực tiếp. Hỗ trợ hẹn giờ sạc đêm tiết kiệm điện, đi kèm túi đựng cáp chống sốc để cốp xe.'
     },
@@ -101,7 +101,7 @@ window.STORE_DATA = {
       highlight: 'Lắp đặt 30 giây · Không khoan cắt taplo',
       image: 'assets/images/interior-kit.webp',
       variants: ['Bộ cho VF 3', 'Bộ cho VF 5', 'Bộ cho VF 6 / VF 7'],
-      shopeeUrl: 'https://shopee.vn/search?keyword=phu%20kien%20vinfast%20vf3',
+      shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Giải quyết triệt để điểm thiếu hộc đồ trên VF 3 & VF 5: khay chia ngăn có lót cao su chống trượt, ốp chìa khóa silicon chống sốc và giá kẹp điện thoại MagSafe.'
     },
@@ -120,7 +120,7 @@ window.STORE_DATA = {
       highlight: 'Cắm cổng zin không cắt dây · Xem WiFi trên App',
       image: 'assets/images/dashcam-4k.webp',
       variants: ['Cam trước 4K', 'Cam trước 4K + Sau FullHD'],
-      shopeeUrl: 'https://shopee.vn/search?keyword=camera%20hanh%20trinh%204k%20o%20to',
+      shopeeUrl: 'https://s.shopee.vn/LpajKTR2b',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Cảm biến Sony Starvis 2 ghi rõ biển số ban đêm và trời mưa, thân máy nhỏ gọn giấu sau gương không che tầm nhìn, giữ nguyên bảo hành điện xe VinFast.'
     },
@@ -139,7 +139,7 @@ window.STORE_DATA = {
       highlight: 'Hộp quà sang trọng · Dưỡng ghế da chống UV',
       image: 'assets/images/car-care.webp',
       variants: ['Set Khử mùi + Dưỡng da', 'Set Nước hoa kẹp gió + Khăn lau'],
-      shopeeUrl: 'https://shopee.vn/search?keyword=nuoc%20hoa%20kep%20cua%20gio%20o%20to',
+      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
       tiktokUrl: 'https://www.tiktok.com/shop',
       desc: 'Bộ 3 món vệ sinh & làm thơm khoang lái: xịt dưỡng taplo/ghế da không bóng nhờn, khăn microfiber 500GSM lau màn hình không trầy và kẹp nước hoa hợp kim.'
     }
@@ -156,7 +156,7 @@ window.STORE_DATA = {
       heart: 'Gỗ tuyết tùng Atlas, Xô thơm',
       base: 'Da thuộc trầm ấm, Hổ phách',
       desc: 'Tạo cảm giác khoang lái hạng sang chuẩn xe Đức, khử mùi ẩm mùa mưa cực tốt mà không bị nồng gắt.',
-      shopeeUrl: 'https://shopee.vn/search?keyword=nuoc%20hoa%20o%20to%20mui%20go%20tuyet%20tung',
+      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -169,7 +169,7 @@ window.STORE_DATA = {
       heart: 'Trà trắng thượng hạng, Hoa nhài',
       base: 'Xạ hương trắng, Gỗ đàn hương nhẹ',
       desc: 'Lựa chọn số 1 cho gia đình có trẻ nhỏ hoặc người dễ say xe — dịu nhẹ, thoáng mũi ngay khi bật điều hòa.',
-      shopeeUrl: 'https://shopee.vn/search?keyword=nuoc%20hoa%20o%20to%20mui%20tra%20trang',
+      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -182,7 +182,7 @@ window.STORE_DATA = {
       heart: 'Hương thảo, Bạch đàn',
       base: 'Gỗ lũa, Rêu sồi',
       desc: 'Trung hòa nhanh mùi nhựa và mùi da mới trên xe vừa rời đại lý, mang lại không khí trong lành suốt chặng đường phố.',
-      shopeeUrl: 'https://shopee.vn/search?keyword=nuoc%20hoa%20khu%20mui%20o%20to%20bien%20xanh',
+      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
       tiktokUrl: 'https://www.tiktok.com/shop'
     }
   ],
@@ -196,7 +196,7 @@ window.STORE_DATA = {
       price: 1890000,
       save: 'Tiết kiệm 360k',
       featured: false,
-      shopeeUrl: 'https://shopee.vn/search?keyword=combo%20phu%20kien%20vf3',
+      shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -207,7 +207,7 @@ window.STORE_DATA = {
       price: 3150000,
       save: 'Tiết kiệm 520k',
       featured: true,
-      shopeeUrl: 'https://shopee.vn/search?keyword=phu%20kien%20vinfast%20vf5%20vf6',
+      shopeeUrl: 'https://s.shopee.vn/qlrKFRX1e',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -218,7 +218,7 @@ window.STORE_DATA = {
       price: 4090000,
       save: 'Tiết kiệm 650k',
       featured: false,
-      shopeeUrl: 'https://shopee.vn/search?keyword=phu%20kien%20vinfast%20vf8%20vf9',
+      shopeeUrl: 'https://s.shopee.vn/gSR7wSAMd',
       tiktokUrl: 'https://www.tiktok.com/shop'
     }
   ],
@@ -240,7 +240,7 @@ window.STORE_DATA = {
           <li><strong>Ốp chìa khóa + Dán cường lực màn hình:</strong> Chi phí rất rẻ nhưng chống xước dăm màn hình giải trí cực hiệu quả.</li>
         </ol>
       `,
-      shopeeUrl: 'https://shopee.vn/search?keyword=phu%20kien%20vinfast%20vf3',
+      shopeeUrl: 'https://s.shopee.vn/W90vdSnhc',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -257,7 +257,7 @@ window.STORE_DATA = {
           <li><strong>Chọn mùi theo đối tượng đi xe:</strong> Đi gia đình có trẻ nhỏ chọn <em>Trà Trắng / Cam Chanh</em>; đi gặp đối tác chọn <em>Gỗ Tuyết Tùng / Da Thuộc</em>.</li>
         </ul>
       `,
-      shopeeUrl: 'https://shopee.vn/search?keyword=nuoc%20hoa%20o%20to%20cao%20cap',
+      shopeeUrl: 'https://s.shopee.vn/115HWYQtgf',
       tiktokUrl: 'https://www.tiktok.com/shop'
     },
     {
@@ -274,7 +274,7 @@ window.STORE_DATA = {
           <li><strong>Tiêu chuẩn bắt buộc:</strong> Chọn loại có cảm biến nhiệt độ đầu phích cắm, tự ngắt khi quá dòng và chuẩn chống nước tối thiểu IP65.</li>
         </ul>
       `,
-      shopeeUrl: 'https://shopee.vn/search?keyword=sac%20di%20dong%20vinfast%207kw',
+      shopeeUrl: 'https://s.shopee.vn/gSR7wSAMd',
       tiktokUrl: 'https://www.tiktok.com/shop'
     }
   ]

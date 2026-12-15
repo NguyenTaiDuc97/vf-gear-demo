@@ -118,6 +118,13 @@ def main():
             m = t_matches[idx]
             html = html[: m.start(2)] + url + html[m.end(2) :]
 
+    if store_shopee:
+        html = re.sub(
+            r'(data-shopee-store href=")[^"]*(")',
+            rf"\g<1>{store_shopee}\g<2>",
+            html,
+        )
+
     with open(INDEX_HTML, "w", encoding="utf-8") as f:
         f.write(html)
 

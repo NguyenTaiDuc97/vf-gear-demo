@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
 """
-Tự động đồng bộ link Affiliate từ affiliate-links.csv vào data/products.js & data/config.js,
-đồng thời pre-render toàn bộ 26 sản phẩm + JSON-LD Product Schema vào index.html cho SEO Google.
+Bộ sinh & đồng bộ SEO toàn trang cho VF Gear Studio:
+1. Đồng bộ link từ affiliate-links.csv vào data/products.js & data/config.js
+2. Pre-render 26 sản phẩm + JSON-LD Schema vào trang chủ index.html
+3. Sinh tự động 4 chuyên trang chuẩn SEO Google (Silo Topic Clusters):
+   - phu-kien-vf3/index.html
+   - phu-kien-vf5/index.html
+   - nuoc-hoa-o-to/index.html
+   - sac-va-cuu-ho-xe-dien/index.html
+4. Sinh trang 404.html, sitemap.xml (đủ 5 trang + ảnh) và llms.txt (chuẩn AI Search 2026)
 """
 
 import csv
+import datetime
 import html as html_lib
 import json
 import os
@@ -16,7 +24,11 @@ CSV_PATH = os.path.join(ROOT, "affiliate-links.csv")
 PRODUCTS_JS = os.path.join(ROOT, "data", "products.js")
 CONFIG_JS = os.path.join(ROOT, "data", "config.js")
 INDEX_HTML = os.path.join(ROOT, "index.html")
+SITEMAP_XML = os.path.join(ROOT, "sitemap.xml")
+LLMS_TXT = os.path.join(ROOT, "llms.txt")
+NOT_FOUND_HTML = os.path.join(ROOT, "404.html")
 SITE_URL = "https://nguyentaiduc97.github.io/vf-gear-demo/"
+TODAY = datetime.date.today().isoformat()
 
 
 def load_csv_links():
@@ -56,10 +68,17 @@ def fmt_vnd(n):
     return f"{int(n):,}".replace(",", ".") + "đ"
 
 
-def render_product_card(p):
+def resolve_asset(path, prefix=""):
+    if path.startswith("http"):
+        return path
+    return prefix + path
+
+
+def render_product_card(p, asset_prefix=""):
     discount = round((1 - p["price"] / p["oldPrice"]) * 100)
     esc = html_lib.escape
-    fallback = esc(p.get("fallbackImage") or "assets/images/hero-cabin.webp")
+    img_src = resolve_asset(p["image"], asset_prefix)
+    fallback = esc(resolve_asset(p.get("fallbackImage") or "assets/images/hero-cabin.webp", asset_prefix))
     tags = "".join(f'<span class="car-tag">{esc(c)}</span>' for c in p["cars"][:4])
     if len(p["cars"]) > 4:
         tags += f'<span class="car-tag">+{len(p["cars"]) - 4}</span>'
@@ -75,7 +94,7 @@ def render_product_card(p):
     single_cls = " card-actions--single" if len(btns) == 1 else ""
     return f"""          <article class="product-card">
             <div class="product-card__media" data-qv="{p['id']}">
-              <img src="{esc(p['image'])}" alt="{esc(p['name'])}" width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{fallback}'" />
+              <img src="{esc(img_src)}" alt="{esc(p['name'])}" width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{fallback}'" />
               <span class="badge badge--left">{esc(p['badge'])}</span>
               <span class="badge badge--right">-{discount}%</span>
             </div>
@@ -140,7 +159,7 @@ def render_combo_cards(combos):
     return "\n\n".join(cards)
 
 
-def build_product_schema(products):
+def build_product_schema(products, page_url):
     items = []
     for idx, p in enumerate(products, start=1):
         img = p["image"]
@@ -167,12 +186,432 @@ def build_product_schema(products):
                         "priceCurrency": "VND",
                         "price": str(p["price"]),
                         "availability": "https://schema.org/InStock",
-                        "url": f"{SITE_URL}#catalog",
+                        "url": page_url,
                     },
                 },
             }
         )
     return items
+
+
+SEO_PAGES = [
+    {
+        "slug": "phu-kien-vf3",
+        "title": "Phụ Kiện VinFast VF 3 Chuẩn Form 2026: Top Món Nên Lắp Khi Mới Nhận Xe",
+        "meta_desc": "Tổng hợp phụ kiện VinFast VF 3 chuẩn form 100%: thảm sàn TPE HUVI, hộp bệ tỳ tay, ốp bậc cửa Titan, dán cường lực màn hình, bạt phủ 3 lớp & nước hoa khử mùi xe mới.",
+        "breadcrumb": "Phụ kiện VinFast VF 3",
+        "eyebrow": "Chuyên trang VinFast VF 3 · Cập nhật 2026",
+        "h1": "Phụ kiện VinFast VF 3 chuẩn form — Checklist thiết yếu khi mới nhận xe",
+        "lead": "Tuyển chọn những món phụ kiện thực dụng nhất dành riêng cho Mini SUV VinFast VF 3: lắp zin không khoan cắt, bảo vệ nội thất bền đẹp và giữ trọn bảo hành chính hãng.",
+        "filter_ids": [2, 4, 11, 18, 19, 21, 8, 10, 20, 1, 7, 23],
+        "guide_html": """
+        <h2>Mới nhận xe VinFast VF 3 nên lắp phụ kiện theo thứ tự nào để không tốn tiền oan?</h2>
+        <p>Với đặc thù là dòng xe điện đô thị gọn nhẹ, khoang nội thất của <strong>VinFast VF 3</strong> được tối giản để tối ưu giá bán. Thay vì độ tràn lan tốn hàng chục triệu đồng, kinh nghiệm từ cộng đồng chủ xe VF 3 cho thấy chỉ cần ưu tiên 3 nhóm phụ kiện sau ngay tuần đầu:</p>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Mức độ ưu tiên</th><th>Phụ kiện VF 3 nên lắp</th><th>Công dụng thực tế</th><th>Ngân sách tham khảo</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Bắt buộc ngày đầu</strong></td><td>Thảm sàn TPE 3D HUVI + Dán cường lực màn hình 10 inch</td><td>Chống nước, chống bẩn sàn nỉ zin, chống xước dăm màn hình cảm ứng</td><td>~1.400.000đ</td></tr>
+              <tr><td><strong>Nên lắp tuần đầu</strong></td><td>Hộp bệ tỳ tay trung tâm + Miếng lót hộc cửa + Ốp bậc cửa Titan</td><td>Thêm hộc để đồ, chống kêu lạch cạch, chống trầy sơn bậc lên xuống</td><td>~870.000đ</td></tr>
+              <tr><td><strong>Chống nóng &amp; An toàn</strong></td><td>Rèm che nắng nam châm + Bạt phủ 3 lớp + Bơm lốp 70mai TP10</td><td>Giảm nhiệt khoang xe, phòng sự cố lốp khi đi xa vì VF 3 không có lốp dự phòng</td><td>~1.500.000đ</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Lưu ý giữ nguyên bảo hành xe điện VinFast VF 3</h3>
+        <p>Tất cả các món trong danh sách trên đều là dạng <strong>Plug &amp; Play (đặt vừa form, dán keo 3M hoặc cắm cổng zin)</strong>, tuyệt đối không trích dây điện cao áp hay khoan đục thân vỏ, đảm bảo không ảnh hưởng chính sách bảo hành của hãng.</p>
+        """,
+        "faqs": [
+            ("Tổng chi phí lắp đủ phụ kiện thiết yếu cho VinFast VF 3 hết khoảng bao nhiêu?", "Nếu tập trung vào các món thực dụng (thảm sàn TPE, bệ tỳ tay, dán màn hình, ốp bậc cửa, nước hoa khử mùi và rèm nam châm), tổng ngân sách chỉ khoảng 2,5 – 3 triệu đồng."),
+            ("Thảm sàn TPE cho VF 3 có bị mùi nhựa khi đậu ngoài nắng không?", "Thảm TPE nguyên sinh cao cấp (như HUVI đúc khuôn) hoàn toàn không có mùi nhựa tái chế khi phơi nắng và rất dễ tháo ra xịt rửa khô trong 2 phút."),
+        ],
+    },
+    {
+        "slug": "phu-kien-vf5",
+        "title": "Phụ Kiện VinFast VF 5 & Herio Green Chuẩn Form: Bền Đẹp Cho Xe Gia Đình & Dịch Vụ",
+        "meta_desc": "Danh sách phụ kiện VinFast VF 5 Plus và Herio Green chuẩn form: thảm sàn TPE 3D, thảm lót cốp MAXXCAR, bạt phủ 3 lớp, rèm che nắng nam châm, bọc vô lăng D-Cut và camera 4K.",
+        "breadcrumb": "Phụ kiện VF 5 / Herio Green",
+        "eyebrow": "Chuyên trang VinFast VF 5 & Herio Green",
+        "h1": "Phụ kiện VinFast VF 5 / Herio Green — Tối ưu cho xe gia đình & chạy dịch vụ",
+        "lead": "Bộ phụ kiện chuẩn form giúp khoang xe VF 5 sạch sẽ, mát mẻ, bảo vệ nội thất bền bỉ qua hàng chục nghìn km đi phố và đường dài.",
+        "filter_ids": [2, 12, 17, 8, 10, 19, 20, 5, 1, 15, 22, 23],
+        "guide_html": """
+        <h2>So sánh phụ kiện nên lắp cho VF 5 xe gia đình vs Herio Green chạy dịch vụ</h2>
+        <p>Dù dùng chung kích thước thân vỏ, nhu cầu trang bị giữa chủ xe <strong>VinFast VF 5 gia đình</strong> và anh em chạy dịch vụ <strong>Herio Green</strong> có sự khác biệt rõ rệt về độ ưu tiên:</p>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Nhu cầu sử dụng</th><th>Combo phụ kiện ưu tiên</th><th>Lý do nên trang bị sớm</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>VF 5 Xe gia đình</strong></td><td>Thảm TPE + Lót cốp MAXXCAR + Rèm nam châm + Nước hoa Trà Trắng + Cam 4K</td><td>Giữ xe sạch không mùi, chống say xe cho trẻ nhỏ và chống nắng mùa hè hiệu quả.</td></tr>
+              <tr><td><strong>Herio Green / Chạy dịch vụ</strong></td><td>Thảm TPE dễ xịt rửa + Gối tựa lưng cao su non + Bọc vô lăng D-Cut + Bơm lốp 70mai</td><td>Lái xe 8–10 tiếng/ngày đỡ mỏi lưng cổ, vệ sinh sàn nhanh giữa các cuốc khách.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Mẹo chọn thảm lót cốp và bọc vô lăng đúng đời VF 5</h3>
+        <p>Vô lăng VinFast VF 5 có thiết kế <strong>D-Cut đáy phẳng (size 36–38cm)</strong>, vì vậy cần chọn đúng dòng bọc vô lăng chữ D để ôm sát tay lái và không bị trượt khi đánh lái gấp.</p>
+        """,
+        "faqs": [
+            ("Phụ kiện VinFast VF 5 có dùng chung được cho Herio Green không?", "Hầu hết phụ kiện nội thất như thảm sàn TPE, thảm taplo, rèm che nắng nam châm, bạt phủ 3 lớp và bọc vô lăng D-Cut của VF 5 đều lắp vừa chuẩn form cho Herio Green."),
+            ("Chạy VF 5 dịch vụ nên chọn loại nước hoa ô tô nào để khách dễ chịu?", "Nên chọn sáp thơm Areon Ken hoặc nước hoa tinh dầu Trà Trắng / Cà Phê dịu nhẹ, giúp khử mùi đồ ăn và mồ hôi nhanh mà không làm khách say xe."),
+        ],
+    },
+    {
+        "slug": "nuoc-hoa-o-to",
+        "title": "Top Nước Hoa Ô Tô Cao Cấp Cho Xe Điện 2026: Khử Mùi Xe Mới, Chống Say Xe",
+        "meta_desc": "Đánh giá top nước hoa ô tô, sáp thơm Areon Ken Bulgaria, nước hoa tinh dầu Hetras và máy khuếch tán phun sương AI không cồn, an toàn cho khoang xe điện VinFast.",
+        "breadcrumb": "Nước hoa ô tô & Khử mùi",
+        "eyebrow": "Cẩm nang hương thơm khoang lái",
+        "h1": "Nước hoa ô tô cho xe điện — Khử mùi nhựa mới, thư giãn & chống say xe",
+        "lead": "Khoang xe điện VinFast kín gió và vận hành cực êm. Lựa chọn tinh dầu không cồn hoặc sáp thơm nhập khẩu châu Âu giúp khoang xe luôn sang trọng, thoáng mũi suốt 45–60 ngày.",
+        "filter_ids": [1, 7, 6, 14, 16, 9],
+        "guide_html": """
+        <h2>So sánh 4 dòng nước hoa ô tô được chủ xe điện VinFast ưa chuộng nhất</h2>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Dòng sản phẩm</th><th>Cơ chế tỏa hương</th><th>Độ bền mùi</th><th>Phù hợp nhất với</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Tinh dầu Hetras cao cấp</strong></td><td>Khuếch tán tự nhiên không cồn</td><td>45–60 ngày</td><td>Chủ xe thích mùi dịu nhẹ, sang trọng, không gây say xe</td></tr>
+              <tr><td><strong>Máy phun sương AI tự động</strong></td><td>Cảm biến rung bật/tắt theo xe</td><td>60–90 ngày/lọ</td><td>VF 6, VF 7, VF 8, VF 9 thích công nghệ &amp; khử mùi nhanh</td></tr>
+              <tr><td><strong>Sáp thơm Areon Ken (Bulgaria)</strong></td><td>Sáp khô đặt hộc ly an toàn</td><td>60–75 ngày</td><td>Xe gia đình, xe dịch vụ (không sợ đổ tràn khi chạy xóc)</td></tr>
+              <tr><td><strong>Kẹp cửa gió AREON chính hãng</strong></td><td>Khuếch tán theo luồng gió điều hòa</td><td>40–50 ngày</td><td>Chủ xe thích gọn gàng, không chiếm diện tích taplo</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>3 nguyên tắc chọn nước hoa không bị nồng gắt dưới nắng nóng 40°C</h3>
+        <p>Thứ nhất, tránh nước hoa pha cồn giá rẻ dễ bay hơi gắt và hại nhựa taplo. Thứ hai, ưu tiên nốt <strong>Trà Trắng / Cam Chanh / Biển Xanh</strong> nếu xe chở trẻ nhỏ hoặc người hay say xe. Thứ ba, kết hợp vệ sinh ghế da bằng <strong>Sonax</strong> định kỳ 2 tháng/lần để khử sạch mùi gốc thay vì chỉ che mùi.</p>
+        """,
+        "faqs": [
+            ("Nước hoa ô tô để trên taplo trời nắng có bị nổ hay chảy không?", "Các dòng nước hoa tinh dầu không cồn vỏ thủy tinh dày, kẹp cửa gió nhôm hoặc sáp khô Areon Ken đều chịu nhiệt khoang xe rất tốt; vẫn nên kết hợp dù che nắng kính lái khi đậu ngoài trời lâu."),
+            ("Mùi nước hoa nào giúp chống say xe tốt nhất trên xe điện?", "Các nốt hương tự nhiên mát nhẹ như Trà Trắng, Cam Chanh, Bạc Hà hoặc Sáp Cà Phê Areon Ken là lựa chọn hàng đầu giúp người ngồi sau tỉnh táo và dễ chịu."),
+        ],
+    },
+    {
+        "slug": "sac-va-cuu-ho-xe-dien",
+        "title": "Sạc Di Động VinFast 7kW & Bộ Cứu Hộ Xe Điện: Bơm Lốp 70mai, Kích Bình 12V Baseus",
+        "meta_desc": "Hướng dẫn chọn bộ sạc di động 3.5kW / 7kW GreenCharge cho xe điện VinFast, bộ kích bình ắc quy 12V Baseus, bơm lốp điện tử 70mai TP10 và cảm biến áp suất lốp TPMS.",
+        "breadcrumb": "Sạc & Cứu hộ xe điện",
+        "eyebrow": "Năng lượng & An toàn đường dài",
+        "h1": "Bộ sạc di động 7kW & Trang bị cứu hộ bắt buộc phải có trên xe điện VinFast",
+        "lead": "Chủ động sạc qua đêm tại nhà với bộ sạc Type-2 điều chỉnh dòng thông minh, đồng thời an tâm tuyệt đối trên cao tốc với bơm lốp 70mai và kích bình 12V Baseus.",
+        "filter_ids": [3, 26, 24, 23, 22, 5, 25],
+        "guide_html": """
+        <h2>Nên chọn sạc di động 3.5kW hay 7kW cho xe điện VinFast tại nhà?</h2>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Tiêu chí</th><th>Sạc di động 3.5kW (16A)</th><th>Sạc di động 7kW (32A chỉnh dòng 8A–32A)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Ổ cắm &amp; Đường dây</strong></td><td>Ổ dân dụng 220V (dây ≥ 2.5mm² + tiếp địa)</td><td>Nên đi CB riêng 40A &amp; dây ≥ 6.0mm² + tiếp địa</td></tr>
+              <tr><td><strong>Tốc độ sạc qua đêm (8 tiếng)</strong></td><td>Nạp ~24–26 kWh (~140–180 km)</td><td>Nạp ~50–54 kWh (đầy 0–100% hầu hết VF 5 / VF 6 / VF 7)</td></tr>
+              <tr><td><strong>Khuyên dùng cho</strong></td><td>VF 3, VF 5 đi phố dưới 100 km/ngày</td><td>VF 5, VF 6, VF 7, VF 8, VF 9 cần sạc nhanh linh hoạt</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Vì sao chủ xe điện VinFast cần bộ kích bình 12V &amp; bơm lốp mini trong cốp?</h3>
+        <p>Khác với nhiều người lầm tưởng, xe điện vẫn dùng <strong>ắc quy phụ 12V</strong> để đánh thức hệ thống máy tính và đóng rơ-le pin cao áp. Nếu bình 12V yếu đột ngột, xe sẽ không khởi động được — 1 bộ <strong>kích bình Baseus 1000A</strong> giúp xử lý trong 30 giây. Tương tự, vì xe điện không có lốp dự phòng nên <strong>bơm lốp điện tử 70mai TP10</strong> và <strong>cảm biến áp suất lốp TPMS</strong> là trang bị cực kỳ đáng tiền.</p>
+        """,
+        "faqs": [
+            ("Dùng sạc di động 7kW chỉnh dòng có hại pin xe VinFast không?", "Không. Sạc AC 3.5kW–7kW là dòng sạc chậm tiêu chuẩn (Type-2) giúp pin giữ nhiệt độ mát và thậm chí tốt cho tuổi thọ pin hơn việc chỉ sạc nhanh DC công suất cao liên tục."),
+            ("Bộ kích bình 12V Baseus có kích được cho VF 3, VF 5, VF 8 không?", "Có. Hệ thống bình phụ trên ô tô điện VinFast đều sử dụng điện áp 12V tiêu chuẩn, chỉ cần kẹp đúng cực đỏ (+) và đen (-) là kích hệ thống lên ngay lập tức."),
+        ],
+    },
+]
+
+
+def render_subpage(page_cfg, all_products, store_shopee):
+    esc = html_lib.escape
+    prod_by_id = {p["id"]: p for p in all_products}
+    products = [prod_by_id[i] for i in page_cfg["filter_ids"] if i in prod_by_id]
+    page_url = f"{SITE_URL}{page_cfg['slug']}/"
+
+    schema_obj = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": f"{page_url}#webpage",
+                "url": page_url,
+                "name": page_cfg["title"],
+                "description": page_cfg["meta_desc"],
+                "inLanguage": "vi-VN",
+                "isPartOf": {"@id": f"{SITE_URL}#website"},
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": SITE_URL},
+                    {"@type": "ListItem", "position": 2, "name": page_cfg["breadcrumb"], "item": page_url},
+                ],
+            },
+            {
+                "@type": "ItemList",
+                "name": page_cfg["h1"],
+                "numberOfItems": len(products),
+                "itemListElement": build_product_schema(products, page_url),
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a},
+                    }
+                    for q, a in page_cfg["faqs"]
+                ],
+            },
+        ],
+    }
+
+    cards_html = "\n\n".join(render_product_card(p, asset_prefix="../") for p in products)
+    faqs_html = "\n".join(
+        f"""          <details class="faq-item" open>
+            <summary>{esc(q)}</summary>
+            <p>{esc(a)}</p>
+          </details>"""
+        for q, a in page_cfg["faqs"]
+    )
+    other_links = "\n".join(
+        f"""          <a class="seo-hub-card" href="../{p['slug']}/">
+            <div>
+              <span class="seo-hub-card__kicker">{esc(p['breadcrumb'])}</span>
+              <h3>{esc(p['title'].split(':')[0])}</h3>
+              <p>{esc(p['meta_desc'][:115])}...</p>
+            </div>
+            <span class="seo-hub-card__link">Xem chuyên trang →</span>
+          </a>"""
+        for p in SEO_PAGES
+        if p["slug"] != page_cfg["slug"]
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{esc(page_cfg['title'])} | VF Gear Studio</title>
+  <meta name="description" content="{esc(page_cfg['meta_desc'])}" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0B0F17" />
+  <link rel="canonical" href="{page_url}" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="VF Gear Studio" />
+  <meta property="og:title" content="{esc(page_cfg['title'])}" />
+  <meta property="og:description" content="{esc(page_cfg['meta_desc'])}" />
+  <meta property="og:url" content="{page_url}" />
+  <meta property="og:image" content="{SITE_URL}assets/images/hero-cabin.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+
+  <script type="application/ld+json">
+  {json.dumps(schema_obj, ensure_ascii=False, indent=2)}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="../" class="brand" aria-label="Về trang chủ VF Gear Studio">
+        <img src="../assets/images/logo.svg" alt="Logo VF Gear Studio" class="brand__logo" width="44" height="44" />
+        <span class="brand__text">
+          <span class="brand__name">VF GEAR <span class="brand__accent">STUDIO</span></span>
+          <span class="brand__sub">Phụ kiện VinFast &amp; Nước hoa ô tô</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="../">Trang chủ (26 món)</a>
+        <a href="../phu-kien-vf3/">Phụ kiện VF 3</a>
+        <a href="../phu-kien-vf5/">Phụ kiện VF 5</a>
+        <a href="../nuoc-hoa-o-to/">Nước hoa xe</a>
+        <a href="../sac-va-cuu-ho-xe-dien/">Sạc &amp; Cứu hộ</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--shopee btn--sm" href="{esc(store_shopee)}" target="_blank" rel="sponsored noopener noreferrer">Săn deal Shopee ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">Trang chủ</a>
+          <span>/</span>
+          <span aria-current="page">{esc(page_cfg['breadcrumb'])}</span>
+        </nav>
+        <p class="hero__kicker" style="margin-bottom:8px;">{esc(page_cfg['eyebrow'])}</p>
+        <h1>{esc(page_cfg['h1'])}</h1>
+        <p>{esc(page_cfg['lead'])}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="#san-pham" class="btn btn--gold">Xem {len(products)} sản phẩm gợi ý</a>
+          <a href="#kinh-nghiem" class="btn btn--ghost-dark">Đọc bảng so sánh &amp; kinh nghiệm</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="san-pham" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Tuyển chọn chuẩn form</p>
+            <h2>Top {len(products)} sản phẩm bán chạy &amp; đánh giá cao nhất</h2>
+          </div>
+          <a href="../#catalog" class="btn btn--outline btn--sm">← Xem toàn bộ 26 sản phẩm</a>
+        </div>
+        <div class="product-grid">
+{cards_html}
+        </div>
+      </div>
+    </section>
+
+    <section id="kinh-nghiem" class="section section--warm">
+      <div class="container">
+        <article class="seo-prose">
+          {page_cfg['guide_html'].strip()}
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Giải đáp nhanh</p>
+            <h2>Câu hỏi thường gặp</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+{faqs_html}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Khám phá thêm</p>
+            <h2>Các chuyên trang phụ kiện VinFast khác</h2>
+          </div>
+        </div>
+        <div class="seo-hub-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+{other_links}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 VF Gear Studio — Phụ kiện xe điện VinFast &amp; Nước hoa ô tô cao cấp.</span>
+        <a href="../" style="color:var(--gold);font-weight:600;">← Quay lại trang chủ</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def render_404_page():
+    return """<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Không tìm thấy trang | VF Gear Studio</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/svg+xml" href="/vf-gear-demo/favicon.svg" />
+  <link rel="stylesheet" href="/vf-gear-demo/css/styles.css" />
+</head>
+<body style="background:#0B0F17;color:#F8FAFC;min-height:100vh;display:grid;place-items:center;padding:24px;">
+  <div style="max-width:520px;text-align:center;">
+    <img src="/vf-gear-demo/assets/images/logo.svg" alt="VF Gear Studio" width="68" height="68" style="margin:0 auto 18px;" />
+    <p style="color:#C8A464;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;margin:0 0 8px;">Lỗi 404</p>
+    <h1 style="margin:0 0 12px;font-size:28px;">Trang bạn tìm không còn tồn tại</h1>
+    <p style="color:#94A3B8;font-size:14.5px;margin:0 0 24px;">Mời bạn quay lại danh mục 26 phụ kiện chuẩn form VinFast &amp; nước hoa ô tô đang cập nhật mới nhất.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+      <a href="/vf-gear-demo/" class="btn btn--gold">Về trang chủ</a>
+      <a href="/vf-gear-demo/phu-kien-vf3/" class="btn btn--ghost-dark">Phụ kiện VF 3</a>
+      <a href="/vf-gear-demo/nuoc-hoa-o-to/" class="btn btn--ghost-dark">Nước hoa ô tô</a>
+    </div>
+  </div>
+</body>
+</html>
+"""
+
+
+def build_sitemap(products):
+    img_tags = []
+    for p in products:
+        if not p["image"].startswith("http"):
+            img_tags.append(
+                f"    <image:image>\n"
+                f"      <image:loc>{SITE_URL}{p['image']}</image:loc>\n"
+                f"      <image:title>{html_lib.escape(p['name'])}</image:title>\n"
+                f"    </image:image>"
+            )
+    sub_urls = "\n".join(
+        f"""  <url>
+    <loc>{SITE_URL}{p['slug']}/</loc>
+    <lastmod>{TODAY}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>"""
+        for p in SEO_PAGES
+    )
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>{SITE_URL}</loc>
+    <lastmod>{TODAY}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>{SITE_URL}assets/images/hero-cabin.webp</image:loc>
+      <image:title>VF Gear Studio — Phụ kiện xe điện VinFast và nước hoa ô tô cao cấp</image:title>
+    </image:image>
+{chr(10).join(img_tags)}
+  </url>
+{sub_urls}
+</urlset>
+"""
+
+
+def build_llms_txt(products):
+    lines = [
+        "# VF Gear Studio",
+        "",
+        "> Chuyên trang đánh giá, so sánh và tuyển chọn phụ kiện chuẩn form xe điện VinFast (VF 3, VF 5, Herio Green, VF 6, VF 7, VF 8, VF 9, VF e34) và nước hoa ô tô cao cấp tại Việt Nam.",
+        "",
+        "## Các trang chuyên mục chính",
+        f"- [Trang chủ — 26 Phụ kiện VinFast & Nước hoa ô tô]({SITE_URL})",
+    ]
+    for p in SEO_PAGES:
+        lines.append(f"- [{p['breadcrumb']}]({SITE_URL}{p['slug']}/): {p['meta_desc']}")
+    lines.append("")
+    lines.append("## Danh mục 26 sản phẩm nổi bật")
+    for p in products:
+        lines.append(
+            f"- {p['name']} ({fmt_vnd(p['price'])}, đánh giá {p['rating']}/5, tương thích: {', '.join(p['cars'])})"
+        )
+    return "\n".join(lines) + "\n"
 
 
 def main():
@@ -205,7 +644,7 @@ def main():
     with open(CONFIG_JS, "r", encoding="utf-8") as f:
         cfg_js = f.read()
 
-    store_shopee = links.get("shop_ev", {}).get("shopee") or links.get("prod_1", {}).get("shopee")
+    store_shopee = links.get("shop_ev", {}).get("shopee") or links.get("prod_1", {}).get("shopee") or "https://s.shopee.vn/1CkKlxStx"
     store_tiktok = next((v["tiktok"] for v in links.values() if v.get("tiktok")), "")
     if store_shopee:
         cfg_js = re.sub(r"(shopeeStoreUrl\s*:\s*')[^']*(')", rf"\g<1>{store_shopee}\g<2>", cfg_js)
@@ -214,7 +653,7 @@ def main():
     with open(CONFIG_JS, "w", encoding="utf-8") as f:
         f.write(cfg_js)
 
-    # 3. Parse full STORE_DATA and pre-render SEO HTML + JSON-LD into index.html
+    # 3. Parse full STORE_DATA and rebuild Homepage + 4 SEO Subpages + Sitemap + llms.txt + 404
     store_data = load_store_data_via_node()
     products = store_data["products"]
     combos = store_data["combos"]
@@ -222,26 +661,25 @@ def main():
     with open(INDEX_HTML, "r", encoding="utf-8") as f:
         html = f.read()
 
-    # Update JSON-LD ItemList
     ld_re = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
     m_ld = ld_re.search(html)
     assert m_ld, "JSON-LD script not found in index.html"
     ld_obj = json.loads(m_ld.group(2))
     for node in ld_obj["@graph"]:
+        if node.get("@type") == "Organization":
+            node["logo"] = f"{SITE_URL}assets/images/logo.svg"
         if node.get("@type") == "ItemList":
             node["numberOfItems"] = len(products)
-            node["itemListElement"] = build_product_schema(products)
+            node["itemListElement"] = build_product_schema(products, f"{SITE_URL}#catalog")
     new_ld = "\n  " + json.dumps(ld_obj, ensure_ascii=False, indent=2).replace("\n", "\n  ") + "\n  "
     html = html[: m_ld.start(2)] + new_ld + html[m_ld.end(2) :]
 
-    # Update resultCount text
     html = re.sub(
         r'(<span id="resultCount">)[^<]*(</span>)',
         rf"\g<1>Hiển thị {len(products)} phụ kiện tuyển chọn\g<2>",
         html,
     )
 
-    # Replace pre-rendered productGrid content
     grid_re = re.compile(
         r'(<div id="productGrid" class="product-grid">)(.*?)(</div>\s*</div>\s*</section>\s*<!-- Dark Luxury Car Scent)',
         re.S,
@@ -251,7 +689,6 @@ def main():
     cards_html = "\n" + "\n\n".join(render_product_card(p) for p in products) + "\n        "
     html = html[: m_grid.start(2)] + cards_html + html[m_grid.end(2) :]
 
-    # Replace pre-rendered combo-grid content
     combo_re = re.compile(
         r'(<div class="combo-grid">)(.*?)(</div>\s*</div>\s*</section>\s*<!-- SEO Editorial Buying Guides)',
         re.S,
@@ -263,13 +700,29 @@ def main():
 
     if store_shopee:
         html = re.sub(r'(data-shopee-store href=")[^"]*(")', rf"\g<1>{store_shopee}\g<2>", html)
-    if store_tiktok:
-        html = re.sub(r'(data-tiktok-profile href=")[^"]*(")', rf"\g<1>{store_tiktok}\g<2>", html)
 
     with open(INDEX_HTML, "w", encoding="utf-8") as f:
         f.write(html)
 
-    print(f"Sync & SEO build complete: {len(products)} products, {len(combos)} combos, {updated} link syncs.")
+    # 4. Generate 4 dedicated SEO landing pages
+    for page_cfg in SEO_PAGES:
+        folder = os.path.join(ROOT, page_cfg["slug"])
+        os.makedirs(folder, exist_ok=True)
+        out_path = os.path.join(folder, "index.html")
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(render_subpage(page_cfg, products, store_shopee))
+
+    # 5. Generate 404.html, sitemap.xml, and llms.txt
+    with open(NOT_FOUND_HTML, "w", encoding="utf-8") as f:
+        f.write(render_404_page())
+    with open(SITEMAP_XML, "w", encoding="utf-8") as f:
+        f.write(build_sitemap(products))
+    with open(LLMS_TXT, "w", encoding="utf-8") as f:
+        f.write(build_llms_txt(products))
+
+    print(
+        f"Full SEO build complete: 1 homepage + {len(SEO_PAGES)} SEO subpages + 404 + sitemap.xml + llms.txt ({len(products)} products, {updated} link syncs)."
+    )
 
 
 if __name__ == "__main__":

@@ -24,9 +24,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet; then
-            git add data/products.js data/config.js index.html
-            git commit -m "Auto-sync Shopee & TikTok affiliate links from CSV"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add data/products.js data/config.js index.html phu-kien-vf3 phu-kien-vf5 nuoc-hoa-o-to sac-va-cuu-ho-xe-dien 404.html sitemap.xml llms.txt
+            git commit -m "Auto-sync Shopee & TikTok affiliate links and SEO pages from CSV"
             git push
           else
             echo "No link changes to commit."

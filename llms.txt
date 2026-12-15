@@ -1,0 +1,38 @@
+# VF Gear Studio
+
+> Chuyên trang đánh giá, so sánh và tuyển chọn phụ kiện chuẩn form xe điện VinFast (VF 3, VF 5, Herio Green, VF 6, VF 7, VF 8, VF 9, VF e34) và nước hoa ô tô cao cấp tại Việt Nam.
+
+## Các trang chuyên mục chính
+- [Trang chủ — 26 Phụ kiện VinFast & Nước hoa ô tô](https://nguyentaiduc97.github.io/vf-gear-demo/)
+- [Phụ kiện VinFast VF 3](https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf3/): Tổng hợp phụ kiện VinFast VF 3 chuẩn form 100%: thảm sàn TPE HUVI, hộp bệ tỳ tay, ốp bậc cửa Titan, dán cường lực màn hình, bạt phủ 3 lớp & nước hoa khử mùi xe mới.
+- [Phụ kiện VF 5 / Herio Green](https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf5/): Danh sách phụ kiện VinFast VF 5 Plus và Herio Green chuẩn form: thảm sàn TPE 3D, thảm lót cốp MAXXCAR, bạt phủ 3 lớp, rèm che nắng nam châm, bọc vô lăng D-Cut và camera 4K.
+- [Nước hoa ô tô & Khử mùi](https://nguyentaiduc97.github.io/vf-gear-demo/nuoc-hoa-o-to/): Đánh giá top nước hoa ô tô, sáp thơm Areon Ken Bulgaria, nước hoa tinh dầu Hetras và máy khuếch tán phun sương AI không cồn, an toàn cho khoang xe điện VinFast.
+- [Sạc & Cứu hộ xe điện](https://nguyentaiduc97.github.io/vf-gear-demo/sac-va-cuu-ho-xe-dien/): Hướng dẫn chọn bộ sạc di động 3.5kW / 7kW GreenCharge cho xe điện VinFast, bộ kích bình ắc quy 12V Baseus, bơm lốp điện tử 70mai TP10 và cảm biến áp suất lốp TPMS.
+
+## Danh mục 26 sản phẩm nổi bật
+- Nước hoa ô tô tinh dầu cao cấp Hetras — Hương Gỗ & Trà Trắng (Không gây say xe) (389.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Thảm lót sàn nhựa TPE 3D đúc khuôn VinFast VF 3 / VF 5 HUVI chính hãng (Không mùi) (1.290.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)
+- Bộ sạc di động GreenCharge Pro 7kW / 3.5kW Type-2 cho ô tô điện VinFast (3.450.000đ, đánh giá 4.8/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)
+- Hộp tỳ tay / Bệ tỳ tay trung tâm cao cấp cho xe VinFast VF 3 (Lắp zin không khoan) (520.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7)
+- Camera hành trình 70mai 4K A810S HDR cảm biến Sony STARVIS 2 (Ghi hình đêm siêu nét) (2.890.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Nước hoa kẹp cửa gió ô tô AREON chính hãng khử mùi hương thiên nhiên (245.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Máy khuếch tán tinh dầu ô tô AI phun sương thông minh (Tự bật/tắt theo chuyển động xe) (349.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Bộ rèm che nắng nam châm loại 1 chuẩn form VinFast VF 3 / VF 5 / VF 6 / VF 7 / VF 8 / VF 9 (390.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)
+- Máy hút bụi ô tô cầm tay không dây Baseus A5 130W lực hút mạnh 16.000Pa (Pin 7500mAh) (890.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Bọc vô lăng D-Cut thể thao vân Carbon phối da lộn chuẩn VinFast VF 3 – VF 9 (279.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)
+- Bạt phủ xe VinFast VF 3 cao cấp 3 lớp tráng bạc cách nhiệt, chống nước, chống trộm gương (420.000đ, đánh giá 4.9/5, tương thích: VF 3)
+- Bạt phủ ô tô VinFast VF 5 / Herio Green 3 lớp tráng bạc cách nhiệt chống thấm nước (465.000đ, đánh giá 4.9/5, tương thích: VF 5)
+- Dù / Ô che nắng kính lái ô tô chống tia UV cao cấp (Tặng kèm bao da gấp gọn) (159.000đ, đánh giá 4.8/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Sáp thơm nước hoa ô tô Areon Ken chính hãng nhập khẩu Bulgaria (Khử mùi cực tốt) (175.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Bộ gối tựa đầu & gối tựa lưng ô tô cao su non nguyên khối siêu đàn hồi (295.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Combo làm sạch & dưỡng ghế da nội thất ô tô Sonax chính hãng Đức (445.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Thảm lót cốp nhựa TPE 5D MAXXCAR chuẩn form VinFast VF 3 / VF 5 / VF 6 / VF 7 / VF 8 (490.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8)
+- Bộ ốp bậc cửa / Nẹp bước chân trong ngoài chống trầy VinFast VF 3 vân Titan cao cấp (265.000đ, đánh giá 4.9/5, tương thích: VF 3)
+- Dán cường lực Nano dẻo bảo vệ màn hình giải trí VinFast VF 3 – VF 9 / Herio / Limo Green (119.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)
+- Thảm taplo chống nắng 3 lớp chuẩn form VinFast VF 3 / VF 5 / VF 6 / VF 7 / VF 8 / VF 9 / e34 (195.000đ, đánh giá 4.8/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)
+- Bộ miếng lót hộc cánh cửa & hộc để nước cao su chống trượt VinFast VF 3 (89.000đ, đánh giá 4.9/5, tương thích: VF 3)
+- Cảm biến áp suất lốp van ngoài 70mai Lite 2 T05 (Sạc năng lượng mặt trời) (1.090.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Máy bơm lốp ô tô điện tử mini Xiaomi 70mai TP10 tự ngắt chuẩn áp suất (690.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Bộ kích bình ắc quy 12V ô tô Baseus Super Energy Air 1000A (Pin 10.000mAh) (1.150.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Giá đỡ điện thoại ô tô Baseus kẹp cửa gió nam châm hút siêu mạnh (Kèm kẹp dây cáp) (169.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34, Dùng chung)
+- Túi đựng cáp sạc ô tô điện VinFast chống nước, chống sốc gọn cốp (185.000đ, đánh giá 4.9/5, tương thích: VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, VF e34)

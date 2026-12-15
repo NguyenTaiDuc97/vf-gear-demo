@@ -382,6 +382,30 @@
     if (e.key === 'Escape') ['quickViewOverlay', 'guideOverlay', 'cartOverlay'].forEach(closeOverlay);
   });
 
+  function initAnalytics() {
+    if (!cfg.ga4Id) return;
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(cfg.ga4Id)}`;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', cfg.ga4Id);
+  }
+
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[rel*="sponsored"]');
+    if (a && typeof window.gtag === 'function') {
+      window.gtag('event', 'affiliate_click', {
+        link_url: a.href,
+        link_text: a.textContent.trim(),
+        page_path: window.location.pathname
+      });
+    }
+  });
+
+  initAnalytics();
   applyBranding();
   renderFilters();
   renderProducts();

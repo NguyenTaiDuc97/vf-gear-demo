@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="crestBg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#070B12"/>
+    </linearGradient>
+    <linearGradient id="goldMetal" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2DFAF"/>
+      <stop offset="48%" stop-color="#C8A464"/>
+      <stop offset="100%" stop-color="#8A682C"/>
+    </linearGradient>
+    <linearGradient id="silverWing" x1="16" y1="18" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculpted Hexagonal Automotive Crest -->
+  <path d="M32 3.5L56.5 14.5V35.5C56.5 47.2 46.6 55.9 32 60.5C17.4 55.9 7.5 47.2 7.5 35.5V14.5L32 3.5Z" fill="url(#crestBg)" stroke="url(#goldMetal)" stroke-width="2.2"/>
+  <path d="M32 7.5L52.5 16.8V34.8C52.5 44.5 44.1 51.8 32 55.8C19.9 51.8 11.5 44.5 11.5 34.8V16.8L32 7.5Z" stroke="rgba(242,223,175,0.22)" stroke-width="1"/>
+  <!-- Aerodynamic V-Wing Emblem -->
+  <path d="M16.5 21.5L23.5 21.5L32 41.5L40.5 21.5L47.5 21.5L35.2 48.5H28.8L16.5 21.5Z" fill="url(#silverWing)"/>
+  <!-- Precision Gold Electric Chevron Core -->
+  <path d="M26.5 21.5H37.5L32 33.8L26.5 21.5Z" fill="url(#goldMetal)"/>
+  <!-- Subtle Speed Horizon Accent -->
+  <path d="M24 51.5H40" stroke="url(#goldMetal)" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+</svg>

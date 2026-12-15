@@ -1,5 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0B0F17"/>
-  <path d="M14 19h8l6 20 6-20h8L31.5 47h-7L14 19z" fill="#F8FAFC"/>
-  <path d="M40 19h12v5.5h-6.5v5.5h5.5v5.5h-5.5V47H40V19z" fill="#C8A464"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="crestBg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#070B12"/>
+    </linearGradient>
+    <linearGradient id="goldMetal" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2DFAF"/>
+      <stop offset="50%" stop-color="#C8A464"/>
+      <stop offset="100%" stop-color="#8A682C"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3.5L56.5 14.5V35.5C56.5 47.2 46.6 55.9 32 60.5C17.4 55.9 7.5 47.2 7.5 35.5V14.5L32 3.5Z" fill="url(#crestBg)" stroke="url(#goldMetal)" stroke-width="2.5"/>
+  <path d="M16.5 21.5H23.5L32 41.5L40.5 21.5H47.5L35.2 48.5H28.8L16.5 21.5Z" fill="#F8FAFC"/>
+  <path d="M26.5 21.5H37.5L32 33.8L26.5 21.5Z" fill="url(#goldMetal)"/>
 </svg>

@@ -50,12 +50,13 @@ def main():
         prod_js = f.read()
 
     # Order of shopeeUrl / tiktokUrl occurrences in data/products.js:
-    # 0..5 = prod_1..prod_6
-    # 6..8 = scents (cedar->prod_1, whitetea->scent_diff, ocean->shop_scent)
-    # 9..11 = combos (vf3->combo_vf3, vf56->prod_2, vf789->shop_ev)
-    # 12..14 = guides (vf3->prod_4, perfume->prod_1, charger->prod_3)
+    # 0..9 = prod_1..prod_10
+    # 10..12 = scents (cedar->prod_1, whitetea->scent_diff, ocean->shop_scent)
+    # 13..15 = combos (vf3->combo_vf3, vf56->prod_2, vf789->shop_ev)
+    # 16..18 = guides (vf3->prod_4, perfume->prod_1, charger->prod_3)
     slot_map = [
         "prod_1", "prod_2", "prod_3", "prod_4", "prod_5", "prod_6",
+        "prod_7", "prod_8", "prod_9", "prod_10",
         "prod_1", "scent_diff", "shop_scent",
         "combo_vf3", "prod_2", "shop_ev",
         "prod_4", "prod_1", "prod_3",
@@ -88,12 +89,13 @@ def main():
     with open(CONFIG_JS, "w", encoding="utf-8") as f:
         f.write(cfg_js)
 
-    # Update pre-rendered Shopee links in index.html so SEO HTML matches JS 1-to-1
+    # Update pre-rendered Shopee & TikTok links in index.html so SEO HTML matches JS 1-to-1
     with open(INDEX_HTML, "r", encoding="utf-8") as f:
         html = f.read()
 
     html_shopee_targets = [
         "prod_1", "prod_2", "prod_3", "prod_4", "prod_5", "prod_6",
+        "prod_7", "prod_8", "prod_9", "prod_10",
         "combo_vf3", "prod_2", "shop_ev",
     ]
     shopee_anchor_re = re.compile(
@@ -122,6 +124,12 @@ def main():
         html = re.sub(
             r'(data-shopee-store href=")[^"]*(")',
             rf"\g<1>{store_shopee}\g<2>",
+            html,
+        )
+    if store_tiktok:
+        html = re.sub(
+            r'(data-tiktok-profile href=")[^"]*(")',
+            rf"\g<1>{store_tiktok}\g<2>",
             html,
         )
 

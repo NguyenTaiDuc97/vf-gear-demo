@@ -98,7 +98,8 @@
     const q = state.search.trim().toLowerCase();
     let list = data.products.filter(p => {
       const okCar = state.car === 'Tất cả xe' || p.cars.includes(state.car);
-      const okCat = state.category === 'Tất cả' || p.category === state.category;
+      const okCat = state.category === 'Tất cả' ||
+        (state.category === 'Hot TikTok Shop' ? Boolean(p.tiktokHot) : p.category === state.category);
       const okSearch = !q ||
         p.name.toLowerCase().includes(q) ||
         p.category.toLowerCase().includes(q) ||

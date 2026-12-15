@@ -32,6 +32,7 @@
     document.querySelectorAll('[data-brand-short]').forEach(el => el.textContent = cfg.brandShort);
     document.querySelectorAll('[data-announcement]').forEach(el => el.textContent = cfg.announcement);
     document.querySelectorAll('[data-hotline]').forEach(el => el.textContent = cfg.hotlineDisplay);
+    document.querySelectorAll('[data-tel-link]').forEach(el => el.href = `tel:${cfg.zaloPhone}`);
     document.querySelectorAll('[data-zalo-link]').forEach(el => el.href = `https://zalo.me/${cfg.zaloPhone}`);
     document.querySelectorAll('[data-fb-link]').forEach(el => el.href = cfg.facebookUrl);
     document.querySelectorAll('[data-tiktok-profile]').forEach(el => el.href = cfg.tiktokProfileUrl);

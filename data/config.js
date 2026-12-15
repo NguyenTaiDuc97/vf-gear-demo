@@ -7,8 +7,8 @@ window.STORE_CONFIG = {
   salesMode: 'affiliate',
   // Gắn mã Google Analytics 4 (VD: 'G-XXXXXXXXXX') để đo chính xác lượt bấm nút Mua Shopee
   ga4Id: '',
-  zaloPhone: '0900000000',
-  hotlineDisplay: '0900.000.000',
+  zaloPhone: '0388980943',
+  hotlineDisplay: '0388 980 943',
   facebookUrl: 'https://facebook.com/',
   tiktokProfileUrl: '',
   shopeeStoreUrl: 'https://s.shopee.vn/1CkKlxStx',

@@ -28,6 +28,9 @@ SITEMAP_XML = os.path.join(ROOT, "sitemap.xml")
 LLMS_TXT = os.path.join(ROOT, "llms.txt")
 NOT_FOUND_HTML = os.path.join(ROOT, "404.html")
 SITE_URL = "https://nguyentaiduc97.github.io/vf-gear-demo/"
+HOTLINE_RAW = "0388980943"
+HOTLINE_DISPLAY = "0388 980 943"
+HOTLINE_E164 = "+84-388-980-943"
 TODAY = datetime.date.today().isoformat()
 
 
@@ -518,11 +521,16 @@ def render_subpage(page_cfg, all_products, store_shopee):
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 VF Gear Studio — Phụ kiện xe điện VinFast &amp; Nước hoa ô tô cao cấp.</span>
+        <span>© 2026 VF Gear Studio — Tư vấn chọn phụ kiện chuẩn form: <a href="tel:{HOTLINE_RAW}" style="color:var(--gold);font-weight:700;">{HOTLINE_DISPLAY}</a> · <a href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer" style="color:#60A5FA;font-weight:600;">Zalo ↗</a></span>
         <a href="../" style="color:var(--gold);font-weight:600;">← Quay lại trang chủ</a>
       </div>
     </div>
   </footer>
+
+  <div class="contact-fab" aria-label="Liên hệ tư vấn nhanh">
+    <a class="contact-fab__btn contact-fab__btn--zalo" href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer">Zalo tư vấn</a>
+    <a class="contact-fab__btn contact-fab__btn--phone" href="tel:{HOTLINE_RAW}">☎ {HOTLINE_DISPLAY}</a>
+  </div>
 </body>
 </html>
 """
@@ -599,6 +607,7 @@ def build_llms_txt(products):
         "# VF Gear Studio",
         "",
         "> Chuyên trang đánh giá, so sánh và tuyển chọn phụ kiện chuẩn form xe điện VinFast (VF 3, VF 5, Herio Green, VF 6, VF 7, VF 8, VF 9, VF e34) và nước hoa ô tô cao cấp tại Việt Nam.",
+        f"> Hotline & Zalo tư vấn chọn phụ kiện chuẩn form: {HOTLINE_DISPLAY} (https://zalo.me/{HOTLINE_RAW})",
         "",
         "## Các trang chuyên mục chính",
         f"- [Trang chủ — 26 Phụ kiện VinFast & Nước hoa ô tô]({SITE_URL})",
@@ -668,6 +677,13 @@ def main():
     for node in ld_obj["@graph"]:
         if node.get("@type") == "Organization":
             node["logo"] = f"{SITE_URL}assets/images/logo.svg"
+            node["contactPoint"] = {
+                "@type": "ContactPoint",
+                "telephone": HOTLINE_E164,
+                "contactType": "customer service",
+                "areaServed": "VN",
+                "availableLanguage": ["Vietnamese"],
+            }
         if node.get("@type") == "ItemList":
             node["numberOfItems"] = len(products)
             node["itemListElement"] = build_product_schema(products, f"{SITE_URL}#catalog")

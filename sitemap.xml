@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/hero-cabin.webp</image:loc>
+      <image:title>Phụ kiện nội thất xe điện VinFast và nước hoa ô tô cao cấp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/car-perfume.webp</image:loc>
+      <image:title>Nước hoa ô tô khuếch tán tinh dầu hợp kim CNC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/tpe-mats.webp</image:loc>
+      <image:title>Thảm sàn TPE 3D chuẩn form VinFast VF3 VF5 VF6 VF7 VF8 VF9</image:title>
+    </image:image>
+  </url>
+</urlset>

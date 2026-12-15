@@ -1,0 +1,9 @@
+{
+  "name": "VF Gear Studio — Phụ Kiện Xe Điện VinFast & Nước Hoa Ô Tô",
+  "short_name": "VF Gear",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "lang": "vi"
+}

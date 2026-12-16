@@ -23,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV_PATH = os.path.join(ROOT, "affiliate-links.csv")
 PRODUCTS_JS = os.path.join(ROOT, "data", "products.js")
 CONFIG_JS = os.path.join(ROOT, "data", "config.js")
+NEWS_JSON = os.path.join(ROOT, "data", "news.json")
 INDEX_HTML = os.path.join(ROOT, "index.html")
 SITEMAP_XML = os.path.join(ROOT, "sitemap.xml")
 LLMS_TXT = os.path.join(ROOT, "llms.txt")
@@ -440,6 +441,7 @@ def render_subpage(page_cfg, all_products, store_shopee):
         <a href="../phu-kien-vf5/">Phụ kiện VF 5</a>
         <a href="../nuoc-hoa-o-to/">Nước hoa xe</a>
         <a href="../sac-va-cuu-ho-xe-dien/">Sạc &amp; Cứu hộ</a>
+        <a href="../tin-tuc/" style="color:#E0C080;font-weight:700;">Tin tức xe điện</a>
       </nav>
 
       <div class="header__actions">
@@ -555,6 +557,7 @@ def render_404_page():
     <p style="color:#94A3B8;font-size:14.5px;margin:0 0 24px;">Mời bạn quay lại danh mục 26 phụ kiện chuẩn form VinFast &amp; nước hoa ô tô đang cập nhật mới nhất.</p>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
       <a href="/vf-gear-demo/" class="btn btn--gold">Về trang chủ</a>
+      <a href="/vf-gear-demo/tin-tuc/" class="btn btn--ghost-dark">Tin tức xe điện</a>
       <a href="/vf-gear-demo/phu-kien-vf3/" class="btn btn--ghost-dark">Phụ kiện VF 3</a>
       <a href="/vf-gear-demo/nuoc-hoa-o-to/" class="btn btn--ghost-dark">Nước hoa ô tô</a>
     </div>
@@ -564,7 +567,493 @@ def render_404_page():
 """
 
 
-def build_sitemap(products):
+def load_news_articles():
+    if not os.path.exists(NEWS_JSON):
+        return []
+    with open(NEWS_JSON, "r", encoding="utf-8") as f:
+        articles = json.load(f)
+    return sorted(articles, key=lambda a: a.get("publishedAt", ""), reverse=True)
+
+
+def fmt_date_vi(iso_date):
+    try:
+        dt = datetime.date.fromisoformat(iso_date[:10])
+        return dt.strftime("%d/%m/%Y")
+    except Exception:
+        return iso_date
+
+
+def render_news_card(article, asset_prefix="", link_prefix="tin-tuc/"):
+    esc = html_lib.escape
+    img_src = resolve_asset(article.get("coverImage", "assets/images/hero-cabin.webp"), asset_prefix)
+    href = f"{link_prefix}{article['slug']}/"
+    return f"""          <a class="news-card" href="{esc(href)}">
+            <div class="news-card__media">
+              <img src="{esc(img_src)}" alt="{esc(article.get('coverAlt', article['title']))}" width="800" height="500" loading="lazy" decoding="async" />
+              <span class="news-card__cat">{esc(article.get('category', 'Tin xe điện'))}</span>
+            </div>
+            <div class="news-card__body">
+              <div>
+                <div class="news-card__meta">
+                  <span>{esc(fmt_date_vi(article.get('publishedAt', TODAY)))}</span>
+                  <span>·</span>
+                  <span>{esc(article.get('readTime', '4 phút đọc'))}</span>
+                </div>
+                <h3 class="news-card__title">{esc(article['title'])}</h3>
+                <p class="news-card__excerpt">{esc(article['excerpt'])}</p>
+              </div>
+              <span class="news-card__more">Đọc phân tích chi tiết →</span>
+            </div>
+          </a>"""
+
+
+def render_news_hub(articles, store_shopee):
+    esc = html_lib.escape
+    page_url = f"{SITE_URL}tin-tuc/"
+    cards_html = "\n\n".join(
+        render_news_card(a, asset_prefix="../", link_prefix="") for a in articles
+    )
+    item_list_el = [
+        {
+            "@type": "ListItem",
+            "position": idx,
+            "url": f"{SITE_URL}tin-tuc/{a['slug']}/",
+            "name": a["title"],
+        }
+        for idx, a in enumerate(articles, start=1)
+    ]
+    schema_obj = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": f"{page_url}#webpage",
+                "url": page_url,
+                "name": "Tin Tức Xe Điện VinFast & Thị Trường Ô Tô Mới Nhất 2026 | VF Gear Studio",
+                "description": "Cập nhật tin nóng xe điện VinFast, quy định sạc chung cư, đánh giá xe mới và kinh nghiệm chọn phụ kiện ô tô chuẩn form tiết kiệm chi phí.",
+                "inLanguage": "vi-VN",
+                "isPartOf": {"@id": f"{SITE_URL}#website"},
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": SITE_URL},
+                    {"@type": "ListItem", "position": 2, "name": "Tin tức xe điện", "item": page_url},
+                ],
+            },
+            {
+                "@type": "ItemList",
+                "name": "Bài viết tin tức xe điện và ô tô mới nhất",
+                "numberOfItems": len(articles),
+                "itemListElement": item_list_el,
+            },
+        ],
+    }
+
+    silo_cards = "\n".join(
+        f"""          <a class="seo-hub-card" href="../{p['slug']}/">
+            <div>
+              <span class="seo-hub-card__kicker">{esc(p['breadcrumb'])}</span>
+              <h3>{esc(p['title'].split(':')[0])}</h3>
+              <p>{esc(p['meta_desc'][:115])}...</p>
+            </div>
+            <span class="seo-hub-card__link">Xem chuyên trang →</span>
+          </a>"""
+        for p in SEO_PAGES
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tin Tức Xe Điện VinFast &amp; Thị Trường Ô Tô Mới Nhất 2026 | VF Gear Studio</title>
+  <meta name="description" content="Cập nhật tin nóng xe điện VinFast, quy chuẩn sạc chung cư, xu hướng ô tô điện – hybrid Việt Nam và kinh nghiệm chọn phụ kiện chuẩn form giữ nguyên bảo hành." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0B0F17" />
+  <link rel="canonical" href="{page_url}" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VF Gear Studio" />
+  <meta property="og:title" content="Tin Tức Xe Điện VinFast &amp; Thị Trường Ô Tô Mới Nhất 2026 | VF Gear Studio" />
+  <meta property="og:description" content="Cập nhật tin nóng xe điện VinFast, chính sách sạc và kinh nghiệm độ phụ kiện thực dụng cho chủ xe." />
+  <meta property="og:url" content="{page_url}" />
+  <meta property="og:image" content="{SITE_URL}assets/images/hero-cabin.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+
+  <script type="application/ld+json">
+  {json.dumps(schema_obj, ensure_ascii=False, indent=2)}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="../" class="brand" aria-label="Về trang chủ VF Gear Studio">
+        <img src="../assets/images/logo.svg" alt="Logo VF Gear Studio" class="brand__logo" width="44" height="44" />
+        <span class="brand__text">
+          <span class="brand__name">VF GEAR <span class="brand__accent">STUDIO</span></span>
+          <span class="brand__sub">Phụ kiện VinFast &amp; Nước hoa ô tô</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="../">Trang chủ (26 món)</a>
+        <a href="../phu-kien-vf3/">Phụ kiện VF 3</a>
+        <a href="../phu-kien-vf5/">Phụ kiện VF 5</a>
+        <a href="../nuoc-hoa-o-to/">Nước hoa xe</a>
+        <a href="../sac-va-cuu-ho-xe-dien/">Sạc &amp; Cứu hộ</a>
+        <a href="./" style="color:#E0C080;font-weight:700;">Tin tức xe điện</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--shopee btn--sm" href="{esc(store_shopee)}" target="_blank" rel="sponsored noopener noreferrer">Săn deal Shopee ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">Trang chủ</a>
+          <span>/</span>
+          <span aria-current="page">Tin tức xe điện &amp; Ô tô</span>
+        </nav>
+        <p class="hero__kicker" style="margin-bottom:8px;">Bản tin chọn lọc · Cập nhật liên tục 2026</p>
+        <h1>Tin nóng xe điện VinFast, thị trường ô tô &amp; kinh nghiệm chủ xe</h1>
+        <p>Tổng hợp nhanh các chuyển động mới nhất về xe điện, quy chuẩn trạm sạc, đánh giá mẫu xe mới và gợi ý phụ kiện chuẩn form thực dụng nhất.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Mới xuất bản</p>
+            <h2>Tất cả bài viết ({len(articles)} bài)</h2>
+          </div>
+          <a href="../#catalog" class="btn btn--outline btn--sm">← Xem 26 phụ kiện chuẩn form</a>
+        </div>
+        <div class="news-grid">
+{cards_html}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Danh mục phụ kiện</p>
+            <h2>Chuyên trang phụ kiện chuẩn form theo dòng xe</h2>
+          </div>
+        </div>
+        <div class="seo-hub-grid">
+{silo_cards}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 VF Gear Studio — Tư vấn chọn phụ kiện chuẩn form: <a href="tel:{HOTLINE_RAW}" style="color:var(--gold);font-weight:700;">{HOTLINE_DISPLAY}</a> · <a href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer" style="color:#60A5FA;font-weight:600;">Zalo ↗</a></span>
+        <a href="../" style="color:var(--gold);font-weight:600;">← Quay lại trang chủ</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="contact-fab" aria-label="Liên hệ tư vấn nhanh">
+    <a class="contact-fab__btn contact-fab__btn--zalo" href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer">Zalo tư vấn</a>
+    <a class="contact-fab__btn contact-fab__btn--phone" href="tel:{HOTLINE_RAW}">☎ {HOTLINE_DISPLAY}</a>
+  </div>
+</body>
+</html>
+"""
+
+
+def render_news_article(article, all_articles, all_products, store_shopee):
+    esc = html_lib.escape
+    page_url = f"{SITE_URL}tin-tuc/{article['slug']}/"
+    cover_rel = resolve_asset(article.get("coverImage", "assets/images/hero-cabin.webp"), "../../")
+    cover_abs = article.get("coverImage", "assets/images/hero-cabin.webp")
+    if not cover_abs.startswith("http"):
+        cover_abs = SITE_URL + cover_abs.lstrip("/")
+
+    prod_map = {p["id"]: p for p in all_products}
+    rel_prods = [prod_map[i] for i in article.get("relatedProductIds", []) if i in prod_map]
+    if not rel_prods:
+        rel_prods = all_products[:4]
+    prod_cards_html = "\n\n".join(render_product_card(p, asset_prefix="../../") for p in rel_prods)
+
+    takeaways_li = "".join(f"            <li>{esc(t)}</li>\n" for t in article.get("takeaways", []))
+    tags_html = "".join(f'<span class="article-tag">#{esc(tag)}</span>' for tag in article.get("tags", []))
+
+    faqs = article.get("faqs", [])
+    faqs_html = "\n".join(
+        f"""          <details class="faq-item" open>
+            <summary>{esc(q)}</summary>
+            <p>{esc(a)}</p>
+          </details>"""
+        for q, a in faqs
+    )
+
+    other_articles = [a for a in all_articles if a["slug"] != article["slug"]][:3]
+    other_cards_html = "\n\n".join(
+        render_news_card(a, asset_prefix="../../", link_prefix="../") for a in other_articles
+    )
+
+    graph = [
+        {
+            "@type": "NewsArticle",
+            "@id": f"{page_url}#article",
+            "mainEntityOfPage": {"@type": "WebPage", "@id": page_url},
+            "headline": article["title"],
+            "description": article["metaDesc"],
+            "image": [cover_abs],
+            "datePublished": article["publishedAt"],
+            "dateModified": article.get("updatedAt", article["publishedAt"]),
+            "inLanguage": "vi-VN",
+            "articleSection": article.get("category", "Tin tức xe điện"),
+            "keywords": ", ".join(article.get("tags", [])),
+            "author": {
+                "@type": "Organization",
+                "name": "Ban Biên Tập VF Gear Studio",
+                "url": SITE_URL,
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "VF Gear Studio",
+                "url": SITE_URL,
+                "logo": {"@type": "ImageObject", "url": f"{SITE_URL}assets/images/logo.svg"},
+            },
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": SITE_URL},
+                {"@type": "ListItem", "position": 2, "name": "Tin tức xe điện", "item": f"{SITE_URL}tin-tuc/"},
+                {"@type": "ListItem", "position": 3, "name": article["title"], "item": page_url},
+            ],
+        },
+    ]
+    if faqs:
+        graph.append(
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a},
+                    }
+                    for q, a in faqs
+                ],
+            }
+        )
+
+    schema_obj = {"@context": "https://schema.org", "@graph": graph}
+    silo_slug = article.get("relatedSiloSlug", "phu-kien-vf3")
+    silo_label = article.get("relatedSiloLabel", "Xem chuyên trang phụ kiện liên quan")
+
+    return f"""<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{esc(article['title'])} | VF Gear Studio</title>
+  <meta name="description" content="{esc(article['metaDesc'])}" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0B0F17" />
+  <link rel="canonical" href="{page_url}" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="VF Gear Studio" />
+  <meta property="og:title" content="{esc(article['title'])}" />
+  <meta property="og:description" content="{esc(article['metaDesc'])}" />
+  <meta property="og:url" content="{page_url}" />
+  <meta property="og:image" content="{cover_abs}" />
+  <meta property="article:published_time" content="{esc(article['publishedAt'])}" />
+  <meta property="article:modified_time" content="{esc(article.get('updatedAt', article['publishedAt']))}" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/styles.css" />
+
+  <script type="application/ld+json">
+  {json.dumps(schema_obj, ensure_ascii=False, indent=2)}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="../../" class="brand" aria-label="Về trang chủ VF Gear Studio">
+        <img src="../../assets/images/logo.svg" alt="Logo VF Gear Studio" class="brand__logo" width="44" height="44" />
+        <span class="brand__text">
+          <span class="brand__name">VF GEAR <span class="brand__accent">STUDIO</span></span>
+          <span class="brand__sub">Phụ kiện VinFast &amp; Nước hoa ô tô</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="../../">Trang chủ</a>
+        <a href="../../phu-kien-vf3/">Phụ kiện VF 3</a>
+        <a href="../../phu-kien-vf5/">Phụ kiện VF 5</a>
+        <a href="../../nuoc-hoa-o-to/">Nước hoa xe</a>
+        <a href="../../sac-va-cuu-ho-xe-dien/">Sạc &amp; Cứu hộ</a>
+        <a href="../" style="color:#E0C080;font-weight:700;">Tin tức xe điện</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--shopee btn--sm" href="{esc(store_shopee)}" target="_blank" rel="sponsored noopener noreferrer">Săn deal Shopee ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero">
+      <div class="container">
+        <div class="article-shell">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../../">Trang chủ</a>
+            <span>/</span>
+            <a href="../">Tin tức xe điện</a>
+            <span>/</span>
+            <span aria-current="page">{esc(article.get('category', 'Tin nóng'))}</span>
+          </nav>
+          <p class="hero__kicker" style="margin-bottom:8px;">{esc(article.get('category', 'Tin nóng xe điện'))}</p>
+          <h1>{esc(article['title'])}</h1>
+          <div class="article-meta">
+            <span>Biên tập: <strong>VF Gear Studio</strong></span>
+            <span>·</span>
+            <time datetime="{esc(article['publishedAt'])}">Cập nhật: {esc(fmt_date_vi(article['publishedAt']))}</time>
+            <span>·</span>
+            <span>{esc(article.get('readTime', '4 phút đọc'))}</span>
+          </div>
+          <p style="margin-bottom:0;">{esc(article['excerpt'])}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-shell">
+          <figure class="article-cover">
+            <img src="{esc(cover_rel)}" alt="{esc(article.get('coverAlt', article['title']))}" width="1200" height="675" fetchpriority="high" />
+            <figcaption>{esc(article.get('coverCaption', article.get('coverAlt', article['title'])))}</figcaption>
+          </figure>
+
+          <article class="seo-prose">
+            <div class="article-takeaways">
+              <h2>Điểm tin nhanh (Tóm tắt 30 giây)</h2>
+              <ul>
+{takeaways_li.rstrip()}
+              </ul>
+            </div>
+
+{article['bodyHtml'].strip()}
+
+            <div class="article-cta-box">
+              <div>
+                <h3>Cần tư vấn chọn phụ kiện chuẩn form theo đúng đời xe?</h3>
+                <p>Nhắn Zalo hoặc gọi trực tiếp để được gợi ý combo tiết kiệm, lắp zin không ảnh hưởng bảo hành.</p>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                <a href="tel:{HOTLINE_RAW}" class="btn btn--gold btn--sm">☎ {HOTLINE_DISPLAY}</a>
+                <a href="../../{esc(silo_slug)}/" class="btn btn--ghost-dark btn--sm">{esc(silo_label)} →</a>
+              </div>
+            </div>
+
+            <div class="article-source">
+              <strong>Minh bạch biên tập &amp; Nguồn tham khảo:</strong> {esc(article.get('sourceSummary', 'Tổng hợp và phân tích độc lập từ báo chí chuyên ngành ô tô Việt Nam bởi đội ngũ VF Gear Studio.'))}
+            </div>
+
+            <div class="article-tags">
+              {tags_html}
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="phu-kien-goi-y" class="section section--warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Phụ kiện gợi ý theo bài viết</p>
+            <h2>Top {len(rel_prods)} phụ kiện chuẩn form nên trang bị kèm</h2>
+          </div>
+          <a href="../../{esc(silo_slug)}/" class="btn btn--outline btn--sm">{esc(silo_label)} →</a>
+        </div>
+        <div class="product-grid">
+{prod_cards_html}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-shell">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow">Giải đáp nhanh</p>
+              <h2>Câu hỏi thường gặp</h2>
+            </div>
+          </div>
+          <div class="faq-list">
+{faqs_html}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Đọc tiếp</p>
+            <h2>Tin nóng xe điện khác</h2>
+          </div>
+          <a href="../" class="btn btn--outline btn--sm">Xem tất cả tin tức →</a>
+        </div>
+        <div class="news-grid">
+{other_cards_html}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 VF Gear Studio — Tư vấn chọn phụ kiện chuẩn form: <a href="tel:{HOTLINE_RAW}" style="color:var(--gold);font-weight:700;">{HOTLINE_DISPLAY}</a> · <a href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer" style="color:#60A5FA;font-weight:600;">Zalo ↗</a></span>
+        <a href="../" style="color:var(--gold);font-weight:600;">← Về mục Tin tức</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="contact-fab" aria-label="Liên hệ tư vấn nhanh">
+    <a class="contact-fab__btn contact-fab__btn--zalo" href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer">Zalo tư vấn</a>
+    <a class="contact-fab__btn contact-fab__btn--phone" href="tel:{HOTLINE_RAW}">☎ {HOTLINE_DISPLAY}</a>
+  </div>
+</body>
+</html>
+"""
+
+
+def build_sitemap(products, articles):
     img_tags = []
     for p in products:
         if not p["image"].startswith("http"):
@@ -583,6 +1072,30 @@ def build_sitemap(products):
   </url>"""
         for p in SEO_PAGES
     )
+    news_hub_url = f"""  <url>
+    <loc>{SITE_URL}tin-tuc/</loc>
+    <lastmod>{TODAY}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>"""
+    article_urls = []
+    for a in articles:
+        cov = a.get("coverImage", "assets/images/hero-cabin.webp")
+        cov_abs = cov if cov.startswith("http") else f"{SITE_URL}{cov.lstrip('/')}"
+        lastmod = a.get("updatedAt", a.get("publishedAt", TODAY))[:10]
+        article_urls.append(
+            f"""  <url>
+    <loc>{SITE_URL}tin-tuc/{a['slug']}/</loc>
+    <lastmod>{lastmod}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>{cov_abs}</image:loc>
+      <image:title>{html_lib.escape(a['title'])}</image:title>
+    </image:image>
+  </url>"""
+        )
+    all_news_xml = "\n".join([news_hub_url] + article_urls)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -598,11 +1111,12 @@ def build_sitemap(products):
 {chr(10).join(img_tags)}
   </url>
 {sub_urls}
+{all_news_xml}
 </urlset>
 """
 
 
-def build_llms_txt(products):
+def build_llms_txt(products, articles):
     lines = [
         "# VF Gear Studio",
         "",
@@ -611,9 +1125,17 @@ def build_llms_txt(products):
         "",
         "## Các trang chuyên mục chính",
         f"- [Trang chủ — 26 Phụ kiện VinFast & Nước hoa ô tô]({SITE_URL})",
+        f"- [Tin tức xe điện & Thị trường ô tô 2026]({SITE_URL}tin-tuc/)",
     ]
     for p in SEO_PAGES:
         lines.append(f"- [{p['breadcrumb']}]({SITE_URL}{p['slug']}/): {p['meta_desc']}")
+    if articles:
+        lines.append("")
+        lines.append("## Tin tức & Phân tích xe điện mới nhất")
+        for a in articles:
+            lines.append(
+                f"- [{a['title']}]({SITE_URL}tin-tuc/{a['slug']}/) ({a.get('publishedAt', TODAY)[:10]}): {a['metaDesc']}"
+            )
     lines.append("")
     lines.append("## Danh mục 26 sản phẩm nổi bật")
     for p in products:
@@ -662,10 +1184,11 @@ def main():
     with open(CONFIG_JS, "w", encoding="utf-8") as f:
         f.write(cfg_js)
 
-    # 3. Parse full STORE_DATA and rebuild Homepage + 4 SEO Subpages + Sitemap + llms.txt + 404
+    # 3. Parse full STORE_DATA and news articles
     store_data = load_store_data_via_node()
     products = store_data["products"]
     combos = store_data["combos"]
+    articles = load_news_articles()
 
     with open(INDEX_HTML, "r", encoding="utf-8") as f:
         html = f.read()
@@ -714,6 +1237,14 @@ def main():
     combos_html = "\n" + render_combo_cards(combos) + "\n        "
     html = html[: m_combo.start(2)] + combos_html + html[m_combo.end(2) :]
 
+    news_re = re.compile(r'(<!-- AUTO-NEWS-GRID-START -->)(.*?)(<!-- AUTO-NEWS-GRID-END -->)', re.S)
+    m_news = news_re.search(html)
+    if m_news and articles:
+        latest_cards = "\n" + "\n\n".join(
+            render_news_card(a, asset_prefix="", link_prefix="tin-tuc/") for a in articles[:3]
+        ) + "\n          "
+        html = html[: m_news.start(2)] + latest_cards + html[m_news.end(2) :]
+
     if store_shopee:
         html = re.sub(r'(data-shopee-store href=")[^"]*(")', rf"\g<1>{store_shopee}\g<2>", html)
 
@@ -728,16 +1259,27 @@ def main():
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(render_subpage(page_cfg, products, store_shopee))
 
-    # 5. Generate 404.html, sitemap.xml, and llms.txt
+    # 5. Generate News Hub (tin-tuc/index.html) + SEO Article pages (tin-tuc/<slug>/index.html)
+    news_dir = os.path.join(ROOT, "tin-tuc")
+    os.makedirs(news_dir, exist_ok=True)
+    with open(os.path.join(news_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_news_hub(articles, store_shopee))
+    for art in articles:
+        art_dir = os.path.join(news_dir, art["slug"])
+        os.makedirs(art_dir, exist_ok=True)
+        with open(os.path.join(art_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(render_news_article(art, articles, products, store_shopee))
+
+    # 6. Generate 404.html, sitemap.xml, and llms.txt
     with open(NOT_FOUND_HTML, "w", encoding="utf-8") as f:
         f.write(render_404_page())
     with open(SITEMAP_XML, "w", encoding="utf-8") as f:
-        f.write(build_sitemap(products))
+        f.write(build_sitemap(products, articles))
     with open(LLMS_TXT, "w", encoding="utf-8") as f:
-        f.write(build_llms_txt(products))
+        f.write(build_llms_txt(products, articles))
 
     print(
-        f"Full SEO build complete: 1 homepage + {len(SEO_PAGES)} SEO subpages + 404 + sitemap.xml + llms.txt ({len(products)} products, {updated} link syncs)."
+        f"Full SEO build complete: 1 homepage + {len(SEO_PAGES)} SEO subpages + tin-tuc hub + {len(articles)} news articles + 404 + sitemap.xml + llms.txt ({len(products)} products, {updated} link syncs)."
     )
 
 

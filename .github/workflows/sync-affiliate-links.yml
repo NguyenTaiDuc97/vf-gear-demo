@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'affiliate-links.csv'
+      - 'data/news.json'
   workflow_dispatch:
 
 permissions:
@@ -17,7 +18,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Sync affiliate links from CSV to website
+      - name: Sync affiliate links and SEO news pages
         run: python3 scripts/sync-links.py
 
       - name: Commit synced files if changed
@@ -25,8 +26,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            git add data/products.js data/config.js index.html phu-kien-vf3 phu-kien-vf5 nuoc-hoa-o-to sac-va-cuu-ho-xe-dien 404.html sitemap.xml llms.txt
-            git commit -m "Auto-sync Shopee & TikTok affiliate links and SEO pages from CSV"
+            git add data/products.js data/config.js index.html phu-kien-vf3 phu-kien-vf5 nuoc-hoa-o-to sac-va-cuu-ho-xe-dien tin-tuc 404.html sitemap.xml llms.txt
+            git commit -m "Auto-sync Shopee & TikTok affiliate links and SEO pages"
             git push
           else
             echo "No link changes to commit."

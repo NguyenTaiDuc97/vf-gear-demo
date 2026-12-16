@@ -116,15 +116,17 @@ def score_story(item):
     return score
 
 
-def load_published_titles():
+def load_published_meta():
     if not os.path.exists(NEWS_JSON):
-        return []
+        return [], set()
     try:
         with open(NEWS_JSON, "r", encoding="utf-8") as f:
             data = json.load(f)
-        return [a.get("title", "").lower() for a in data]
+        titles = [a.get("title", "").lower() for a in data]
+        urls = {a.get("sourceUrl", "").strip() for a in data if a.get("sourceUrl")}
+        return titles, urls
     except Exception:
-        return []
+        return [], set()
 
 
 def is_similar(title, existing_titles):
@@ -142,17 +144,22 @@ def is_similar(title, existing_titles):
 
 
 def hunt_news(limit=12):
-    published = load_published_titles()
+    published_titles, published_urls = load_published_meta()
     collected = []
     seen_titles = []
+    seen_urls = set()
     for name, url in RSS_FEEDS:
         for item in fetch_feed(name, url):
-            if is_similar(item["title"], published) or is_similar(item["title"], seen_titles):
+            link = item.get("link", "").strip()
+            if link in published_urls or link in seen_urls:
+                continue
+            if is_similar(item["title"], published_titles) or is_similar(item["title"], seen_titles):
                 continue
             sc = score_story(item)
             if sc >= 6:
                 collected.append(item)
                 seen_titles.append(item["title"].lower())
+                seen_urls.add(link)
     collected.sort(key=lambda x: x["score"], reverse=True)
     return collected[:limit]
 

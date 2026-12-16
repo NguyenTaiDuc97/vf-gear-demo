@@ -1,0 +1,59 @@
+name: Daily Hot Product Hunter
+
+on:
+  schedule:
+    # Tự động rà sản phẩm hot mới lúc 08:00 sáng mỗi ngày theo giờ Việt Nam (01:00 UTC)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      product_count:
+        description: 'Số sản phẩm hot muốn rà thêm ngay (2 hoặc 3)'
+        required: true
+        default: '2'
+        type: choice
+        options:
+          - '2'
+          - '3'
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  hunt-products:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Hunt trending VinFast EV accessories & car perfumes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          COUNT="${{ github.event.inputs.product_count || '2' }}"
+          python3 scripts/product-hunter.py --count "$COUNT"
+
+      - name: Commit new product queue & notify via GitHub Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain new-products-queue.csv san-pham-hot-hom-nay.md)" ]; then
+            git add new-products-queue.csv san-pham-hot-hom-nay.md
+            git commit -m "Auto-hunt daily hot VinFast EV accessories for affiliate queue"
+            git push
+
+            TODAY_VN=$(TZ="Asia/Ho_Chi_Minh" date +%d/%m/%Y)
+            gh issue create \
+              --repo "${{ github.repository }}" \
+              --title "🔥 Sản phẩm hot mới rà ngày ${TODAY_VN} — Dán link s.shopee.vn để tự đăng lên web" \
+              --body-file san-pham-hot-hom-nay.md || true
+          else
+            echo "No new product proposals to commit."
+          fi

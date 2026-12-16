@@ -21,6 +21,7 @@ import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV_PATH = os.path.join(ROOT, "affiliate-links.csv")
+QUEUE_CSV = os.path.join(ROOT, "new-products-queue.csv")
 PRODUCTS_JS = os.path.join(ROOT, "data", "products.js")
 CONFIG_JS = os.path.join(ROOT, "data", "config.js")
 NEWS_JSON = os.path.join(ROOT, "data", "news.json")
@@ -1117,6 +1118,7 @@ def build_sitemap(products, articles):
 
 
 def build_llms_txt(products, articles):
+    n = len(products)
     lines = [
         "# VF Gear Studio",
         "",
@@ -1124,7 +1126,7 @@ def build_llms_txt(products, articles):
         f"> Hotline & Zalo tư vấn chọn phụ kiện chuẩn form: {HOTLINE_DISPLAY} (https://zalo.me/{HOTLINE_RAW})",
         "",
         "## Các trang chuyên mục chính",
-        f"- [Trang chủ — 26 Phụ kiện VinFast & Nước hoa ô tô]({SITE_URL})",
+        f"- [Trang chủ — {n} Phụ kiện VinFast & Nước hoa ô tô]({SITE_URL})",
         f"- [Tin tức xe điện & Thị trường ô tô 2026]({SITE_URL}tin-tuc/)",
     ]
     for p in SEO_PAGES:
@@ -1137,7 +1139,7 @@ def build_llms_txt(products, articles):
                 f"- [{a['title']}]({SITE_URL}tin-tuc/{a['slug']}/) ({a.get('publishedAt', TODAY)[:10]}): {a['metaDesc']}"
             )
     lines.append("")
-    lines.append("## Danh mục 26 sản phẩm nổi bật")
+    lines.append(f"## Danh mục {n} sản phẩm nổi bật")
     for p in products:
         lines.append(
             f"- {p['name']} ({fmt_vnd(p['price'])}, đánh giá {p['rating']}/5, tương thích: {', '.join(p['cars'])})"
@@ -1145,15 +1147,138 @@ def build_llms_txt(products, articles):
     return "\n".join(lines) + "\n"
 
 
-def main():
-    links = load_csv_links()
+def js_str(s):
+    return "'" + str(s).replace("\\", "\\\\").replace("'", "\\'").replace("\n", " ").strip() + "'"
 
-    # 1. Sync CSV links into data/products.js
+
+def promote_queued_products():
+    """Tự động đưa sản phẩm mới từ new-products-queue.csv lên web ngay khi có link s.shopee.vn hoặc TikTok Affiliate."""
+    if not os.path.exists(QUEUE_CSV):
+        return 0
+    with open(QUEUE_CSV, "r", encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        fieldnames = reader.fieldnames or []
+        rows = list(reader)
+    if not rows:
+        return 0
+
+    store_data = load_store_data_via_node()
+    existing_prods = store_data["products"]
+    existing_names = {p["name"].strip().lower() for p in existing_prods}
+    next_id = max((int(p["id"]) for p in existing_prods), default=0) + 1
+
+    to_add_blocks = []
+    to_add_csv_rows = []
+    promoted = 0
+
+    for row in rows:
+        status = (row.get("trang_thai") or "").strip().lower()
+        if status == "published":
+            continue
+        shopee = (row.get("link_shopee_aff_cua_anh") or "").strip()
+        tiktok = (row.get("link_tiktok_cua_anh") or "").strip()
+        valid_shopee = shopee.startswith("https://s.shopee.vn/") or shopee.startswith("https://shope.ee/")
+        valid_tiktok = tiktok.startswith("https://vt.tiktok.com/") or tiktok.startswith("https://www.tiktok.com/")
+        if not valid_shopee and not valid_tiktok:
+            continue
+
+        name = (row.get("ten_san_pham") or "").strip()
+        if not name or name.lower() in existing_names:
+            row["trang_thai"] = "published"
+            continue
+
+        pid = next_id
+        next_id += 1
+        existing_names.add(name.lower())
+
+        category = (row.get("danh_muc") or "Nội thất & Thảm").strip()
+        cars = [c.strip() for c in (row.get("dong_xe") or "VF 3|VF 5|VF 6|VF 7|VF 8").split("|") if c.strip()]
+        if not cars:
+            cars = ["VF 3", "VF 5", "Dùng chung"]
+        try:
+            price = int(re.sub(r"[^\d]", "", str(row.get("gia_ban") or "299000")) or "299000")
+        except Exception:
+            price = 299000
+        try:
+            old_price = int(re.sub(r"[^\d]", "", str(row.get("gia_goc") or str(int(price * 1.28)))) or str(int(price * 1.28)))
+        except Exception:
+            old_price = int(price * 1.28)
+        if old_price <= price:
+            old_price = int(price * 1.25)
+
+        badge = (row.get("badge") or "Hot mới lên kệ").strip()
+        highlight = (row.get("highlight") or "Chuẩn form xe điện VinFast · Lắp zin không khoan cắt").strip()
+        desc = (row.get("mo_ta") or highlight).strip()
+        img = (row.get("anh_local") or "assets/images/interior-kit.webp").strip()
+        if not img.startswith("assets/images/") and not img.startswith("http"):
+            img = "assets/images/interior-kit.webp"
+        fallback = img if img.startswith("assets/images/") else "assets/images/interior-kit.webp"
+        cars_js = ", ".join(js_str(c) for c in cars)
+
+        block = f"""    {{
+      id: {pid},
+      sku: {js_str(f'VFG-HOT-{pid:02d}')},
+      name: {js_str(name)},
+      category: {js_str(category)},
+      cars: [{cars_js}],
+      price: {price},
+      oldPrice: {old_price},
+      sold: 'Mới lên kệ',
+      rating: 4.9,
+      reviews: 86,
+      badge: {js_str(badge)},
+      highlight: {js_str(highlight)},
+      image: {js_str(img)},
+      fallbackImage: {js_str(fallback)},
+      variants: ['Bản tiêu chuẩn chuẩn form'],
+      shopeeUrl: {js_str(shopee)},
+      tiktokUrl: {js_str(tiktok)},
+      desc: {js_str(desc)}
+    }}"""
+        to_add_blocks.append(block)
+        search_url = (row.get("link_tim_shopee") or "").strip()
+        to_add_csv_rows.append([f"prod_{pid}", name, search_url, shopee, tiktok])
+        row["trang_thai"] = "published"
+        promoted += 1
+
+    if to_add_blocks:
+        with open(PRODUCTS_JS, "r", encoding="utf-8") as f:
+            prod_js = f.read()
+        anchor_re = re.compile(r"(\n  \],\s*\n\s*scents:\s*\[)")
+        m = anchor_re.search(prod_js)
+        assert m, "Could not locate end of products array in data/products.js"
+        insertion = ",\n" + ",\n".join(to_add_blocks)
+        prod_js = prod_js[: m.start()] + insertion + prod_js[m.start() :]
+        with open(PRODUCTS_JS, "w", encoding="utf-8") as f:
+            f.write(prod_js)
+
+        # Append to affiliate-links.csv so future edits stay synced
+        with open(CSV_PATH, "a", encoding="utf-8", newline="") as f:
+            writer = csv.writer(f)
+            for csv_row in to_add_csv_rows:
+                writer.writerow(csv_row)
+
+        # Update queue statuses
+        with open(QUEUE_CSV, "w", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames)
+            writer.writeheader()
+            writer.writerows(rows)
+
+    return promoted
+
+
+def main():
+    promoted_count = promote_queued_products()
+    links = load_csv_links()
+    current_store = load_store_data_via_node()
+    prod_ids = [int(p["id"]) for p in current_store["products"]]
+
+    # 1. Sync CSV links into data/products.js (hỗ trợ không giới hạn số sản phẩm)
     with open(PRODUCTS_JS, "r", encoding="utf-8") as f:
         prod_js = f.read()
 
     slot_map = (
-        [f"prod_{i}" for i in range(1, 27)]
+        [f"prod_{pid}" for pid in prod_ids]
         + ["prod_1", "scent_diff", "shop_scent"]
         + ["combo_vf3", "prod_2", "shop_ev"]
         + ["prod_4", "prod_1", "prod_3"]
@@ -1171,7 +1296,7 @@ def main():
     with open(PRODUCTS_JS, "w", encoding="utf-8") as f:
         f.write(prod_js)
 
-    # 2. Sync config.js store links
+    # 2. Sync config.js store links & dynamic product count announcement
     with open(CONFIG_JS, "r", encoding="utf-8") as f:
         cfg_js = f.read()
 
@@ -1181,6 +1306,7 @@ def main():
         cfg_js = re.sub(r"(shopeeStoreUrl\s*:\s*')[^']*(')", rf"\g<1>{store_shopee}\g<2>", cfg_js)
     if store_tiktok:
         cfg_js = re.sub(r"(tiktokProfileUrl\s*:\s*')[^']*(')", rf"\g<1>{store_tiktok}\g<2>", cfg_js)
+    cfg_js = re.sub(r"(Tổng hợp )\d+( phụ kiện chuẩn form)", rf"\g<1>{len(prod_ids)}\g<2>", cfg_js)
     with open(CONFIG_JS, "w", encoding="utf-8") as f:
         f.write(cfg_js)
 
@@ -1213,6 +1339,11 @@ def main():
     new_ld = "\n  " + json.dumps(ld_obj, ensure_ascii=False, indent=2).replace("\n", "\n  ") + "\n  "
     html = html[: m_ld.start(2)] + new_ld + html[m_ld.end(2) :]
 
+    html = re.sub(
+        r'(<a href="#catalog">)\d+( Sản phẩm</a>)',
+        rf"\g<1>{len(products)}\g<2>",
+        html,
+    )
     html = re.sub(
         r'(<span id="resultCount">)[^<]*(</span>)',
         rf"\g<1>Hiển thị {len(products)} phụ kiện tuyển chọn\g<2>",
@@ -1279,7 +1410,7 @@ def main():
         f.write(build_llms_txt(products, articles))
 
     print(
-        f"Full SEO build complete: 1 homepage + {len(SEO_PAGES)} SEO subpages + tin-tuc hub + {len(articles)} news articles + 404 + sitemap.xml + llms.txt ({len(products)} products, {updated} link syncs)."
+        f"Full SEO build complete: 1 homepage + {len(SEO_PAGES)} SEO subpages + tin-tuc hub + {len(articles)} news articles + 404 + sitemap.xml + llms.txt ({len(products)} products, {promoted_count} newly promoted, {updated} link syncs)."
     )
 
 

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'affiliate-links.csv'
+      - 'new-products-queue.csv'
       - 'data/news.json'
   workflow_dispatch:
 
@@ -19,7 +20,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Sync affiliate links and SEO news pages
+      - name: Setup Node.js (for product catalog sync)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync affiliate links, promote queued products & rebuild SEO site
         run: python3 scripts/sync-links.py
 
       - name: Commit synced files if changed
@@ -29,8 +35,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            git add data/products.js data/config.js index.html phu-kien-vf3 phu-kien-vf5 nuoc-hoa-o-to sac-va-cuu-ho-xe-dien tin-tuc 404.html sitemap.xml llms.txt
-            git commit -m "Auto-sync Shopee & TikTok affiliate links and SEO pages"
+            git add affiliate-links.csv new-products-queue.csv data/products.js data/config.js index.html phu-kien-vf3 phu-kien-vf5 nuoc-hoa-o-to sac-va-cuu-ho-xe-dien tin-tuc 404.html sitemap.xml llms.txt
+            git commit -m "Auto-sync affiliate links, new hot products and SEO pages"
             git push
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           else

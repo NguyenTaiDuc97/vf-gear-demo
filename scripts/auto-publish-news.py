@@ -203,7 +203,11 @@ def extract_json_object(raw_text):
 
 
 def call_gemini(prompt, api_key):
-    models = ["gemini-2.5-flash", "gemini-2.0-flash"]
+    models = [
+        "gemini-3.5-flash-lite",
+        "gemini-flash-lite-latest",
+        "gemini-3.1-flash-lite",
+    ]
     last_err = None
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
@@ -221,9 +225,12 @@ def call_gemini(prompt, api_key):
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=75) as resp:
+            with urllib.request.urlopen(req, timeout=90) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            parts = data["candidates"][0]["content"]["parts"]
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+            if not text.strip():
+                text = parts[-1].get("text", "")
             return extract_json_object(text), model
         except Exception as exc:
             last_err = f"{model}: {exc}"

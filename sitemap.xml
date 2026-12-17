@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,33 +57,53 @@
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf3/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf5/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/nuoc-hoa-o-to/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/sac-va-cuu-ho-xe-dien/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/uu-dai-chong-uu-dai-co-hoi-len-doi-vinfast-vf6-cuoi-nam/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Ưu đãi chồng ưu đãi cuối năm: Cơ hội vàng lên đời ô tô điện VinFast VF 6</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/thi-truong-mpv-7-cho-thang-11-2026-vinfast-limo-green-dan-dau/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Thị trường MPV 7 chỗ tháng 11/2026: VinFast Limo Green tiếp tục dẫn đầu ngoạn mục</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/vinfast-vf-6-ghi-diem-voi-gia-dinh-mua-sam-cuoi-nam/</loc>

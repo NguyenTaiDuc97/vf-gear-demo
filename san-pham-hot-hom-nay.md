@@ -1,7 +1,7 @@
 # Danh Sách Sản Phẩm Hot Rà Tự Động Mỗi Ngày
 
-- **Cập nhật gần nhất:** 2026-12-19
-- **Đang chờ anh dán link `s.shopee.vn` để tự lên web:** `8` sản phẩm
+- **Cập nhật gần nhất:** 2026-12-20
+- **Đang chờ anh dán link `s.shopee.vn` để tự lên web:** `10` sản phẩm
 - **Đã tự động lên web bán:** `0` sản phẩm
 
 ## Cách đưa sản phẩm lên web chỉ trong 30 giây (đảm bảo 100% nhận hoa hồng)
@@ -13,49 +13,61 @@
 
 ## Sản phẩm hot mới rà được (chờ gắn link Affiliate)
 
-### 1. Gạt mưa Silicone khung mềm cao cấp chuẩn chốt zin cho xe VinFast VF 5 VF 6 VF 7 VF 8
+### 1. Tinh dầu treo xe ô tô nguyên chất khử mùi hương tự nhiên dịu nhẹ cho xe VinFast
+- **Mã:** `hot_010` | **Danh mục:** Nước hoa | **Giá tham khảo:** **99.000đ** | **Ngày rà:** 2026-12-20
+- **Dòng xe:** Dùng chung, VF 3, VF 5, VF 6, VF 7, VF 8, VF 9
+- **Điểm bán hàng:** Chiết xuất 100% tự nhiên · Khử mùi hôi xe mới hiệu quả không gây say xe
+- **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "tinh dầu treo xe ô tô khử mùi" trên Shopee ↗](https://shopee.vn/search?keyword=tinh%20d%E1%BA%A7u%20treo%20xe%20%C3%B4%20t%C3%B4%20kh%E1%BB%AD%20m%C3%B9i)
+
+### 2. Thùng đựng đồ gấp gọn cốp sau ô tô dung tích lớn có nắp đậy chống nước cho xe VinFast
+- **Mã:** `hot_009` | **Danh mục:** Nội thất & Thảm | **Giá tham khảo:** **185.000đ** | **Ngày rà:** 2026-12-20
+- **Dòng xe:** Dùng chung, VF 3, VF 5, VF 6, VF 7, VF 8, VF 9
+- **Điểm bán hàng:** Chất liệu da PU chống nước · Thiết kế gấp gọn linh hoạt tiết kiệm diện tích
+- **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "thùng đựng đồ gấp gọn cốp sau ô tô" trên Shopee ↗](https://shopee.vn/search?keyword=th%C3%B9ng%20%C4%91%E1%BB%B1ng%20%C4%91%E1%BB%93%20g%E1%BA%A5p%20g%E1%BB%8Dn%20c%E1%BB%91p%20sau%20%C3%B4%20t%C3%B4)
+
+### 3. Gạt mưa Silicone khung mềm cao cấp chuẩn chốt zin cho xe VinFast VF 5 VF 6 VF 7 VF 8
 - **Mã:** `hot_008` | **Danh mục:** Chăm sóc xe | **Giá tham khảo:** **145.000đ** | **Ngày rà:** 2026-12-19
 - **Dòng xe:** VF 5, VF 6, VF 7, VF 8
 - **Điểm bán hàng:** Quét sạch nước mưa êm ái · Độ bền cao không gây tiếng kêu kít kít
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "gat mua silicone o to vinfast" trên Shopee ↗](https://shopee.vn/search?keyword=gat%20mua%20silicone%20o%20to%20vinfast)
 
-### 2. Khay đựng đồ khe ghế ô tô bọc da Nappa cao cấp chống rơi đồ chuẩn xe VinFast
+### 4. Khay đựng đồ khe ghế ô tô bọc da Nappa cao cấp chống rơi đồ chuẩn xe VinFast
 - **Mã:** `hot_007` | **Danh mục:** Nội thất & Thảm | **Giá tham khảo:** **185.000đ** | **Ngày rà:** 2026-12-19
 - **Dòng xe:** Dùng chung, VF 3, VF 5, VF 6, VF 7, VF 8, VF 9
 - **Điểm bán hàng:** Chất liệu da Nappa cao cấp · Lắp đặt nhanh gọn không vướng dây an toàn
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "khay dung do khe ghe oto da" trên Shopee ↗](https://shopee.vn/search?keyword=khay%20dung%20do%20khe%20ghe%20oto%20da)
 
-### 3. Tẩu sạc nhanh ô tô Baseus 100W cổng Type-C PD chuẩn sạc nhanh cho xe điện VinFast
+### 5. Tẩu sạc nhanh ô tô Baseus 100W cổng Type-C PD chuẩn sạc nhanh cho xe điện VinFast
 - **Mã:** `hot_006` | **Danh mục:** Công nghệ & An toàn | **Giá tham khảo:** **229.000đ** | **Ngày rà:** 2026-12-18
 - **Dòng xe:** Dùng chung
 - **Điểm bán hàng:** Công suất lớn 100W · Sạc đa thiết bị cùng lúc
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "tau sac nhanh oto baseus 100w" trên Shopee ↗](https://shopee.vn/search?keyword=tau%20sac%20nhanh%20oto%20baseus%20100w)
 
-### 4. Đệm hơi ô tô cao cấp gấp gọn cho hàng ghế sau xe VinFast VF 5 VF 6 VF 7 VF 8
+### 6. Đệm hơi ô tô cao cấp gấp gọn cho hàng ghế sau xe VinFast VF 5 VF 6 VF 7 VF 8
 - **Mã:** `hot_005` | **Danh mục:** Nội thất & Thảm | **Giá tham khảo:** **395.000đ** | **Ngày rà:** 2026-12-18
 - **Dòng xe:** VF 5, VF 6, VF 7, VF 8
 - **Điểm bán hàng:** Chất liệu nhung êm ái · Bơm điện cắm tẩu siêu nhanh
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "giuong hoi oto gia re kem bom" trên Shopee ↗](https://shopee.vn/search?keyword=giuong%20hoi%20oto%20gia%20re%20kem%20bom)
 
-### 5. Bình xịt phủ bóng kính chống bám nước mưa Soft99 Glaco chuẩn Nhật Bản cho ô tô
+### 7. Bình xịt phủ bóng kính chống bám nước mưa Soft99 Glaco chuẩn Nhật Bản cho ô tô
 - **Mã:** `hot_004` | **Danh mục:** Chăm sóc xe | **Giá tham khảo:** **285.000đ** | **Ngày rà:** 2026-12-17
 - **Dòng xe:** Dùng chung
 - **Điểm bán hàng:** Tăng tầm nhìn khi trời mưa · Hiệu ứng lá sen trôi nước
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "binh xit chong bam nuoc mua soft99" trên Shopee ↗](https://shopee.vn/search?keyword=binh%20xit%20chong%20bam%20nuoc%20mua%20soft99)
 
-### 6. Ốp khóa chìa khóa smartkey hợp kim mạ kẽm cao cấp VinFast VF 3 VF 5 VF 6 VF 7 VF 8
+### 8. Ốp khóa chìa khóa smartkey hợp kim mạ kẽm cao cấp VinFast VF 3 VF 5 VF 6 VF 7 VF 8
 - **Mã:** `hot_003` | **Danh mục:** Nội thất & Thảm | **Giá tham khảo:** **139.000đ** | **Ngày rà:** 2026-12-17
 - **Dòng xe:** VF 3, VF 5, VF 6, VF 7, VF 8
 - **Điểm bán hàng:** Chống sốc bảo vệ chìa khóa · Thiết kế sang trọng ôm khít
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "op khoa smartkey hop kim vinfast" trên Shopee ↗](https://shopee.vn/search?keyword=op%20khoa%20smartkey%20hop%20kim%20vinfast)
 
-### 7. Tinh dầu nước hoa ô tô cao cấp Rituals Sport Chai 50ml (Khử mùi, hương nam tính)
+### 9. Tinh dầu nước hoa ô tô cao cấp Rituals Sport Chai 50ml (Khử mùi, hương nam tính)
 - **Mã:** `hot_002` | **Danh mục:** Nước hoa | **Giá tham khảo:** **650.000đ** | **Ngày rà:** 2026-12-16
 - **Dòng xe:** Dùng chung
 - **Điểm bán hàng:** Hương thơm cao cấp chuẩn châu Âu · Không chứa cồn an toàn sức khỏe
 - **Bấm tìm đúng sản phẩm trên Shopee:** [Tìm "Nước hoa ô tô Rituals cao cấp" trên Shopee ↗](https://shopee.vn/search?keyword=N%C6%B0%E1%BB%9Bc%20hoa%20%C3%B4%20t%C3%B4%20Rituals%20cao%20c%E1%BA%A5p)
 
-### 8. Android Box Vietmap BS10 cho VinFast VF 5 VF 6 VF 7 VF 8 (Cắm giắc zin mượt mà)
+### 10. Android Box Vietmap BS10 cho VinFast VF 5 VF 6 VF 7 VF 8 (Cắm giắc zin mượt mà)
 - **Mã:** `hot_001` | **Danh mục:** Công nghệ & An toàn | **Giá tham khảo:** **3.850.000đ** | **Ngày rà:** 2026-12-16
 - **Dòng xe:** VF 5, VF 6, VF 7, VF 8
 - **Điểm bán hàng:** Biến màn zin thành Android · Vietmap S2 bản quyền kèm định vị

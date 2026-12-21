@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,33 +57,53 @@
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf3/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf5/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/nuoc-hoa-o-to/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/sac-va-cuu-ho-xe-dien/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/co-hoi-mua-o-to-dien-vinfast-uu-dai-toi-9-phan-tram/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Cơ hội sở hữu ô tô điện VinFast với ưu đãi tới 9% và kinh nghiệm trang bị xe mới</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/ngay-cuoi-huong-uu-dai-mua-oto-dien-vinfast/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/hero-cabin.webp</image:loc>
+      <image:title>Kinh nghiệm chọn mua ô tô điện VinFast và tối ưu trang bị trong ngày cuối ưu đãi lớn</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/vinfast-vf5-hut-khach-gia-dinh-kinh-nghiem-trang-bi/</loc>

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,33 +57,53 @@
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf3/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf5/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/nuoc-hoa-o-to/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/sac-va-cuu-ho-xe-dien/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/nguoi-tre-chon-vinfast-vf3-di-lai-chu-dong-nhe-chi-phi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Người trẻ mua ô tô đầu tiên chọn VinFast VF 3: Chủ động đi lại, nhẹ chi phí</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/kinh-nghiem-di-nhieu-chi-it-hon-voi-vinfast-vf-6/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Kinh nghiệm tối ưu chi phí vận hành xe điện VinFast VF 6 hiệu quả nhất 2026</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/vinfast-vf3-xe-dien-do-thi-cho-nguoi-moi-dung-oto/</loc>

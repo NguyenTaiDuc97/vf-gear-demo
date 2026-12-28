@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,33 +57,53 @@
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf3/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf5/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/nuoc-hoa-o-to/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/sac-va-cuu-ho-xe-dien/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/bat-gap-xe-vinfast-la-co-vf-9-danh-mpv-phan-tich-cong-nghe/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Bắt gặp xe VinFast lạ to cỡ VF 9 dáng MPV: Phân tích và bài học cho chủ xe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/gia-dinh-tre-chot-vinfast-vf5-don-tet-uu-dai-55-trieu/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>Gia Đình Trẻ Chốt VinFast VF 5 Đón Tết: Tận Dụng Ưu Đãi &amp; Bí Quyết Trang Bị Xe</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/phan-khuc-suv-crossover-co-trung-bien-dong-kinh-nghiem-cho-chu-xe/</loc>

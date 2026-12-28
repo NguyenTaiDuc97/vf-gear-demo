@@ -1,67 +1,67 @@
 # Radar Tin Nóng Xe Điện & Ô Tô Hôm Nay
 
-- **Cập nhật tự động:** 2026-12-27 13:21 (GMT+7)
+- **Cập nhật tự động:** 2026-12-28 14:15 (GMT+7)
 - **Số tin nổi bật chưa viết bài:** 12
 - **Cách dùng với Agent SEO:** Mở Antigravity và nhắn: *"Chạy agent săn tin xe điện, chọn 2 tin nóng nhất hôm nay viết bài chuẩn SEO đăng lên web"*.
 
 ## Danh sách tin nóng được chấm điểm ưu tiên SEO
 
-### 1. [Mô tô điện VinFast kiểu Cruiser lộ diện, sức mạnh dự kiến 67 mã lực - Tin tức 24h](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEoweldRdEJTNFdna2lRckJaRkxTQzlBM2NnUkpGS09WZThUaXFVZUJwQWh4eGxtczB5WFVQZXlSMmdZS3BVZmlyX2JuWHF3X0N3ZEZFMzRyUkhrSGtETWExZ1NRQTRTRkpJLVFYMU01QXNNMFBsSFVya0xhUWdsRDc0TFlxa3NMVk9Dbl84RHItTUJhbUhDdGdPZWp3bXNOTGhIWldralV0emwxd0RNMWh0U0h1aDZIRUhnc0xn?oc=5)
-- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Sat, 26 Dec 2026 08:00:00 GMT
-- **Tóm tắt:** Mô tô điện VinFast kiểu Cruiser lộ diện, sức mạnh dự kiến 67 mã lực &nbsp;&nbsp; Tin tức 24h
+### 1. [Bắt gặp xe VinFast lạ: To cỡ VF 9, dáng như MPV, dễ là xe điện sạc bằng máy xăng - Báo Tuổi Trẻ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0FUeHBVQ1V6NlVocllGSnpYVVc3RGJEQUtpenpReDBGQWVRbnRJeS1IX2EwVU96OC05OHlVTDNXODZXTHdra09ia1NYRzB1dm5CTThITFByTXpzTkVxZHNrbDdxQUZNamhTOHRELXd1cXFwZDE1TlRSN2lneTBWTWlCR290MnBra2VlYjRUcnVxVnZSeXZwdmNNRlZOcXFza055b2sxc1hlVFNydmhnbHd3LW00UUtHazgw?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `35` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
+- **Ngày đăng gốc:** Sun, 27 Dec 2026 09:26:00 GMT
+- **Tóm tắt:** Bắt gặp xe VinFast lạ: To cỡ VF 9, dáng như MPV, dễ là xe điện sạc bằng máy xăng &nbsp;&nbsp; Báo Tuổi Trẻ
 
-### 2. [Cộng đồng xe điện VinFast vừa đón nhận tin vui cuối năm - VnReview](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEJJRzFyM25ISVJoeFNKTEpEbmhQV050Uk92TE9NVVg3aXNUYUFTdmkwUUl0SFNOLVhWMldRcmdJNnZnWHFQNkVJcWZBV2piSzhwVExqMF9ET0d4WVhrOElKUk9YWlU4NmhWQVNpdFNnel8wUnJycW5hLUlDWl9SZDFwbldhOVBJRW54VnpkWDIxVzg3?oc=5)
+### 2. [Cơ hội cuối sắm VinFast VF 6 với ưu đãi tới gần 75 triệu đồng - Thời Báo Ngân Hàng](https://news.google.com/rss/articles/CBMiogFBVV95cUxPalEtSHJNdXotLVU2V2ZRcDZKN2dMZXRnR1Z4aE5LUDRqQU1uUFdNNFhraXoxZjdjOFVJaU94RFhubUR5Z3hiR1ZFZ2JTaFlCOHNVTGY3OE1pQzhrWnB0bkZtY29vNXE4OFlaU2dkSEJLX0dMSk42TXRBX0Q5MnZtTmNDRXRxb01VWmxwdGVXZGd1MklLdlVDQXpqMFRvNU0zd1E?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `32` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Mon, 28 Dec 2026 06:41:43 GMT
+- **Tóm tắt:** Cơ hội cuối sắm VinFast VF 6 với ưu đãi tới gần 75 triệu đồng &nbsp;&nbsp; Thời Báo Ngân Hàng
+
+### 3. [VinFast sắp ra mắt mẫu mô tô điện mới: Thiết kế phong cách cruiser cực ngầu, tốc độ tối đa 130 km/h - Docnhanh.vn](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYVIwYVp2RUluLThqa2VHeXpEQVpVd1dsREFSU2wxM0NBc01ZNkhEbnFZb2Nob1R3ZGhGbERGSEdUcjhraTY2WXBrQlZobDJwdjU4MG1rR2V1Mm5SOFM5bWN4SDMwaWtlOGpvZHVoZ3o4NVpkVnp1NC14U3cyR1cwR2h2aUhfQ2JmMnpzZXRDYlV3U0tWTW9GRklyaHY2Nk5uZEU4dGVjQS1aYS1UOEF2NzNqVkoza1BiTWxJaHZnUTJTVWItOXNMdk1PeGpnbFVCVGVvX3B1UFE?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `27` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Sat, 26 Dec 2026 10:35:00 GMT
+- **Tóm tắt:** VinFast sắp ra mắt mẫu mô tô điện mới: Thiết kế phong cách cruiser cực ngầu, tốc độ tối đa 130 km/h &nbsp;&nbsp; Docnhanh.vn
+
+### 4. [Báo Philippines: VinFast đã chiếm hơn 39% thị phần xe điện chạy pin - Znews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjlFQVVsSnFjOFhZZ1Fwbk52cHoza2l3d05XRE9KMWtUM3VHZjNsMjF0elNNYy03eGJIaEd5X0hucGZoZkpyYWg1TzBwWV9Ic2dMdlRBWUI2TzdKVnR0R3k4ZHpURnpvb1NLYmZEMk9GTlhnZjFnUTBReC15R1VCemtrUzhRODFQd3pRRGxMUnBnaGVnT2VDRXdsemVnaTNM?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
+- **Ngày đăng gốc:** Sun, 27 Dec 2026 12:00:12 GMT
+- **Tóm tắt:** Báo Philippines: VinFast đã chiếm hơn 39% thị phần xe điện chạy pin &nbsp;&nbsp; Znews
+
+### 5. [Cộng đồng xe điện VinFast vừa đón nhận tin vui cuối năm - VnReview](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEJJRzFyM25ISVJoeFNKTEpEbmhQV050Uk92TE9NVVg3aXNUYUFTdmkwUUl0SFNOLVhWMldRcmdJNnZnWHFQNkVJcWZBV2piSzhwVExqMF9ET0d4WVhrOElKUk9YWlU4NmhWQVNpdFNnel8wUnJycW5hLUlDWl9SZDFwbldhOVBJRW54VnpkWDIxVzg3?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
 - **Ngày đăng gốc:** Sat, 26 Dec 2026 03:12:10 GMT
 - **Tóm tắt:** Cộng đồng xe điện VinFast vừa đón nhận tin vui cuối năm &nbsp;&nbsp; VnReview
 
-### 3. [Bán 18.434 xe điện, VinFast vươn lên vị trí thứ 12 trong nhóm hãng xe SIAM Ấn Độ - Người Quan Sát](https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXplcWRqY2hBb0dCaDRCSGpqdTEyV1l6MjZ6RW85UTY0NjhHUjRid2NFYmdNNDZPZ0tHMkEtREMyRUNhZTQ5cnNkeEI3dDZHbTRGOTVhRFZXT1B0ejBCTFJVTXAyU1dxejJ1clhnYXAtUG50MGVDZHUtaTJKTks4ZE5PS3E2eWIydEtsUjJhWXB5aWx2TUc3bkdPRGVSWnIxV2ZQUkJZNzF1Wk9rUmg2WHNYTVVFQQ?oc=5)
+### 6. [Mô tô điện VinFast kiểu Cruiser lộ diện, sức mạnh dự kiến 67 mã lực - Tin tức 24h](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEoweldRdEJTNFdna2lRckJaRkxTQzlBM2NnUkpGS09WZThUaXFVZUJwQWh4eGxtczB5WFVQZXlSMmdZS3BVZmlyX2JuWHF3X0N3ZEZFMzRyUkhrSGtETWExZ1NRQTRTRkpJLVFYMU01QXNNMFBsSFVya0xhUWdsRDc0TFlxa3NMVk9Dbl84RHItTUJhbUhDdGdPZWp3bXNOTGhIWldralV0emwxd0RNMWh0U0h1aDZIRUhnc0xn?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Thu, 24 Dec 2026 03:37:01 GMT
-- **Tóm tắt:** Bán 18.434 xe điện, VinFast vươn lên vị trí thứ 12 trong nhóm hãng xe SIAM Ấn Độ &nbsp;&nbsp; Người Quan Sát
+- **Ngày đăng gốc:** Sat, 26 Dec 2026 08:00:00 GMT
+- **Tóm tắt:** Mô tô điện VinFast kiểu Cruiser lộ diện, sức mạnh dự kiến 67 mã lực &nbsp;&nbsp; Tin tức 24h
 
-### 4. [Chủ xe điện VinFast hưởng lợi kép: Nhẹ tiền bảo dưỡng, tiết kiệm chi phí trên từng cây số - Báo Công Luận](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzMybTM2M2EwVVFka1pna0dkcWVKMnZ4WTU0d0NmVjBhcURaNm9rZ2dLVVhha1MtZG5rT2Ffa3Rsd0RMLVZkSnJVdDBlY3N0cEJxbVQ4eWZlMWlCNGpXbE92b29jbUhtbGtvTmkxX0xwYU1vZDZxMG94aEh6OHdDSXppRmUxMGdnOFNnT2pDLWpTbFlockFORUxIRUVnVUg2aVZwMzg2bGRJaTRRaHRvajdTX0pObFlRcGdZX2RYRXQ?oc=5)
+### 7. [Nắm hơn 39% thị phần xe điện tại Philippines, VinFast đang tạo sức ép lớn lên các thương hiệu Nhật Bản - Người Quan Sát](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMW5BYVF6WHdPMElkYkozTHJ4YjJfbWtXZDBqSG54aEo4cnhqeEdybWVOVjl2dW04d3pXa2p5YUl4U0Z1cHd0bFR5ZWZMUmdKRmNBZWxERkxMLXJwZmtISkI0V2c4cm5CLXVySHMyZVIxSmJhTnpQSUlJeEVUVlRHRHRic0JwRy1yeWRob2hQVEVRT2UtaE9zRmZuTWtrdVhNNWJFTUpueDBNMzV1Rk5odXpsM2tKVGl6ZkdXbzBmTm1xLU5CMGMyU3BiMU1CVkRwNnc?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
+- **Ngày đăng gốc:** Mon, 28 Dec 2026 05:39:01 GMT
+- **Tóm tắt:** Nắm hơn 39% thị phần xe điện tại Philippines, VinFast đang tạo sức ép lớn lên các thương hiệu Nhật Bản &nbsp;&nbsp; Người Quan Sát
+
+### 8. [Mô tô điện VinFast Sudub đăng ký kiểu dáng tại Ấn Độ - Whatcar.vn](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZnkwb0hwVnlaZzhnM3VUTHVoQzJKV3RIQ3JkQUw3QTBidFRHdkVLMDJMU2JCQWlIZ2xTWXhYMnlUYW1oMFczRWYxaFJZclVUYUctWi1tN0xLNXdnc1Q3blNUOHJEMUszWENtbFhUdENSS1ZOOUNtOVB2RTRSQUlqT29idXJHYW1WMWFCYjV2U2w5SU03YXNiZGowSEVZNHRaeVFwS1RvR241ODhNeEJUYlF5RFJiekpfV1FiekViVUw1OV9KejYya1RsZ1BreGJfaWFaYkxOZkVOWEtOQUdUVTJSVVo?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Mon, 21 Dec 2026 06:00:00 GMT
-- **Tóm tắt:** Chủ xe điện VinFast hưởng lợi kép: Nhẹ tiền bảo dưỡng, tiết kiệm chi phí trên từng cây số &nbsp;&nbsp; Báo Công Luận
+- **Ngày đăng gốc:** Mon, 28 Dec 2026 03:09:59 GMT
+- **Tóm tắt:** Mô tô điện VinFast Sudub đăng ký kiểu dáng tại Ấn Độ &nbsp;&nbsp; Whatcar.vn
 
-### 5. [Từ chở hàng đến đón khách, xe điện VinFast tạo lợi thế cho dân kinh doanh - Giáo dục Việt Nam](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0s2MEI2YnZLY25FeHh6ZU9vR3JIQXRfS184SWx1NG1DejZuTkZ0Wms4UlJvdFNpbEN1dDR0VGhpUXh6OWk2Q3IzZjB4a2VWOHI1ZnhYdTNmZUZzTHZjbmUwdkpVbjVLWHk4OUlnYVBjUzhjclJFSDNBUXlYSThRZlNQOXpJNjlKcDl1WkI1T1lUMXNWdG1CTDlUTDNQaDJPZkxpNmQ3aWN2M3Bad1E?oc=5)
+### 9. [SUV VinFast mới lộ diện: Hé mở hướng đi khác trong cuộc đua xe điện - Việt Báo](https://news.google.com/rss/articles/CBMingFBVV95cUxOQnRTZXFoemFuWWV5WWY2RzJUVTdWV1RCR1NTVkdlVHQ5Rk1zWnp6T3NDNEF4SUZTa2RWM3RQM2NDanREQk0tYnk5TE95aHBUZUtlY0ZFWWJZMEkyVEJRd3hGTl8yM2psVFY4Y1Z6OTN3TzMzWHFGVGNYbXVWZ2s4ZTVKTkNacHJzY05abWZJWDZ4bzdnM1ljT0owUlpLUQ?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Mon, 21 Dec 2026 06:48:18 GMT
-- **Tóm tắt:** Từ chở hàng đến đón khách, xe điện VinFast tạo lợi thế cho dân kinh doanh &nbsp;&nbsp; Giáo dục Việt Nam
+- **Ngày đăng gốc:** Mon, 28 Dec 2026 01:09:42 GMT
+- **Tóm tắt:** SUV VinFast mới lộ diện: Hé mở hướng đi khác trong cuộc đua xe điện &nbsp;&nbsp; Việt Báo
 
-### 6. [VinFast Dẫn Đầu Thị Trường Xe Điện Việt Nam 2026 - VnBusiness](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJtTXY1dFhwZmpmd2ZLWnJ1NUNOaGExSk56ODItNHBVLU0zUDc5RHdoVEprMm9KTHlsekdKcG9pMHZPQ3BuQmwwTEI1SmtRN1dtTlBRQmRJejhnMmMyRzhGNVhZQlloeHEwVjItcWVxTDJDNVRGVlJGQVpQYUxlc0J4bXNObW1jdVU2ZmozQXc0ZjV5c1Z1a0JDUkZ1eXRiSXZZWTZR?oc=5)
+### 10. [VinFast Dẫn Đầu Thị Trường Xe Điện Việt Nam 2026 - VnBusiness](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJtTXY1dFhwZmpmd2ZLWnJ1NUNOaGExSk56ODItNHBVLU0zUDc5RHdoVEprMm9KTHlsekdKcG9pMHZPQ3BuQmwwTEI1SmtRN1dtTlBRQmRJejhnMmMyRzhGNVhZQlloeHEwVjItcWVxTDJDNVRGVlJGQVpQYUxlc0J4bXNObW1jdVU2ZmozQXc0ZjV5c1Z1a0JDUkZ1eXRiSXZZWTZR?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
 - **Ngày đăng gốc:** Thu, 24 Dec 2026 08:43:11 GMT
 - **Tóm tắt:** VinFast Dẫn Đầu Thị Trường Xe Điện Việt Nam 2026 &nbsp;&nbsp; VnBusiness
 
-### 7. [Giá xe máy điện VinFast tháng 12/2026: Kyo, Viper, Kinet giảm 1,5 triệu - CafeAuto.Vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQYlAzbTh0dy10REh4Slo0MVhHTGt3blZSUW5Gd0RQZjR0RnVRRzdSeDdQb1Bva18tX0dfd28zYld2b0RwRkZGOWtucC1QVjJxQ0sydVdIUE1IN3VtdkYydUZCendwOVlVR29aNzVLdi1TY1JRLXEwWm9XbmdLenYwWlM3dGk1Yjc2VEY1VEFFQWQzd1hUZUlsT2NacTUwdw?oc=5)
-- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `18` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Wed, 23 Dec 2026 04:58:38 GMT
-- **Tóm tắt:** Giá xe máy điện VinFast tháng 12/2026: Kyo, Viper, Kinet giảm 1,5 triệu &nbsp;&nbsp; CafeAuto.Vn
+### 11. [Bán 18.434 xe điện, VinFast vươn lên vị trí thứ 12 trong nhóm hãng xe SIAM Ấn Độ - Người Quan Sát](https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXplcWRqY2hBb0dCaDRCSGpqdTEyV1l6MjZ6RW85UTY0NjhHUjRid2NFYmdNNDZPZ0tHMkEtREMyRUNhZTQ5cnNkeEI3dDZHbTRGOTVhRFZXT1B0ejBCTFJVTXAyU1dxejJ1clhnYXAtUG50MGVDZHUtaTJKTks4ZE5PS3E2eWIydEtsUjJhWXB5aWx2TUc3bkdPRGVSWnIxV2ZQUkJZNzF1Wk9rUmg2WHNYTVVFQQ?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Thu, 24 Dec 2026 03:37:01 GMT
+- **Tóm tắt:** Bán 18.434 xe điện, VinFast vươn lên vị trí thứ 12 trong nhóm hãng xe SIAM Ấn Độ &nbsp;&nbsp; Người Quan Sát
 
-### 8. [Xe máy điện VinFast vừa ra mắt đã điều chỉnh giá, thấp hơn loạt xe tay ga Honda, Yamaha - Báo Tuổi Trẻ](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEZCbmEtbHhWY00yUEo5N2VmWWcydHF4bF9qSWpncXl6YVpndWRZaUFiOGFIUTlma0tQMjRvS3Vucy1FSklaNUFqT3RWRGtPNE52N3MxS1FvSUNLTXZlQkdjQVFaX2Rodl9KZmphMU9uWFJhbzFqQzZvVHl2VF9RNmlwQnNfSG9pRDhKR2tUcW5nV3VsTXNsbTJSdmRJNVFUNVBfaDhSSDQ3bkpyaV9qdUcwMjNEMlRWem5SRWI2ZWJGZENua1E?oc=5)
+### 12. [Xe máy điện VinFast vừa ra mắt đã điều chỉnh giá, thấp hơn loạt xe tay ga Honda, Yamaha - Báo Tuổi Trẻ](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEZCbmEtbHhWY00yUEo5N2VmWWcydHF4bF9qSWpncXl6YVpndWRZaUFiOGFIUTlma0tQMjRvS3Vucy1FSklaNUFqT3RWRGtPNE52N3MxS1FvSUNLTXZlQkdjQVFaX2Rodl9KZmphMU9uWFJhbzFqQzZvVHl2VF9RNmlwQnNfSG9pRDhKR2tUcW5nV3VsTXNsbTJSdmRJNVFUNVBfaDhSSDQ3bkpyaV9qdUcwMjNEMlRWem5SRWI2ZWJGZENua1E?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `18` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
 - **Ngày đăng gốc:** Thu, 03 Dec 2026 08:00:00 GMT
 - **Tóm tắt:** Xe máy điện VinFast vừa ra mắt đã điều chỉnh giá, thấp hơn loạt xe tay ga Honda, Yamaha &nbsp;&nbsp; Báo Tuổi Trẻ
-
-### 9. [V-Green vận hành 10 siêu trạm sạc đầu tiên](https://vnexpress.net/v-green-van-hanh-10-sieu-tram-sac-dau-tien-5160312.html)
-- **Nguồn:** VnExpress Xe | **Điểm độ nóng SEO:** `17` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** Fri, 25 Dec 2026 20:00:00 +0700
-- **Tóm tắt:** V-Green đưa vào vận hành 10 siêu trạm sạc, mỗi trạm tối thiểu 100 đầu sạc nhanh, dự kiến hoàn thiện 83 cơ sở trước Tết Nguyên đán 2027.
-
-### 10. [Xe điện Toyota sắp trang bị c&ocirc;ng nghệ pin thể rắn, đi được 1.200 km?](https://thanhnien.vn/xe-dien-toyota-sap-trang-bi-cong-nghe-pin-the-ran-di-duoc-1200-km-185261224124301023.htm)
-- **Nguồn:** Thanh Niên Xe | **Điểm độ nóng SEO:** `17` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** Fri, 25 Dec 26 15:25:00 +0700
-- **Tóm tắt:** Sau nhiều năm nghi&ecirc;n cứu, c&ocirc;ng nghệ pin thể rắn Toyota ph&aacute;t triển đang bước v&agrave;o giai đoạn chuẩn bị sản xuất, mở ra triển vọng n&acirc;ng phạm vi di chuyển cũng như r&uacute;t ngắn đ&aacute;ng kể thời gian sạc pin t
-
-### 11. [Việt Nam đón mẫu xe điện sạc bằng máy xăng thứ hai, đầy bình đủ chạy Hà Nội - TP.HCM](https://tuoitre.vn/viet-nam-don-mau-xe-dien-sac-bang-may-xang-thu-hai-day-binh-du-chay-ha-noi-tphcm-10026122416092722.htm)
-- **Nguồn:** Tuổi Trẻ Xe | **Điểm độ nóng SEO:** `16` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** 12/25/2026 8:19:00 AM
-- **Tóm tắt:** Volkswagen ID. Era 9X là mẫu SUV 6 chỗ sử dụng động cơ xăng để phát điện, sở hữu nhiều công nghệ đáng chú ý như hệ thống đánh lái bánh sau, sạc nhanh 800V và nội thất có 5 màn hình.
-
-### 12. [Volkswagen ID. ERA 9X ra mắt: động cơ EREV, giá 3 tỷ đồng](https://vnexpress.net/volkswagen-id-era-9x-ra-mat-dong-co-erev-gia-3-ty-dong-5159854.html)
-- **Nguồn:** VnExpress Xe | **Điểm độ nóng SEO:** `15` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Fri, 25 Dec 2026 00:00:00 +0700
-- **Tóm tắt:** Mẫu xe gầm cao của Volkswagen 6 ghế, cấu hình EREV (xe điện mở rộng phạm vi), tiện nghi ngập tràn, giá 2,999-3,038 tỷ đồng, bán ra từ 24/12.

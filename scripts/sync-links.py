@@ -80,7 +80,6 @@ def resolve_asset(path, prefix=""):
 
 
 def render_product_card(p, asset_prefix=""):
-    discount = round((1 - p["price"] / p["oldPrice"]) * 100)
     esc = html_lib.escape
     img_src = resolve_asset(p["image"], asset_prefix)
     fallback = esc(resolve_asset(p.get("fallbackImage") or "assets/images/hero-cabin.webp", asset_prefix))
@@ -101,17 +100,16 @@ def render_product_card(p, asset_prefix=""):
             <div class="product-card__media" data-qv="{p['id']}">
               <img src="{esc(img_src)}" alt="{esc(p['name'])}" width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{fallback}'" />
               <span class="badge badge--left">{esc(p['badge'])}</span>
-              <span class="badge badge--right">-{discount}%</span>
             </div>
             <div class="product-card__body">
               <div>
-                <div class="product-card__meta"><span>{esc(p['category'])}</span><span><span class="rating-star">★ {p['rating']}</span> · Đã bán {esc(str(p['sold']))}</span></div>
+                <div class="product-card__meta"><span>{esc(p['category'])}</span><span>Giá tham khảo</span></div>
                 <h3 class="product-card__title" data-qv="{p['id']}">{esc(p['name'])}</h3>
                 <p class="product-card__highlight">{esc(p['highlight'])}</p>
                 <div class="car-tags">{tags}</div>
               </div>
               <div class="price-box">
-                <div class="price-row"><span class="price-now">{fmt_vnd(p['price'])}</span><span class="price-old">{fmt_vnd(p['oldPrice'])}</span></div>
+                <div class="price-row"><span class="price-now">~{fmt_vnd(p['price'])}</span></div>
                 <div class="card-actions{single_cls}">
                   {"".join(btns)}
                 </div>
@@ -180,12 +178,6 @@ def build_product_schema(products, page_url):
                     "sku": p["sku"],
                     "image": img,
                     "description": p["desc"],
-                    "brand": {"@type": "Brand", "name": "VF Gear Studio"},
-                    "aggregateRating": {
-                        "@type": "AggregateRating",
-                        "ratingValue": str(p["rating"]),
-                        "reviewCount": str(p["reviews"]),
-                    },
                     "offers": {
                         "@type": "Offer",
                         "priceCurrency": "VND",
@@ -523,6 +515,7 @@ def render_subpage(page_cfg, all_products, store_shopee):
 
   <footer class="site-footer">
     <div class="container">
+      <p style="margin:0 0 10px;font-size:12.5px;line-height:1.6;opacity:.85;">Liên kết Mua Shopee / TikTok Shop trên trang là liên kết tiếp thị: khi bạn mua qua liên kết, VF Gear Studio có thể nhận hoa hồng, giá bạn trả không đổi. Giá, đánh giá và lượt bán xem trực tiếp trên sàn. Sản phẩm là phụ kiện tương thích, không phải hàng chính hãng VinFast.</p>
       <div class="footer-bottom" style="padding-top:0;">
         <span>© 2026 VF Gear Studio — Tư vấn chọn phụ kiện chuẩn form: <a href="tel:{HOTLINE_RAW}" style="color:var(--gold);font-weight:700;">{HOTLINE_DISPLAY}</a> · <a href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer" style="color:#60A5FA;font-weight:600;">Zalo ↗</a></span>
         <a href="../" style="color:var(--gold);font-weight:600;">← Quay lại trang chủ</a>
@@ -765,6 +758,7 @@ def render_news_hub(articles, store_shopee):
 
   <footer class="site-footer">
     <div class="container">
+      <p style="margin:0 0 10px;font-size:12.5px;line-height:1.6;opacity:.85;">Liên kết Mua Shopee / TikTok Shop trên trang là liên kết tiếp thị: khi bạn mua qua liên kết, VF Gear Studio có thể nhận hoa hồng, giá bạn trả không đổi. Giá, đánh giá và lượt bán xem trực tiếp trên sàn. Sản phẩm là phụ kiện tương thích, không phải hàng chính hãng VinFast.</p>
       <div class="footer-bottom" style="padding-top:0;">
         <span>© 2026 VF Gear Studio — Tư vấn chọn phụ kiện chuẩn form: <a href="tel:{HOTLINE_RAW}" style="color:var(--gold);font-weight:700;">{HOTLINE_DISPLAY}</a> · <a href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer" style="color:#60A5FA;font-weight:600;">Zalo ↗</a></span>
         <a href="../" style="color:var(--gold);font-weight:600;">← Quay lại trang chủ</a>
@@ -1038,6 +1032,7 @@ def render_news_article(article, all_articles, all_products, store_shopee):
 
   <footer class="site-footer">
     <div class="container">
+      <p style="margin:0 0 10px;font-size:12.5px;line-height:1.6;opacity:.85;">Liên kết Mua Shopee / TikTok Shop trên trang là liên kết tiếp thị: khi bạn mua qua liên kết, VF Gear Studio có thể nhận hoa hồng, giá bạn trả không đổi. Giá, đánh giá và lượt bán xem trực tiếp trên sàn. Sản phẩm là phụ kiện tương thích, không phải hàng chính hãng VinFast.</p>
       <div class="footer-bottom" style="padding-top:0;">
         <span>© 2026 VF Gear Studio — Tư vấn chọn phụ kiện chuẩn form: <a href="tel:{HOTLINE_RAW}" style="color:var(--gold);font-weight:700;">{HOTLINE_DISPLAY}</a> · <a href="https://zalo.me/{HOTLINE_RAW}" target="_blank" rel="noopener noreferrer" style="color:#60A5FA;font-weight:600;">Zalo ↗</a></span>
         <a href="../" style="color:var(--gold);font-weight:600;">← Về mục Tin tức</a>
@@ -1142,7 +1137,7 @@ def build_llms_txt(products, articles):
     lines.append(f"## Danh mục {n} sản phẩm nổi bật")
     for p in products:
         lines.append(
-            f"- {p['name']} ({fmt_vnd(p['price'])}, đánh giá {p['rating']}/5, tương thích: {', '.join(p['cars'])})"
+            f"- {p['name']} (giá tham khảo {fmt_vnd(p['price'])}, tương thích: {', '.join(p['cars'])})"
         )
     return "\n".join(lines) + "\n"
 
@@ -1206,7 +1201,7 @@ def promote_queued_products():
         if old_price <= price:
             old_price = int(price * 1.25)
 
-        badge = (row.get("badge") or "Hot mới lên kệ").strip()
+        badge = (row.get("badge") or "Mới lên kệ").strip()
         highlight = (row.get("highlight") or "Chuẩn form xe điện VinFast · Lắp zin không khoan cắt").strip()
         desc = (row.get("mo_ta") or highlight).strip()
         img = (row.get("anh_local") or "assets/images/interior-kit.webp").strip()
@@ -1223,9 +1218,9 @@ def promote_queued_products():
       cars: [{cars_js}],
       price: {price},
       oldPrice: {old_price},
-      sold: 'Mới lên kệ',
-      rating: 4.9,
-      reviews: 86,
+      sold: '',
+      rating: 0,
+      reviews: 0,
       badge: {js_str(badge)},
       highlight: {js_str(highlight)},
       image: {js_str(img)},

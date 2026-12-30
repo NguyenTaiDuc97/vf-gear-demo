@@ -133,20 +133,18 @@
     }
 
     grid.innerHTML = list.map(p => {
-      const discount = Math.round((1 - p.price / p.oldPrice) * 100);
       const affiliateBtns = buildAffiliateButtons(p);
       return `
         <article class="product-card">
           <div class="product-card__media" data-qv="${p.id}">
             <img src="${p.image}" alt="${p.name}" width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${p.fallbackImage || 'assets/images/hero-cabin.webp'}'" />
             <span class="badge badge--left">${p.badge}</span>
-            <span class="badge badge--right">-${discount}%</span>
           </div>
           <div class="product-card__body">
             <div>
               <div class="product-card__meta">
                 <span>${p.category}</span>
-                <span><span class="rating-star">★ ${p.rating}</span> · Đã bán ${p.sold}</span>
+                <span>Giá tham khảo</span>
               </div>
               <h3 class="product-card__title" data-qv="${p.id}">${p.name}</h3>
               <p class="product-card__highlight">${p.highlight}</p>
@@ -157,8 +155,7 @@
             </div>
             <div class="price-box">
               <div class="price-row">
-                <span class="price-now">${formatVND(p.price)}</span>
-                <span class="price-old">${formatVND(p.oldPrice)}</span>
+                <span class="price-now">~${formatVND(p.price)}</span>
               </div>
               ${isHybrid ? `<button type="button" class="btn btn--primary btn--sm" style="width:100%;margin-top:10px;" data-add="${p.id}">Thêm vào giỏ hàng</button>` : ''}
               <div class="card-actions ${affiliateBtns.length === 1 ? 'card-actions--single' : ''}">
@@ -218,11 +215,10 @@
       <div class="qv-grid">
         <img src="${p.image}" alt="${p.name}" width="800" height="800" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${p.fallbackImage || 'assets/images/hero-cabin.webp'}'" style="border-radius:14px;border:1px solid var(--border);aspect-ratio:1/1;object-fit:cover;" />
         <div style="display:flex;flex-direction:column;gap:12px;">
-          <span style="font-size:12px;font-weight:700;color:#8c6d32;">${p.category} · ★ ${p.rating} (${p.reviews} đánh giá)</span>
+          <span style="font-size:12px;font-weight:700;color:#8c6d32;">${p.category} · Giá tham khảo, xem giá thật trên sàn</span>
           <h3 style="margin:0;font-size:19px;line-height:1.35;">${p.name}</h3>
           <div style="display:flex;align-items:baseline;gap:10px;">
-            <strong style="font-size:23px;">${formatVND(p.price)}</strong>
-            <span class="price-old">${formatVND(p.oldPrice)}</span>
+            <strong style="font-size:23px;">~${formatVND(p.price)}</strong>
           </div>
           <p style="margin:0;font-size:13.5px;color:var(--text-muted);">${p.desc}</p>
           <label style="font-size:13px;font-weight:600;">

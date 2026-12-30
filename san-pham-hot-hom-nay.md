@@ -1,6 +1,6 @@
 # Danh Sách Sản Phẩm Hot Rà Tự Động Mỗi Ngày
 
-- **Cập nhật gần nhất:** 2026-12-29
+- **Cập nhật gần nhất:** 2026-12-30
 - **Đang chờ anh dán link `s.shopee.vn` để tự lên web:** `20` sản phẩm
 - **Đã tự động lên web bán:** `0` sản phẩm
 

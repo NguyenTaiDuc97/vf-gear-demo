@@ -1,67 +1,67 @@
 # Radar Tin Nóng Xe Điện & Ô Tô Hôm Nay
 
-- **Cập nhật tự động:** 2026-12-30 14:03 (GMT+7)
+- **Cập nhật tự động:** 2026-12-31 14:07 (GMT+7)
 - **Số tin nổi bật chưa viết bài:** 12
 - **Cách dùng với Agent SEO:** Mở Antigravity và nhắn: *"Chạy agent săn tin xe điện, chọn 2 tin nóng nhất hôm nay viết bài chuẩn SEO đăng lên web"*.
 
 ## Danh sách tin nóng được chấm điểm ưu tiên SEO
 
-### 1. [Chủ xe kể hành trình hơn 1.000 km cùng VinFast VF 7](https://vnexpress.net/chu-xe-ke-hanh-trinh-hon-1-000-km-cung-vinfast-vf-7-5161549.html)
-- **Nguồn:** VnExpress Xe | **Điểm độ nóng SEO:** `26` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Tue, 29 Dec 2026 19:00:00 +0700
-- **Tóm tắt:** Khả năng vận hành, các công nghệ hỗ trợ lái và tiện nghi trên VinFast VF 7 là những điểm được chủ xe đánh giá cao sau chuyến trải nghiệm miền Trung.
+### 1. [Lý do giúp người mua ô tô điện VinFast có thể yên tâm sử dụng xe lâu dài](https://dantri.com.vn/o-to-xe-may/ly-do-giup-nguoi-mua-o-to-dien-vinfast-co-the-yen-tam-su-dung-xe-lau-dai-20261230161906984.htm)
+- **Nguồn:** Dân Trí Ô tô | **Điểm độ nóng SEO:** `28` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Wed, 30 Dec 2026 16:33:21 +0700
+- **Tóm tắt:** (Dân trí) - Chính sách bảo hành lên tới 10 năm hoặc 200.000km và mạng lưới gần 450 xưởng dịch vụ trên cả nước là những lợi điểm quan trọng của trải nghiệm sở hữu ô tô điện VinFast.
 
-### 2. [Cả nhà cùng “chấm” VinFast VF 6 vì rộng rãi, đi êm, nhiều công nghệ - Báo Tiền Phong](https://news.google.com/rss/articles/CBMiogFBVV95cUxOd2g0eDhGcGRtQUhaMm80M29FMDl3Z1ZtVXJxNXlQUlhHRVVrd09lUlZUd21aTjZuSzZkMW9ncDZkOW1WYXZ3M0E1Z3ducldEaXBxUlBfSDFfQmJ0MXR4REEwcFBRUWhPNFlrdnpFRGhGX0c5WFExQks4ZkRkSTJaX2Y3QnJWejZFUU4yMmpzSk1wd3JVUzBCNzh1QkZzc09SQmc?oc=5)
-- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `26` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Mon, 28 Dec 2026 08:02:26 GMT
-- **Tóm tắt:** Cả nhà cùng “chấm” VinFast VF 6 vì rộng rãi, đi êm, nhiều công nghệ &nbsp;&nbsp; Báo Tiền Phong
+### 2. [VinFast ưu đãi ôtô điện đến 9% trước khi kết thúc năm](https://vnexpress.net/vinfast-uu-dai-oto-dien-den-9-truoc-khi-ket-thuc-nam-5161849.html)
+- **Nguồn:** VnExpress Xe | **Điểm độ nóng SEO:** `27` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Wed, 30 Dec 2026 15:00:00 +0700
+- **Tóm tắt:** Người mua ôtô điện VinFast đủ điều kiện được hỗ trợ đến 9% giá niêm yết, tặng bảo hiểm vật chất và tiếp cận chính sách trả góp đến hết ngày 31/12.
 
-### 3. [Thay pin VinFast VF 6 sau 200.000 km tốn thực tế bao nhiêu? - CafeAuto.Vn](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMUg2ZlgzOFFsdGNIMGdMNzlHd1dydnh5TWFzaC12SzV3SFVZblJKYWd3SEM5ZFFFUTNLQkRoZ3dta2tVUEV3SWRPNkFUZ3hUU3FfZDlGb0RVNGlvWENVRWkxM0oyN1NPV0tlcVV4VG1JV3FLa3gyUmgzbW9Ra09PVURscVpGX3RvMGJzNnZQTXNveThDVzdQWldWdEZaM1JYSzJMT0dXM1l4RFVPZEctX1ZIUzJXS005b0tnSV9NVUFza1Q1SnVFWEZndHJOZw?oc=5)
+### 3. [VinFast VF 6 chạy 200.000 km phải thay pin: Chủ xe tốn thực tế khoảng 40 triệu đồng - xehay.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNX293dl94ZWpZUzhvcUFDbEQyQmwya1BBQnk5OWd1Z0dPWjBnVmxjNk45VXI2cXhBQUNzZVRsYlNMR2J1YThQYnhrSFNVQW9sckwwVG96LVFrYzM4LXRtdUJDMjdDekIxUkxVMkZ5dDJybVd6VEJPSEtvTWphbUFDVnQ4MjJwcUotSHBtbDV0TGVxcUt0SkxLel9YSTU4eDVCS3hiajBRbw?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `26` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** Wed, 30 Dec 2026 04:11:17 GMT
-- **Tóm tắt:** Thay pin VinFast VF 6 sau 200.000 km tốn thực tế bao nhiêu? &nbsp;&nbsp; CafeAuto.Vn
+- **Ngày đăng gốc:** Tue, 29 Dec 2026 04:03:54 GMT
+- **Tóm tắt:** VinFast VF 6 chạy 200.000 km phải thay pin: Chủ xe tốn thực tế khoảng 40 triệu đồng &nbsp;&nbsp; xehay.vn
 
-### 4. [Từ sedan xăng lên VinFast VF 8 thế hệ mới, chủ xe cảm nhận khác biệt từ chân ga đến hàng ghế sau - doanhnghiepthuonghieu.vn](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPemJSNHJMZi14NnpRQ3FfYkJBajZXRnRmdkp2UjZjeG1EUTdZUWh1VGNsRW5oczJlN1dwWVRnYWlpOEkzRTJhbzB5NGtRUXM5TEZ0OE5IYTQyUHJnNWVYbzBWLUZDU3p2T3FpdEZ6X1FPcU94czVmTWxuSEVfUXNYUUVSclNRQ2ZHTHEtMWtpc3BQckFrV3pWZ0w5WWt4VV9yS0RkcW9Vbk9KWVk0eU02bVdJMVVpTkwtQ3ZPaHBlM3V1ZmlSRDlLRnJyVkJvZTdLN2NBY0ZQcHM?oc=5)
+### 4. [Bên trong khoang lái tối giản của VinFast VF 8 thế hệ mới - Thuonghieucongluan.com.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVN6VU04bG8wNUZHWUg3S3hmRDF0dlBxTm9IQ09fRzNXWVllYXZhaDg3b1V6eGVxLWxnMFlWWDVWMll3bEcxbjJmaE5VeXVHU2ppaUhuWi1fcEYyMlR1dlh3OHFVbGVranJnajBqenk1TDU3RTZCRmVzZXEtbUI4enF5eXprMmZDZ3Vrek1fc3hzeHZDZ25RUWpreU5ydHlHSjhBMXVNaw?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `26` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Tue, 29 Dec 2026 17:00:46 GMT
-- **Tóm tắt:** Từ sedan xăng lên VinFast VF 8 thế hệ mới, chủ xe cảm nhận khác biệt từ chân ga đến hàng ghế sau &nbsp;&nbsp; doanhnghiepthuonghieu.vn
+- **Ngày đăng gốc:** Thu, 31 Dec 2026 04:10:00 GMT
+- **Tóm tắt:** Bên trong khoang lái tối giản của VinFast VF 8 thế hệ mới &nbsp;&nbsp; Thuonghieucongluan.com.vn
 
-### 5. [Lên đời VinFast VF 8: Chủ xe thích nhất điều gì sau vô lăng? - AutoBikes.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUJIRFdfdGdpTDN3Wk5JNkdkZnVXTnN4Sk0xbWxtX1JmSUpYWGhHWEVsSGFVXy1odjBZM1NST2FqalVKOUFfLVNQTW81dmVVVE01OVhILW11UXhTdXNEX1YyMXM1VUREVWFyTWZpdVYyMEMzaFRxNkZRRlZzcFZfOVRwb3dEMVRmWjRkYVo2TVZhREgx?oc=5)
-- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `26` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Tue, 29 Dec 2026 13:54:22 GMT
-- **Tóm tắt:** Lên đời VinFast VF 8: Chủ xe thích nhất điều gì sau vô lăng? &nbsp;&nbsp; AutoBikes.vn
+### 5. [Xe điện và hybrid dồn dập ra mắt khách Việt trong tháng cuối năm](https://dantri.com.vn/o-to-xe-may/xe-dien-va-hybrid-don-dap-ra-mat-khach-viet-trong-thang-cuoi-nam-20261230011909374.htm)
+- **Nguồn:** Dân Trí Ô tô | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Wed, 30 Dec 2026 14:28:12 +0700
+- **Tóm tắt:** (Dân trí) - Trong tháng 12, thị trường ô tô trong nước ghi nhận sự ra mắt của 7 mẫu xe điện và hybrid, tạo ra thế cạnh tranh khốc liệt, đồng thời bổ sung lựa chọn cho khách Việt ở phân khúc xe xanh.
 
-### 6. [Báo Philippines: VinFast đã chiếm hơn 39% thị phần xe điện chạy pin - Znews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjlFQVVsSnFjOFhZZ1Fwbk52cHoza2l3d05XRE9KMWtUM3VHZjNsMjF0elNNYy03eGJIaEd5X0hucGZoZkpyYWg1TzBwWV9Ic2dMdlRBWUI2TzdKVnR0R3k4ZHpURnpvb1NLYmZEMk9GTlhnZjFnUTBReC15R1VCemtrUzhRODFQd3pRRGxMUnBnaGVnT2VDRXdsemVnaTNM?oc=5)
-- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** Sun, 27 Dec 2026 12:00:12 GMT
-- **Tóm tắt:** Báo Philippines: VinFast đã chiếm hơn 39% thị phần xe điện chạy pin &nbsp;&nbsp; Znews
-
-### 7. [Nắm hơn 39% thị phần xe điện tại Philippines, VinFast đang tạo sức ép lớn lên các thương hiệu Nhật Bản - Người Quan Sát](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMW5BYVF6WHdPMElkYkozTHJ4YjJfbWtXZDBqSG54aEo4cnhqeEdybWVOVjl2dW04d3pXa2p5YUl4U0Z1cHd0bFR5ZWZMUmdKRmNBZWxERkxMLXJwZmtISkI0V2c4cm5CLXVySHMyZVIxSmJhTnpQSUlJeEVUVlRHRHRic0JwRy1yeWRob2hQVEVRT2UtaE9zRmZuTWtrdVhNNWJFTUpueDBNMzV1Rk5odXpsM2tKVGl6ZkdXbzBmTm1xLU5CMGMyU3BiMU1CVkRwNnc?oc=5)
+### 6. [Nắm hơn 39% thị phần xe điện tại Philippines, VinFast đang tạo sức ép lớn lên các thương hiệu Nhật Bản - Người Quan Sát](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMW5BYVF6WHdPMElkYkozTHJ4YjJfbWtXZDBqSG54aEo4cnhqeEdybWVOVjl2dW04d3pXa2p5YUl4U0Z1cHd0bFR5ZWZMUmdKRmNBZWxERkxMLXJwZmtISkI0V2c4cm5CLXVySHMyZVIxSmJhTnpQSUlJeEVUVlRHRHRic0JwRy1yeWRob2hQVEVRT2UtaE9zRmZuTWtrdVhNNWJFTUpueDBNMzV1Rk5odXpsM2tKVGl6ZkdXbzBmTm1xLU5CMGMyU3BiMU1CVkRwNnc?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
 - **Ngày đăng gốc:** Mon, 28 Dec 2026 05:39:01 GMT
 - **Tóm tắt:** Nắm hơn 39% thị phần xe điện tại Philippines, VinFast đang tạo sức ép lớn lên các thương hiệu Nhật Bản &nbsp;&nbsp; Người Quan Sát
 
-### 8. [Cuộc đua xe điện ở Đông Nam Á - Việt Nam và Vinfast 1 mình 1 ngựa - Cộng đồng Kinh doanh Việt Nam](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlJHSlQ3dmlMQ3ltTUJXUWd4NXRyUjAyMGlKR29hcWNpUGZMN0Nya3c4SWxIOXlENF9JRDdaaWN5VWNvN25BV25iMTgxQzUwdFY3WV9sb0FrRmVoUUEwZTBOR3FWVlkxMVdBUWVVRjM3c1ZuZWFRcVNLdG1rZUw5WWR3bjlrRlk4VjNBZVJTczZIdm1VZ3hibEVtYUJFMW92c3FuT3BtN1FORFVqOWc?oc=5)
+### 7. [Chính sách hậu mãi - yếu tố hút khách của ôtô điện VinFast - VnExpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0tvVHNfS3VBNlZ0RF9BNjRGdEs4a2VlbDdUTlZKa2xKckpDUmZvOFM1aEVMdUhYcTR0aFF0S3pFRGZ1MzJ0eWVtcVY3MGVlck1zUDVVbVoyWHVSVk9YTjlqNFBjRjVUUExMTXh0aXZHMUVLRzN4S2tHcUlZVzRXRmZ4VWJNS2tfSEM1S25MYzZfM2s5a0E?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Wed, 30 Dec 2026 02:08:59 GMT
-- **Tóm tắt:** Cuộc đua xe điện ở Đông Nam Á - Việt Nam và Vinfast 1 mình 1 ngựa &nbsp;&nbsp; Cộng đồng Kinh doanh Việt Nam
+- **Ngày đăng gốc:** Thu, 31 Dec 2026 01:30:00 GMT
+- **Tóm tắt:** Chính sách hậu mãi - yếu tố hút khách của ôtô điện VinFast &nbsp;&nbsp; VnExpress
 
-### 9. [SUV VinFast mới lộ diện: Hé mở hướng đi khác trong cuộc đua xe điện - Thuonghieucongluan.com.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWtWSXFiNjZ5TDJ6S0R1N184ZGlIZTdxT0hPU1ZLd1ZOUVlydE9uZTJtRjJrNy1Zbk42NHpnUVBQbTFIanlDRlRua0EzajJNYTZYNUR5djNEbkJnNnhZNWhRWms4YnQzdXNnbVpZR3dfTDFUa0dKUElRLTAteHlsdjFMRklUQjNuOG0tcEN0UzF3ZWJWd19ud0NzUklyMUdkdkpHcDl1UjJLaE9OUThQY0tZQQ?oc=5)
+### 8. [Chủ ô tô điện VinFast được hưởng những quyền lợi hậu mãi nào? - Báo Quảng Ninh](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMmlNdUxvSzlGMFBWV1lNM09ybEtkQkdxcHh2NGR5am1SSzFEWVZ6cjdNWVBELWFlZ05YVWpQcTRjZDRTMnJ0OXlCSnpGUnlncWk1TjZyQUtqUy0wdUJneFNmTjk5Q1FFbkJ4Tl94TVc4VUpMUGwybG1uRkFpTFNJdFJ4aDRfN0JBZDhSYmtpZW55UTU3U1VqVVNseE51U19VRU9V?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Sun, 27 Dec 2026 23:15:00 GMT
-- **Tóm tắt:** SUV VinFast mới lộ diện: Hé mở hướng đi khác trong cuộc đua xe điện &nbsp;&nbsp; Thuonghieucongluan.com.vn
+- **Ngày đăng gốc:** Thu, 31 Dec 2026 03:51:58 GMT
+- **Tóm tắt:** Chủ ô tô điện VinFast được hưởng những quyền lợi hậu mãi nào? &nbsp;&nbsp; Báo Quảng Ninh
 
-### 10. [Mô tô điện VinFast Sudub đăng ký kiểu dáng tại Ấn Độ - Whatcar.vn](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZnkwb0hwVnlaZzhnM3VUTHVoQzJKV3RIQ3JkQUw3QTBidFRHdkVLMDJMU2JCQWlIZ2xTWXhYMnlUYW1oMFczRWYxaFJZclVUYUctWi1tN0xLNXdnc1Q3blNUOHJEMUszWENtbFhUdENSS1ZOOUNtOVB2RTRSQUlqT29idXJHYW1WMWFCYjV2U2w5SU03YXNiZGowSEVZNHRaeVFwS1RvR241ODhNeEJUYlF5RFJiekpfV1FiekViVUw1OV9KejYya1RsZ1BreGJfaWFaYkxOZkVOWEtOQUdUVTJSVVo?oc=5)
+### 9. [Đi xa vẫn dễ tìm xưởng dịch vụ: Lợi thế hàng đầu của ô tô điện VinFast - Báo Tiền Phong](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdl9pUkY2a1JmdUpzVHRYOC1sT3RfSEFQMGtoMEhtWmFHbkJfRHVtTkZ6TFJWeW1vQXFjY3B1V1pqZDJ4T3VackpwdW5GR0w0WWpfeENiY05EMmwwZmZPdExjQ1dTZ21odmpna242ZC0xdzB4X2RZY3hJdjJWcktSN1VDdlVIQmxTdTJBOVktbzhsbTJ5UUE1ZzZJWERtX09GcmFPS2wzMW5WZw?oc=5)
 - **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
-- **Ngày đăng gốc:** Mon, 28 Dec 2026 03:09:59 GMT
-- **Tóm tắt:** Mô tô điện VinFast Sudub đăng ký kiểu dáng tại Ấn Độ &nbsp;&nbsp; Whatcar.vn
+- **Ngày đăng gốc:** Wed, 30 Dec 2026 09:36:56 GMT
+- **Tóm tắt:** Đi xa vẫn dễ tìm xưởng dịch vụ: Lợi thế hàng đầu của ô tô điện VinFast &nbsp;&nbsp; Báo Tiền Phong
 
-### 11. [10 siêu trạm sạc ô tô điện tối thiểu 100 đầu sạc nhanh vừa đồng loạt khai trương, hướng tới 83 trạm trước Tết - Người Quan Sát](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc19BWG5vR2ZncXJCaXVLeE94LXotR2hFMGdoZ2xpLWVfUE1saVlJWmVlSlZPcHlQNGRFak9Fc3NGS3FGSm1sc0hkUDRFZUFuSGZaeUVXMGtuVTBVT1pBdmZGZDNwLTBKekNSalpndTNPTThjUEJNMVZNcTE2SU1RdG1pV3Ftb2UwQXd4ekpXNlhlTkhVZ3E0SjJlN3d3azZXb2xmT1YwUHFEbm4tMjlBOEljX2puOHhZSWk1NzRWMGlpdTYtSVpfTmhRSk1FOE5jdkdXbHpaXzExVHdp?oc=5)
-- **Nguồn:** Google News — Ô tô điện VN | **Điểm độ nóng SEO:** `17` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** Mon, 28 Dec 2026 09:01:01 GMT
-- **Tóm tắt:** 10 siêu trạm sạc ô tô điện tối thiểu 100 đầu sạc nhanh vừa đồng loạt khai trương, hướng tới 83 trạm trước Tết &nbsp;&nbsp; Người Quan Sát
+### 10. [Báo Philippines: VinFast đã chiếm hơn 39% thị phần xe điện chạy pin - Znews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjlFQVVsSnFjOFhZZ1Fwbk52cHoza2l3d05XRE9KMWtUM3VHZjNsMjF0elNNYy03eGJIaEd5X0hucGZoZkpyYWg1TzBwWV9Ic2dMdlRBWUI2TzdKVnR0R3k4ZHpURnpvb1NLYmZEMk9GTlhnZjFnUTBReC15R1VCemtrUzhRODFQd3pRRGxMUnBnaGVnT2VDRXdsemVnaTNM?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `21` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
+- **Ngày đăng gốc:** Sun, 27 Dec 2026 12:00:12 GMT
+- **Tóm tắt:** Báo Philippines: VinFast đã chiếm hơn 39% thị phần xe điện chạy pin &nbsp;&nbsp; Znews
 
-### 12. [V-Green khai trương 10 siêu trạm sạc đầu tiên, hướng tới 83 trạm trước Tết Nguyên đán - VOV Giao Thông](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUpwWEhKV1RoaVl1THFNdldFVzQ4STdodWV0N1ZlTE1SNW9TcGtvQmZlaDdteGhCMHhMS1d2N3dsc2pZbmpjbkMwV2pMNjlJcFRKemx6T0tPUXpHNmRCSXZMNGdadkxXS25SeVNMVW1ic2dSRTJOXzB2aGhZMTd6NmYwZ3Jzbll3Q2lIZHoweHFKTGNxZmVGYjlVdDZaRzlqQkJTNlBHT3c4MGEtYzNEc2hQOHBJd2N6Sm85YTBnTlUwZU00dVV0bm5R?oc=5)
-- **Nguồn:** Google News — Ô tô điện VN | **Điểm độ nóng SEO:** `17` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
-- **Ngày đăng gốc:** Mon, 28 Dec 2026 07:01:19 GMT
-- **Tóm tắt:** V-Green khai trương 10 siêu trạm sạc đầu tiên, hướng tới 83 trạm trước Tết Nguyên đán &nbsp;&nbsp; VOV Giao Thông
+### 11. [Hệ thống đổi pin xe máy điện VinFast được vinh danh “Giải pháp chuyển đổi xanh của năm 2026” [Editors’ Choice] - NgheNhinVietNam](https://news.google.com/rss/articles/CBMizAFBVV95cUxONmpzdEdsa19hUUVoNEJHWEJPcm1ER216MzhJSUdvY0RTeWdyV09KeXZIbGZ1Mlg3Tng4cDlrSjdlTXlRa3JldDJlbnBnOFhoMHRMczJ0MzRHem9DVlVBaGI0TmsyRkdoWUZuOENCRVNPcmZCcHozNnBfOWVYUm8wSEtyY3pCVkNOLW9xSEhnT2pPUEtPeU5uZkJQVWVITVdIYnJnakMzOEtFdXpjM2VsTFBDUERUMDJpQUFkQU0wVXhLX1NjLWljSUZxQzM?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `20` | **Chuyên trang nên gắn link nội bộ:** `/sac-va-cuu-ho-xe-dien/` | **ID phụ kiện gợi ý:** `[3, 22, 23, 5]`
+- **Ngày đăng gốc:** Wed, 30 Dec 2026 09:20:18 GMT
+- **Tóm tắt:** Hệ thống đổi pin xe máy điện VinFast được vinh danh “Giải pháp chuyển đổi xanh của năm 2026” [Editors’ Choice] &nbsp;&nbsp; NgheNhinVietNam
+
+### 12. [VinFast Sadie - món “phụ kiện” mới cho tủ đồ công sở của phái đẹp - Tinxe.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkc0a1p0OGdSMFBNOEtXRVFmSVFrWGNaZG1DUkpCUVY0S01LRmxQTDd2bWxGUi1iU2hOTEY5Q3BmMDdGaXNBa0Q5MVBqSjg1aEF6NExreEk5TldmeldiZmdIX3p2TDRLdDBYYnBzM0lyY3F3V3hOaHoyNEhaS1VYVFlReEJmZVNMYkV0ZWxPc0dseGhuNGZYc1VqdkM5WGJnY3JEQTU2NTViaHRVWFJ5aGtiTkRRenFNSE5pREFB?oc=5)
+- **Nguồn:** Google News — VinFast | **Điểm độ nóng SEO:** `19` | **Chuyên trang nên gắn link nội bộ:** `/phu-kien-vf3/` | **ID phụ kiện gợi ý:** `[1, 2, 3, 5]`
+- **Ngày đăng gốc:** Wed, 30 Dec 2026 23:40:00 GMT
+- **Tóm tắt:** VinFast Sadie - món “phụ kiện” mới cho tủ đồ công sở của phái đẹp &nbsp;&nbsp; Tinxe.vn

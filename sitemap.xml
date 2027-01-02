@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,33 +57,53 @@
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf3/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/phu-kien-vf5/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/nuoc-hoa-o-to/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/sac-va-cuu-ho-xe-dien/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/gia-xe-vinfast-vf3-cu-sau-3-nam-va-bi-quyet-giu-gia/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/interior-kit.webp</image:loc>
+      <image:title>Thực hư giá xe VinFast VF3 cũ sau 3 năm lăn bánh và bí quyết giữ giá trị xe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/vinfast-sudub-lo-dien-o-nuoc-ngoai-xu-huong-xe-dien/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nguyentaiduc97.github.io/vf-gear-demo/assets/images/banner-studio.webp</image:loc>
+      <image:title>VinFast Sudub Lộ Diện Ở Nước Ngoài: Bước Tiến Mới Của Hệ Sinh Thái Xe Điện</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://nguyentaiduc97.github.io/vf-gear-demo/tin-tuc/vinfast-vf6-chay-200000-km-chi-phi-thay-pin-thuc-te/</loc>
